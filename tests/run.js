@@ -505,6 +505,17 @@ async function t(name, fn) {
     assert.strictEqual(P.unitPrice(live, '2026-12-20').basis, 'approx', 'stale live price falls back to the approx price');
   });
 
+  await t('i18n: Telugu and Hindi cover the same keys and fall back to English', async () => {
+    global.window = global; global.localStorage = { getItem: () => null, setItem: () => {} }; global.document = { documentElement: {} };
+    delete require.cache[require.resolve('../public/i18n.js')]; require('../public/i18n.js');
+    const d = global.GNI18n._dict;
+    assert.deepStrictEqual(Object.keys(d.te).sort(), Object.keys(d.hi).sort());
+    assert.strictEqual(global.GNI18n.t('Never translated'), 'Never translated');
+    global.GNI18n.set('te'); assert.strictEqual(global.GNI18n.t('Shop'), 'షాప్');
+    global.GNI18n.set('hi'); assert.strictEqual(global.GNI18n.t('Shop'), 'शॉप');
+    global.GNI18n.set('xx'); assert.strictEqual(global.GNI18n.get(), 'en');
+    delete global.window; delete global.localStorage; delete global.document; delete global.GNI18n;
+  });
   await t('scan results CSS stacks full-width and kit HTML is not double-numbered', async () => {
     const fs = require('fs');
     const path = require('path');
@@ -525,8 +536,8 @@ async function t(name, fn) {
     assert.ok(app.indexOf("kitHtml=kitSummary") > -1 && app.indexOf('kitOtherOptions(r.items') > -1);
     assert.ok(app.indexOf('kitProductGrid(r.items,S.skin.type)') < 0, 'do not render the same kit items again as a card grid on scan results');
     assert.ok(/text-overflow:\s*ellipsis/.test(css) && /\.p-img\.ph\{[^}]*overflow:\s*hidden/.test(css));
-assert.ok(index.indexOf('styles.css?v=36') > -1 && index.indexOf('app.js?v=35') > -1);
-  assert.ok(sw.indexOf("gn-care-v37") > -1 && sw.indexOf('styles.css?v=36') > -1 && sw.indexOf('app.js?v=35') > -1);
+assert.ok(index.indexOf('styles.css?v=36') > -1 && index.indexOf('app.js?v=36') > -1);
+  assert.ok(sw.indexOf("gn-care-v38") > -1 && sw.indexOf('styles.css?v=36') > -1 && sw.indexOf('app.js?v=36') > -1);
     assert.ok(app.indexOf("Today\\'s ritual") < app.indexOf("</section>'+profileSetup()+"), 'daily ritual should appear before optional profile setup');
     assert.ok(app.includes("var MORE=['deals','timer','shelf','checker']"), 'deals should move into the mobile More menu');
 
@@ -1044,7 +1055,7 @@ assert.ok(index.indexOf('styles.css?v=36') > -1 && index.indexOf('app.js?v=35') 
 
   await t('sw caches deals assets and prefers a fresh deals.json', async () => {
     const sw = require('fs').readFileSync(require('path').join(__dirname, '../public/sw.js'), 'utf8');
-    assert.ok(sw.includes("const VERSION = 'gn-care-v37'"));
+    assert.ok(sw.includes("const VERSION = 'gn-care-v38'"));
     assert.ok(sw.includes('/deals.js') && sw.includes('/deals.css') && sw.includes('/deals.json'));
     assert.ok(/NETWORK_FIRST[\s\S]*\/deals\.json/.test(sw));
   });

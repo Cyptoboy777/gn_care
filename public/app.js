@@ -28,6 +28,7 @@ if(Array.isArray(S.shelf))S.shelf=S.shelf.filter(function(i){return i&&!i.sample
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 
 /* ---------- helpers ---------- */
+function tr(k){return window.GNI18n?GNI18n.t(k):k}
 var TABS=[
   {id:'home',n:'Home',i:'i-home'},{id:'routine',n:'Routine',i:'i-check'},{id:'scan',n:'Face Scan',i:'i-scan'},{id:'picks',n:'Shop',i:'i-tag'},
   {id:'deals',n:'Deals',i:'i-tag'},
@@ -104,7 +105,7 @@ function viewHome(){
   var activePeriod=h<15?'am':'pm',activeSteps=S.steps[activePeriod],activeDone=dayDone(today())[activePeriod]||[];
   var nextStep=activeSteps.filter(function(step){return activeDone.indexOf(step.id)<0})[0];
   var activeLabel=activePeriod==='am'?'morning':'night';
-  var greet=h<12?'Good morning':h<17?'Good afternoon':'Good evening';
+  var greet=tr(h<12?'Good morning':h<17?'Good afternoon':'Good evening');
   var date=new Date().toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'});
   var wk=lastDays(7).map(function(x){
     var wd=['S','M','T','W','T','F','S'][x.d.getDay()];
@@ -567,13 +568,13 @@ function shopHasDeals(){return (window.GN_PRODUCTS||[]).some(function(p){return 
 function shopFiltersHTML(){
   var cons=GNPicks.CONCERNS||[];
   return '<div class="shop-filters">'+
-    '<div class="chips" role="group" aria-label="Budget">'+SH_BANDS.map(function(b){return '<button type="button" data-act="shopMax" data-v="'+b[0]+'" aria-pressed="'+(SH.max===b[0])+'">'+b[1]+'</button>'}).join('')+'</div>'+
+    '<div class="chips" role="group" aria-label="Budget">'+SH_BANDS.map(function(b){return '<button type="button" data-act="shopMax" data-v="'+b[0]+'" aria-pressed="'+(SH.max===b[0])+'">'+esc(tr(b[1]))+'</button>'}).join('')+'</div>'+
     '<div class="chips" role="group" aria-label="Skin concern">'+
-      '<button type="button" data-act="shopConcern" data-v="all" aria-pressed="'+(SH.concern==='all')+'">Any concern</button>'+
+      '<button type="button" data-act="shopConcern" data-v="all" aria-pressed="'+(SH.concern==='all')+'">'+esc(tr('Any concern'))+'</button>'+
       cons.map(function(c){return '<button type="button" data-act="shopConcern" data-v="'+esc(c.id)+'" aria-pressed="'+(SH.concern===c.id)+'">'+esc(c.label)+'</button>'}).join('')+
     '</div>'+
-    '<div class="chips" role="group" aria-label="Price source"><button type="button" data-act="shopLive" aria-pressed="'+SH.live+'">Live Flipkart price only</button></div>'+
-    '<p class="hint">Concern filters are a shopping guide, not medical advice.</p>'+
+    '<div class="chips" role="group" aria-label="Price source"><button type="button" data-act="shopLive" aria-pressed="'+SH.live+'">'+esc(tr('Live Flipkart price only'))+'</button></div>'+
+    '<p class="hint">'+esc(tr('Concern filters are a shopping guide, not medical advice.'))+'</p>'+
     '<details class="how"><summary>How these filters work</summary><p class="hint">Concern filters use the skin types and ingredients listed in our catalog. Price filters use the live Flipkart price when we have a recent one, otherwise the typical catalog price. Products with no known price are hidden when you pick a price. A discount is shown only when a recent Flipkart check confirms it.</p></details>'+
   '</div>'}
 function cmpTrayHTML(){
@@ -821,14 +822,14 @@ function viewChecker(){
 
 /* ---------- render / nav ---------- */
 function buildNav(){
-  var side=TABS.map(function(t){return '<button data-act="nav" data-v="'+t.id+'" data-tab="'+t.id+'">'+ico(t.i)+'<span>'+t.n+'</span>'+(t.id==='timer'?'<span class="dot" style="display:none"></span>':'')+'</button>'}).join('');
-  var dock=TABS.filter(function(t){return MORE.indexOf(t.id)<0}).map(function(t){return '<button data-act="nav" data-v="'+t.id+'" data-tab="'+t.id+'">'+ico(t.i)+'<span>'+t.n.replace(' & ₹','')+'</span></button>'}).join('')+
+  var side=TABS.map(function(t){return '<button data-act="nav" data-v="'+t.id+'" data-tab="'+t.id+'">'+ico(t.i)+'<span>'+esc(tr(t.n))+'</span>'+(t.id==='timer'?'<span class="dot" style="display:none"></span>':'')+'</button>'}).join('');
+  var dock=TABS.filter(function(t){return MORE.indexOf(t.id)<0}).map(function(t){return '<button data-act="nav" data-v="'+t.id+'" data-tab="'+t.id+'">'+ico(t.i)+'<span>'+esc(tr(t.n.replace(' & ₹','')))+'</span></button>'}).join('')+
     '<button data-act="openMore" id="dock-more" aria-haspopup="dialog">'+ico('i-more')+'<span>More</span></button>';
   $('#nav-side').innerHTML=side;$('#nav-dock').innerHTML=dock}
 var MORE=['deals','timer','shelf','checker'];
 var TITLES={home:'Home',routine:'Routine',scan:'Face scan',picks:'Shop',deals:'Deals',timer:'Ritual timer',shelf:'Shelf and budget',checker:'Coach and checker'};
 function moreHTML(){
-  return '<div class="more-list">'+TABS.filter(function(t){return MORE.indexOf(t.id)>-1}).map(function(t){return '<button class="more-item" data-act="moreGo" data-v="'+t.id+'"'+(t.id===tab?' aria-current="page"':'')+'>'+ico(t.i)+'<span>'+esc(t.n)+'</span></button>'}).join('')+
+  return '<div class="more-list">'+TABS.filter(function(t){return MORE.indexOf(t.id)>-1}).map(function(t){return '<button class="more-item" data-act="moreGo" data-v="'+t.id+'"'+(t.id===tab?' aria-current="page"':'')+'>'+ico(t.i)+'<span>'+esc(tr(t.n))+'</span></button>'}).join('')+
     '<button class="more-item" data-act="openSettings">'+ico('i-gear')+'<span>Settings</span></button></div>'+
     '<div class="legal" style="margin-top:10px"><a href="/guides/">Guides</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/about">About</a></div>'}
 function mark(){
@@ -910,10 +911,13 @@ function adRow(){
   var r='<div class="set"><div><b>Cookies and ads</b><span>Change Accept, Reject or Customise anytime. See the <a href="/privacy">Privacy Policy</a>.</span></div><button class="btn ghost sm" data-act="adPrefs">Change</button></div>';
   return remindRow()+r+'<div class="legal" style="padding:14px 0 6px"><a href="/guides/">Guides</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/about">About</a></div>'}
 function refreshSettings(){if(!$('#sheet').hidden&&$('#sheet-title').textContent==='Settings')$('#sheet-body').innerHTML=settingsHTML()}
+function langRow(){
+  if(!window.GNI18n)return '';
+  return '<div class="set"><div><b>'+esc(tr('Language'))+'</b><span>'+esc(tr('Pick the app language.'))+'</span></div></div><div class="chips" style="margin:0 0 12px">'+GNI18n.LANGS.map(function(x){return '<button type="button" data-act="uiLang" data-v="'+x[0]+'" aria-pressed="'+(GNI18n.get()===x[0])+'">'+x[1]+'</button>'}).join('')+'</div>'}
 function settingsHTML(){
   var row=function(k,t,d){return '<div class="set"><div><b>'+t+'</b><span>'+d+'</span></div>'+tgl(!!S[k],'pref',k,t,false)+'</div>'};
   return row('ambient','Ambient background','Soft drifting color behind the app.')+row('motion','Animations','Springs, waves and page transitions.')+row('sound','Timer sound','A short chime when a ritual timer ends.')+
-    feedbackRow()+installRow()+adRow()+'<div class="set" style="border:0"><div><b>Reset all data</b><span>Clears routines, shelf and history on this device.</span></div><button class="btn ghost sm" data-act="resetAll" id="reset-btn">Reset</button></div>'}
+    langRow()+feedbackRow()+installRow()+adRow()+'<div class="set" style="border:0"><div><b>Reset all data</b><span>Clears routines, shelf and history on this device.</span></div><button class="btn ghost sm" data-act="resetAll" id="reset-btn">Reset</button></div>'}
 
 function remExplainHTML(){
   return '<p class="sub" style="margin:4px 0 10px">Want a gentle nudge so your new routine sticks?</p><ul class="checks">'+
@@ -958,6 +962,7 @@ var A={
    sendAI('coach',CO.q,function(r){CO.busy=false;if(r.err)CO.err=r.err;else CO.ans=r.text;if(tab==='checker')render()})},
  kAud:function(v){kit().aud=v;if(v==='men'||v==='women')fashTab=v;save();render()},
  fashTab:function(v){fashTab=(v==='men'?'men':'women');render()},
+ uiLang:function(v){if(window.GNI18n){GNI18n.set(v);render(true);refreshSettings()}},
  copyLang:function(v){copyLang=(v==='hi'||v==='te')?v:'en';render()},
  copyCoupon:function(v){
    var code=String(v||'');
