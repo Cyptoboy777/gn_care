@@ -1,11 +1,11 @@
 /* Shared styles for guides and legal pages */
 :root{
-  --bg:#ECECEF;--fg:#242026;--fg-2:#5E5762;--card:rgba(247,246,248,.85);--edge:rgba(94,63,79,.16);
-  --acc:#725163;--btn:linear-gradient(135deg,#5C3F4F,#8E6B7E);--glass-2:rgba(247,246,248,.92);--shadow:0 14px 38px -14px rgba(92,63,79,.22);
+  --bg:#F7F5EC;--fg:#1B2A21;--fg-2:#4A5A4F;--card:rgba(255,255,255,.85);--edge:rgba(27,60,40,.16);
+  --acc:#1F6B3F;--btn:linear-gradient(135deg,#14532D,#2A7A4B);--glass-2:rgba(255,255,255,.92);--shadow:0 14px 38px -14px rgba(20,70,40,.22);
   --serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter',system-ui,-apple-system,sans-serif;color-scheme:light;
   padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)
 }
-@media (prefers-color-scheme:dark){:root{--bg:#151115;--fg:#F3EFF3;--fg-2:#B5ABB4;--card:rgba(38,29,38,.7);--edge:rgba(227,213,222,.14);--acc:#CEB6C4;--glass-2:rgba(38,29,38,.94);--shadow:0 16px 44px -14px rgba(0,0,0,.6);color-scheme:dark}}
+@media (prefers-color-scheme:dark){:root{--bg:#0F1712;--fg:#EAF3EC;--fg-2:#A9BBAF;--card:rgba(24,38,29,.7);--edge:rgba(200,230,210,.14);--acc:#8FD0A5;--glass-2:rgba(24,38,29,.94);--shadow:0 16px 44px -14px rgba(0,0,0,.6);color-scheme:dark}}
 *{box-sizing:border-box}
 html,body{margin:0}
 [hidden]{display:none!important}

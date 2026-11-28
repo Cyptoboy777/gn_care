@@ -463,6 +463,48 @@ async function t(name, fn) {
     oily.forEach((p) => assert.ok(p.amzPrice == null || p.amzCheckedOn));
   });
 
+  await t('shop price bands, concern filter and live-only filter are honest', async () => {
+    const all = global.GN_PRODUCTS;
+    const price = (p) => (p.fkPrice != null ? p.fkPrice : p.price);
+    [199, 299, 499].forEach((cap) => {
+      const l = P.browseCatalog(all, { maxPrice: cap });
+      assert.ok(l.every((p) => price(p) != null && price(p) <= cap), 'under ' + cap);
+    });
+    assert.ok(P.browseCatalog(all, { maxPrice: 199 }).length <= P.browseCatalog(all, { maxPrice: 499 }).length);
+    assert.ok(P.CONCERNS.length >= 5);
+    P.CONCERNS.forEach((c) => P.browseCatalog(all, { concern: c.id }).forEach((p) => assert.ok(c.test(p))));
+    assert.ok(P.browseCatalog(all, { concern: 'sensitive' }).every((p) => p.sens === true));
+    assert.strictEqual(P.browseCatalog(all, { concern: 'notaconcern' }).length, all.length, 'unknown concern is ignored, not a crash');
+    const liveNow = P.browseCatalog(all, { live: true, now: new Date().toISOString().slice(0, 10) });
+    liveNow.forEach((p) => assert.ok(p.fkPrice != null && p.fkInStock !== false));
+    assert.strictEqual(P.browseCatalog(all, { live: true, now: '2099-01-01' }).length, 0, 'stale live prices never pass the live-only filter');
+  });
+
+  await t('verified discounts need a fresh Flipkart check and a real MRP', async () => {
+    const day = '2026-11-24';
+    const fresh = { id: 'x1', cat: 'Cleanser', fkProductId: 'F1', fkPrice: 300, fkMrp: 400, fkCheckedOn: day, fkInStock: true };
+    assert.strictEqual(P.verifiedDiscount(fresh, '2026-11-26'), 25);
+    assert.strictEqual(P.verifiedDiscount(fresh, '2026-12-10'), 0, 'stale check shows no discount');
+    assert.strictEqual(P.verifiedDiscount(Object.assign({}, fresh, { fkInStock: false }), '2026-11-26'), 0);
+    assert.strictEqual(P.verifiedDiscount(Object.assign({}, fresh, { fkMrp: 300 }), '2026-11-26'), 0);
+    assert.strictEqual(P.verifiedDiscount(Object.assign({}, fresh, { fkMrp: null }), '2026-11-26'), 0);
+    assert.strictEqual(P.verifiedDiscount({ id: 'x2', cat: 'Cleanser', price: 300, mrp: 500 }, '2026-11-26'), 0, 'catalog MRP alone is not a verified discount');
+    const list = [{ id: 'a', price: 100 }, Object.assign({}, fresh, { id: 'b' }), Object.assign({}, fresh, { id: 'c', fkMrp: 600 })];
+    const sorted = P.browseCatalog(list, { sort: 'discount', now: '2026-11-26' }).map((p) => p.id);
+    assert.deepStrictEqual(sorted, ['c', 'b', 'a']);
+    assert.deepStrictEqual(P.browseCatalog(list, { sort: 'discount', now: '2026-12-10' }).map((p) => p.id), ['a', 'b', 'c'], 'no verified discounts means original order');
+  });
+
+  await t('unit price parses simple sizes only and labels approx prices', async () => {
+    assert.deepStrictEqual(P.unitPrice({ size: '50 g', price: 250 }), { per100: 500, unit: 'g', basis: 'approx' });
+    assert.deepStrictEqual(P.unitPrice({ size: '1 l', price: 500 }), { per100: 50, unit: 'ml', basis: 'approx' });
+    assert.strictEqual(P.unitPrice({ size: '2 x 50 ml', price: 500 }), null);
+    assert.strictEqual(P.unitPrice({ size: '100 ml' }), null, 'no price means no unit price');
+    const live = { fkProductId: 'F', fkPrice: 200, fkCheckedOn: '2026-11-24', fkInStock: true, size: '100 ml', price: 999 };
+    assert.deepStrictEqual(P.unitPrice(live, '2026-11-25'), { per100: 200, unit: 'ml', basis: 'live' });
+    assert.strictEqual(P.unitPrice(live, '2026-12-20').basis, 'approx', 'stale live price falls back to the approx price');
+  });
+
   await t('scan results CSS stacks full-width and kit HTML is not double-numbered', async () => {
     const fs = require('fs');
     const path = require('path');
@@ -483,8 +525,8 @@ async function t(name, fn) {
     assert.ok(app.indexOf("kitHtml=kitSummary") > -1 && app.indexOf('kitOtherOptions(r.items') > -1);
     assert.ok(app.indexOf('kitProductGrid(r.items,S.skin.type)') < 0, 'do not render the same kit items again as a card grid on scan results');
     assert.ok(/text-overflow:\s*ellipsis/.test(css) && /\.p-img\.ph\{[^}]*overflow:\s*hidden/.test(css));
-assert.ok(index.indexOf('styles.css?v=33') > -1 && index.indexOf('app.js?v=32') > -1);
-  assert.ok(sw.indexOf("gn-care-v34") > -1 && sw.indexOf('styles.css?v=33') > -1 && sw.indexOf('app.js?v=32') > -1);
+assert.ok(index.indexOf('styles.css?v=36') > -1 && index.indexOf('app.js?v=35') > -1);
+  assert.ok(sw.indexOf("gn-care-v37") > -1 && sw.indexOf('styles.css?v=36') > -1 && sw.indexOf('app.js?v=35') > -1);
     assert.ok(app.indexOf("Today\\'s ritual") < app.indexOf("</section>'+profileSetup()+"), 'daily ritual should appear before optional profile setup');
     assert.ok(app.includes("var MORE=['deals','timer','shelf','checker']"), 'deals should move into the mobile More menu');
 
@@ -1002,7 +1044,7 @@ assert.ok(index.indexOf('styles.css?v=33') > -1 && index.indexOf('app.js?v=32') 
 
   await t('sw caches deals assets and prefers a fresh deals.json', async () => {
     const sw = require('fs').readFileSync(require('path').join(__dirname, '../public/sw.js'), 'utf8');
-    assert.ok(sw.includes("const VERSION = 'gn-care-v34'"));
+    assert.ok(sw.includes("const VERSION = 'gn-care-v37'"));
     assert.ok(sw.includes('/deals.js') && sw.includes('/deals.css') && sw.includes('/deals.json'));
     assert.ok(/NETWORK_FIRST[\s\S]*\/deals\.json/.test(sw));
   });

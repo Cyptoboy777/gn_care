@@ -321,6 +321,37 @@
     });
     return out;
   }
+  /* ---- Shop filters. Everything is derived from catalog fields. Nothing is invented. ---- */
+  var FRESH_DAYS = 7;
+  /* A live Flipkart price counts only when it was checked in the last 7 days and the item was in stock. */
+  function isFresh(p, now) { return isLive(p) && p.fkInStock !== false && daysOld(p.fkCheckedOn, now) <= FRESH_DAYS; }
+  /* A discount is verified only when a fresh Flipkart check shows an MRP above the live price. */
+  function verifiedDiscount(p, now) {
+    if (!isFresh(p, now)) return 0;
+    var m = Number(p.fkMrp), x = Number(p.fkPrice);
+    if (!(m > 0) || !(x > 0) || m <= x) return 0;
+    return Math.round((m - x) / m * 100);
+  }
+  function hasActive(p, re) { return re.test(((p.actives || []).join(' ') + ' ' + (p.name || '')).toLowerCase()); }
+  /* Same ingredient rules as treatments() above. These are shopping hints, not medical claims. */
+  var CONCERNS = [
+    { id: 'oily', label: 'Oily skin', test: function (p) { return fitsSkin(p, 'Oily'); } },
+    { id: 'dry', label: 'Dry skin', test: function (p) { return fitsSkin(p, 'Dry') || hasActive(p, /ceramide/); } },
+    { id: 'acne', label: 'Acne-prone', test: function (p) { return hasActive(p, /bha|salicylic/); } },
+    { id: 'pigment', label: 'Dark spots', test: function (p) { return hasActive(p, /niacinamide|vitc|vitamin c/); } },
+    { id: 'sensitive', label: 'Sensitive skin', test: function (p) { return p.sens === true; } },
+    { id: 'sun', label: 'Sun care', test: function (p) { return p.cat === 'Sunscreen'; } }
+  ];
+  /* Price per 100 ml or 100 g from the pack size. Only simple sizes like "50 g" or "1 l"; anything else returns null. */
+  function unitPrice(p, now) {
+    var m = /^\s*(\d+(?:\.\d+)?)\s*(ml|g|l|kg)\s*$/i.exec(String((p && p.size) || ''));
+    if (!m) return null;
+    var qty = parseFloat(m[1]), u = m[2].toLowerCase();
+    if (u === 'l') { qty *= 1000; u = 'ml'; } else if (u === 'kg') { qty *= 1000; u = 'g'; }
+    var live = isFresh(p, now), price = live ? p.fkPrice : p.price;
+    if (!(qty > 0) || price == null || !isFinite(price)) return null;
+    return { per100: Math.round(price / qty * 100 * 10) / 10, unit: u, basis: live ? 'live' : 'approx' };
+  }
   /* Honest browse helpers for the Shop grid. sort=price uses Flipkart live price when present, else typical catalog price; unknown prices go last. No ratings or invented discounts. */
   function browseCatalog(products, opts) {
     opts = opts || {};
@@ -329,12 +360,16 @@
     var sort = opts.sort || 'match';
     var type = opts.type || '';
     var aud = opts.aud || 'any';
+    var maxPrice = Number(opts.maxPrice) > 0 ? Number(opts.maxPrice) : 0;
+    var concern = CONCERNS.filter(function (c) { return c.id === opts.concern; })[0] || null;
     var list = [];
     (products || []).forEach(function (p, i) {
       if (!p) return;
       if (cat && cat !== 'all' && p.cat !== cat) return;
       if (aud === 'women' && p.aud === 'men') return;
       if (aud === 'men' && p.aud === 'women') return;
+      if (concern && !concern.test(p)) return;
+      if (opts.live && !isFresh(p, opts.now)) return;
       if (q) {
         var hay = [p.brand, p.name, p.size, p.cat].join(' ').toLowerCase();
         if (hay.indexOf(q) < 0) return;
@@ -346,7 +381,12 @@
       if (p.price != null && isFinite(p.price)) return p.price;
       return Infinity;
     }
+    if (maxPrice) list = list.filter(function (x) { return priceOf(x.p) <= maxPrice; });
     list.sort(function (a, b) {
+      if (sort === 'discount') {
+        var dd = verifiedDiscount(b.p, opts.now) - verifiedDiscount(a.p, opts.now);
+        if (dd) return dd;
+      }
       if (sort === 'price') {
         var d = priceOf(a.p) - priceOf(b.p);
         if (d) return d;
@@ -359,7 +399,7 @@
     return list.map(function (x) { return x.p; });
   }
 
-  var api = { CORE: CORE, candidates: candidates, buildKit: buildKit, addOns: addOns, buyURL: buyURL, flipkartURL: flipkartURL, amazonDealsURL: amazonDealsURL, flipkartOffersURL: flipkartOffersURL, effPrice: effPrice, storeOffers: storeOffers, lowestOffer: lowestOffer, livePrice: livePrice, isLive: isLive, dealDiscount: dealDiscount, deals: deals, treatments: treatments, whyThis: whyThis, avoidTips: avoidTips, flipkartDealDiscount: flipkartDealDiscount, flipkartDeals: flipkartDeals, couponLive: couponLive, couponSave: couponSave, couponApprox: couponApprox, fashionLinks: fashionLinks, telegramURL: telegramURL, isoDay: isoDay, howToUse: howToUse, productAvoid: productAvoid, fitsSkin: fitsSkin, catalogCats: catalogCats, browseCatalog: browseCatalog };
+  var api = { CORE: CORE, candidates: candidates, buildKit: buildKit, addOns: addOns, buyURL: buyURL, flipkartURL: flipkartURL, amazonDealsURL: amazonDealsURL, flipkartOffersURL: flipkartOffersURL, effPrice: effPrice, storeOffers: storeOffers, lowestOffer: lowestOffer, livePrice: livePrice, isLive: isLive, dealDiscount: dealDiscount, deals: deals, treatments: treatments, whyThis: whyThis, avoidTips: avoidTips, flipkartDealDiscount: flipkartDealDiscount, flipkartDeals: flipkartDeals, couponLive: couponLive, couponSave: couponSave, couponApprox: couponApprox, fashionLinks: fashionLinks, telegramURL: telegramURL, isoDay: isoDay, howToUse: howToUse, productAvoid: productAvoid, fitsSkin: fitsSkin, catalogCats: catalogCats, browseCatalog: browseCatalog, isFresh: isFresh, verifiedDiscount: verifiedDiscount, unitPrice: unitPrice, CONCERNS: CONCERNS };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.GNPicks = api;
 })(typeof window !== 'undefined' ? window : this);

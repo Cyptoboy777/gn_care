@@ -269,7 +269,7 @@ function viewScan(){
   var routine=S.skin&&window.GNFaceScan?GNFaceScan.buildRoutine(S.skin.type,S.skin.flags,S.skin.sensitive||S.skin.sensitiveLeaning):{am:[],pm:[]};
   var col=function(title,list){return '<div><h3 class="t">'+title+'</h3><ul class="checks">'+list.map(function(s){return '<li>'+esc(s.n)+'</li>'}).join('')+'</ul></div>'};
   return head+(S.skin?('<section class="tile tile-hero" style="margin:0 auto 14px;width:100%"><h3 class="t">Your result</h3>'+faceMap()+'<div class="legend"><span><i style="background:var(--z-oil)"></i>Oily</span><span><i style="background:var(--z-dry)"></i>Dry</span><span><i style="background:var(--z-bal)"></i>Balanced</span></div><div class="result-t">'+esc(S.skin.type)+' skin</div><div class="row wrap" style="gap:6px">'+chips+'</div>'+meters+
-    '<p class="hint">This is a cosmetic estimate, not a medical diagnosis. Lighting affects results.</p></section>'+progressHTML()+
+    '<p class="hint">This is a cosmetic estimate, not a medical diagnosis. Lighting affects results.</p>'+(kitHtml?'<button type="button" class="btn" data-act="toKit">See my kit</button>':'')+'</section>'+progressHTML()+
     '<div class="scan-kit">'+kitHtml+'</div>'+
     (window.GNSkin?'<section class="tile" style="margin:14px auto 0;width:100%"><h3 class="t">Why this plan</h3><div class="answer">'+fmtAns(GNSkin.explain({type:S.skin.type,sensitive:S.skin.sensitive||S.skin.sensitiveLeaning,concerns:S.skin.flags||[]},copyLang))+'</div></section>':'')+
     '<section class="tile" style="margin:14px auto 0;width:100%;gap:16px"><h3 class="t">A simple AM and PM routine</h3><div class="routine-preview">'+col('Morning',routine.am)+col('Night',routine.pm)+'</div>'+
@@ -362,7 +362,7 @@ var picked=[];
 function key(a,b){return [a,b].sort().join('|')}
 /* ---------- shop: picks by skin type and budget ---------- */
 var PK={ai:'',err:'',busy:false,rated:false};
-var SH={q:'',cat:'all',sort:'match'};
+var SH={q:'',cat:'all',sort:'match',max:0,concern:'all',live:false,cmp:[]};
 var SKINS=['Oily','Dry','Combination','Normal'];
 var AUDS=[['any','Anyone'],['women','Women'],['men','Men']];
 var BUDGETS=[1000,1500,2500,4000];
@@ -374,7 +374,9 @@ function money(n){return '₹'+inr.format(Math.round(n))}
 function affTag(){return (window.GN_CONFIG&&GN_CONFIG.AFFILIATE_TAG)||''}
 function fkAff(){return (window.GN_CONFIG&&GN_CONFIG.FLIPKART_AFFID)||''}
 function priceTxt(p){
-  if(p.fkPrice!=null)return 'Flipkart '+money(p.fkPrice)+(p.fkCheckedOn?' · checked '+esc(p.fkCheckedOn):'');
+  if(p.fkPrice!=null){
+    var fresh=GNPicks.isFresh?GNPicks.isFresh(p):true;
+    return 'Flipkart '+money(p.fkPrice)+(p.fkCheckedOn?' · checked '+esc(p.fkCheckedOn):'')+(p.fkInStock===false?' · out of stock at last check':(fresh?'':' · may be out of date'))}
   return p.price!=null?'approx. '+money(p.price):'price varies';
 }
 function affDisc(){return 'As an Amazon Associate and Flipkart affiliate, GN Care earns from qualifying purchases.'}
@@ -470,7 +472,7 @@ function amzOffer(p){var o=GNPicks.storeOffers?GNPicks.storeOffers(p):[];for(var
 function amzLbl(p){var a=amzOffer(p);return a?'Buy on Amazon '+money(a.price):'Check price on Amazon'}
 function lowestChip(p){var l=GNPicks.lowestOffer&&GNPicks.lowestOffer(p);if(!l)return '';
   return '<span class="chip good">'+(l.tie?'Same price on Flipkart and Amazon':'Lowest on '+esc(l.store)+' · saves '+money(l.saves))+' · checked '+esc(l.checkedOn)+'</span>'}
-function fkLbl(p){return GNPicks.isLive&&GNPicks.isLive(p)?'Buy on Flipkart '+money(p.fkPrice):'Find on Flipkart'}
+function fkLbl(p){return GNPicks.isFresh?(GNPicks.isFresh(p)?'Buy on Flipkart '+money(p.fkPrice):'Find on Flipkart'):(GNPicks.isLive&&GNPicks.isLive(p)?'Buy on Flipkart '+money(p.fkPrice):'Find on Flipkart')}
 function buyBtn(p){
   return '<div class="btn-grid" style="justify-content:flex-start">'+
     '<a class="btn sm" href="'+esc(GNPicks.flipkartURL(p,fkAff()))+'" target="_blank" rel="sponsored nofollow noopener">'+fkLbl(p)+'</a>'+
@@ -489,10 +491,13 @@ function shopCard(p,type,opts){
         '<h4>'+esc(p.name||'')+'</h4>'+
         (bits.length?'<p class="hint">'+bits.join(' · ')+'</p>':'')+
         '<p class="shop-price">'+priceTxt(p)+'</p>'+
-        '<div class="row wrap" style="gap:6px">'+fitChip(p,type)+lowestChip(p)+(p.sens?'<span class="chip good">Sensitive-friendly</span>':'')+'</div>'+
+        '<div class="row wrap" style="gap:6px">'+fitChip(p,type)+dealChip(p)+lowestChip(p)+(p.sens?'<span class="chip good">Sensitive-friendly</span>':'')+'</div>'+
       '</div>'+
-    '</button></article>';
+    '</button>'+
+    '<button type="button" class="btn ghost sm shop-cmp" data-act="shopCmp" data-v="'+esc(p.id)+'" aria-pressed="'+(SH.cmp.indexOf(p.id)>-1)+'" aria-label="Compare '+esc((p.brand||'')+' '+(p.name||''))+'">'+(SH.cmp.indexOf(p.id)>-1?'Added to compare':'Compare')+'</button>'+
+    '</article>';
 }
+function dealChip(p){var d=GNPicks.verifiedDiscount?GNPicks.verifiedDiscount(p):0;return d?'<span class="chip good">'+d+'% off on Flipkart</span>':''}
 function productSheetHTML(p,type){
   var alts='';
   return '<div class="prod-sheet">'+productImg(p)+
@@ -512,7 +517,7 @@ function productSheetHTML(p,type){
 function shopList(){
   var all=window.GN_PRODUCTS||[];
   if(!(window.GNPicks&&GNPicks.browseCatalog))return all.slice();
-  return GNPicks.browseCatalog(all,{q:SH.q,cat:SH.cat,sort:SH.sort,type:kitType(),aud:kit().aud});
+  return GNPicks.browseCatalog(all,{q:SH.q,cat:SH.cat,sort:SH.sort,type:kitType(),aud:kit().aud,maxPrice:SH.max,concern:SH.concern,live:SH.live});
 }
 function shopCardsHTML(list,type){
   list=list||shopList();type=type||kitType();
@@ -536,15 +541,18 @@ function allProductsHTML(){
       '<button type="button" data-act="shopCat" data-v="all" aria-pressed="'+(SH.cat==='all')+'">All</button>'+
       cats.map(function(c){return '<button type="button" data-act="shopCat" data-v="'+esc(c)+'" aria-pressed="'+(SH.cat===c)+'">'+esc(c)+'</button>'}).join('')+
     '</div>'+
+    shopFiltersHTML()+
     '<div class="row sp wrap" style="gap:8px;align-items:center">'+
       '<div class="chips" role="group" aria-label="Sort">'+
         '<button type="button" data-act="shopSort" data-v="match" aria-pressed="'+(SH.sort==='match')+'">Best match</button>'+
         '<button type="button" data-act="shopSort" data-v="price" aria-pressed="'+(SH.sort==='price')+'">Price: low to high</button>'+
+        (shopHasDeals()?'<button type="button" data-act="shopSort" data-v="discount" aria-pressed="'+(SH.sort==='discount')+'">Verified discounts first</button>':'')+
       '</div>'+
       '<p class="hint" id="shop-count">'+shopCountText(list.length)+'</p>'+
     '</div>'+
     (!type?'<p class="hint">Pick a skin type above, or <a href="#scan" style="color:var(--acc)">take the face scan</a>, for a best-match order and fit chips.</p>':'')+
     '<div class="prod-grid" id="shop-grid">'+shopCardsHTML(list,type)+'</div>'+
+    '<div class="cmp-tray" id="cmp-tray" role="region" aria-label="Compare products">'+cmpTrayHTML()+'</div>'+
   '</section>';
 }
 function refreshShopGrid(){
@@ -554,6 +562,40 @@ function refreshShopGrid(){
   g.innerHTML=shopCardsHTML(list,kitType());
   if(c)c.textContent=shopCountText(list.length);
 }
+var SH_BANDS=[[0,'Any price'],[199,'Under ₹199'],[299,'Under ₹299'],[499,'Under ₹499']];
+function shopHasDeals(){return (window.GN_PRODUCTS||[]).some(function(p){return GNPicks.verifiedDiscount&&GNPicks.verifiedDiscount(p)>0})}
+function shopFiltersHTML(){
+  var cons=GNPicks.CONCERNS||[];
+  return '<div class="shop-filters">'+
+    '<div class="chips" role="group" aria-label="Budget">'+SH_BANDS.map(function(b){return '<button type="button" data-act="shopMax" data-v="'+b[0]+'" aria-pressed="'+(SH.max===b[0])+'">'+b[1]+'</button>'}).join('')+'</div>'+
+    '<div class="chips" role="group" aria-label="Skin concern">'+
+      '<button type="button" data-act="shopConcern" data-v="all" aria-pressed="'+(SH.concern==='all')+'">Any concern</button>'+
+      cons.map(function(c){return '<button type="button" data-act="shopConcern" data-v="'+esc(c.id)+'" aria-pressed="'+(SH.concern===c.id)+'">'+esc(c.label)+'</button>'}).join('')+
+    '</div>'+
+    '<div class="chips" role="group" aria-label="Price source"><button type="button" data-act="shopLive" aria-pressed="'+SH.live+'">Live Flipkart price only</button></div>'+
+    '<p class="hint">Concern filters are a shopping guide, not medical advice.</p>'+
+    '<details class="how"><summary>How these filters work</summary><p class="hint">Concern filters use the skin types and ingredients listed in our catalog. Price filters use the live Flipkart price when we have a recent one, otherwise the typical catalog price. Products with no known price are hidden when you pick a price. A discount is shown only when a recent Flipkart check confirms it.</p></details>'+
+  '</div>'}
+function cmpTrayHTML(){
+  var n=SH.cmp.length;
+  if(!n)return '<p class="hint">Tap Compare on 2 to 4 products to see them side by side.</p>';
+  return '<span><b>'+n+'</b> of 4</span><div class="row" style="gap:8px"><button type="button" class="btn ghost sm" data-act="cmpClear">Clear</button><button type="button" class="btn sm" data-act="cmpOpen"'+(n<2?' disabled aria-disabled="true"':'')+'>'+(n<2?'Pick one more':'Compare now')+'</button></div>'}
+function cmpHTML(items){
+  var dash='<span class="hint">Not listed</span>';
+  var rows=[
+    ['Price',function(p){return priceTxt(p)}],
+    ['Per 100 ml or g',function(p){var u=GNPicks.unitPrice(p);return u?money(u.per100)+' per 100 '+u.unit+(u.basis==='approx'?' (approx.)':''):dash}],
+    ['Verified discount',function(p){var d=GNPicks.verifiedDiscount(p);return d?d+'% off on Flipkart':'None verified'}],
+    ['Category',function(p){return esc(p.cat||'')||dash}],
+    ['Skin types it suits',function(p){return (p.skin&&p.skin.length)?esc(p.skin.join(', ')):dash}],
+    ['Key ingredients',function(p){return (p.actives&&p.actives.length)?esc(p.actives.join(', ')):dash}],
+    ['Marked sensitive-friendly',function(p){return p.sens?'Yes':'Not marked'}]
+  ];
+  var head='<tr><th scope="col"><span class="sr-only">Feature</span></th>'+items.map(function(p){return '<th scope="col"><span class="eyebrow">'+esc(p.brand||'')+'</span>'+esc(p.name||'')+'</th>'}).join('')+'</tr>';
+  var body=rows.map(function(r){return '<tr><th scope="row">'+r[0]+'</th>'+items.map(function(p){return '<td>'+r[1](p)+'</td>'}).join('')+'</tr>'}).join('');
+  var buy='<tr><th scope="row">Buy</th>'+items.map(function(p){return '<td>'+buyBtn(p)+'</td>'}).join('')+'</tr>';
+  return (items.length>1?'<p class="hint" style="margin-bottom:8px">Swipe sideways to see every product.</p>':'')+'<div class="cmp-wrap" role="region" aria-label="Product comparison, scroll sideways" tabindex="0"><table class="cmp"><thead>'+head+'</thead><tbody>'+body+buy+'</tbody></table></div>'+
+    '<p class="hint" style="margin-top:10px">Compare per 100 ml or g only between products with the same unit. Prices can change on the retailer site, so verify at checkout. This is a shopping comparison, not medical advice. '+affDisc()+'</p>'}
 function kitBuild(){var k=kit();return GNPicks.buildKit({type:kitType(),sens:kitSens(),budget:k.budget,swaps:k.swaps,have:shelfHave(),treat:true,concerns:kitConcerns()})}
 function kitPriceLbl(p){return GNPicks.isLive(p)?money(p.fkPrice)+' on Flipkart':(p.price!=null?'approx. '+money(p.price):'price varies, est. '+money(GNPicks.effPrice(p)))}
 function kitAIBox(r,type,sens){
@@ -570,7 +612,7 @@ function kitSummary(r,type,sens,budget){
   if(r.approx)note.push('“approx.” prices are typical catalog prices, not live.');
   note.push('Verify the price at checkout.');
   var bmsg=budget>0?(r.fits?'Fits your '+money(budget)+' budget.':'Above your '+money(budget)+' budget. The lowest kit is about '+money(r.min)+'.'):'No budget cap.';
-  return '<section class="tile kit-best"><p class="eyebrow">Our pick for '+esc(String(type).toLowerCase())+' skin'+(sens?' · sensitive':'')+'</p><h3 class="t">Your best kit</h3>'+
+  return '<section class="tile kit-best" id="kit-top"><p class="eyebrow">Our pick for '+esc(String(type).toLowerCase())+' skin'+(sens?' · sensitive':'')+'</p><h3 class="t">Your best kit</h3>'+
     '<ul class="kit-list">'+rows+'</ul>'+
     '<div class="row sp wrap kit-total"><div><span class="hint">Total'+(r.approx?' (approx.)':'')+'</span><span class="big num">'+money(r.total)+'</span></div><span class="chip '+(r.fits?'good':'warn')+'">'+esc(bmsg)+'</span></div>'+
     '<p class="hint">'+esc(note.join(' '))+' '+affDisc()+'</p>'+
@@ -930,7 +972,21 @@ var A={
  kPreset:function(v){kit().budget=+v;save();render()},
  kSwap:function(v,t){kit().swaps[t.dataset.c]=v;PK={ai:'',err:'',busy:false,rated:false};save();render()},
  shopCat:function(v){SH.cat=v||'all';render()},
- shopSort:function(v){SH.sort=v==='price'?'price':'match';render()},
+ shopSort:function(v){SH.sort=(v==='price'||v==='discount')?v:'match';render()},
+ shopMax:function(v){SH.max=+v||0;render()},
+ shopConcern:function(v){SH.concern=v||'all';render()},
+ shopLive:function(){SH.live=!SH.live;render()},
+ shopCmp:function(v,t){
+   var i=SH.cmp.indexOf(v);
+   if(i>-1)SH.cmp.splice(i,1);
+   else{if(SH.cmp.length>=4){toast('You can compare up to 4 products');return}SH.cmp.push(v)}
+   if(t){var on=SH.cmp.indexOf(v)>-1;t.setAttribute('aria-pressed',String(on));t.textContent=on?'Added to compare':'Compare'}
+   var tr=$('#cmp-tray');if(tr)tr.innerHTML=cmpTrayHTML()},
+ cmpClear:function(){SH.cmp=[];render()},
+ cmpOpen:function(){
+   var items=SH.cmp.map(function(id){return (window.GN_PRODUCTS||[]).filter(function(x){return x.id===id})[0]}).filter(Boolean);
+   if(items.length<2){toast('Pick at least 2 products');return}
+   openSheet('Compare products',cmpHTML(items))},
  openProduct:function(v){var p=(window.GN_PRODUCTS||[]).filter(function(x){return x.id===v})[0];if(!p)return;openSheet(p.brand||'Product',productSheetHTML(p,kitType()))},
  kitAI:function(){
    var k=kit(),r=kitBuild();if(!r.items.some(function(i){return i.item})){toast('Pick a skin type first');return}
@@ -997,6 +1053,7 @@ var A={
  scanBudget:function(v){scanBudget=+v;if(isNaN(scanBudget))scanBudget=0;render()},
  scanBack:function(){if(scanning)return;if(scanStep>1){scanStep--;render(true)}},
  scanRestart:function(){scanStep=1;scanErr='';routineSet=false;render(true)},
+ toKit:function(){var k=$('#kit-top');if(!k)return;var calm=S.motion===false||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);k.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'})},
  scanSkip:function(){if(scanning)return;clearScanPhoto();scanStep=2;render(true)},
  scanNext:function(){
    if(scanning)return;
