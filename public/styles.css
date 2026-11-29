@@ -570,3 +570,15 @@ a.btn{text-decoration:none}
 :root[data-theme="dark"] .tile-hero,:root[data-theme="dark"] .tile.kit-best{background:var(--glass)}
 :root[data-theme="dark"] .btn,:root[data-theme="dark"] .chips button[aria-pressed="true"],:root[data-theme="dark"] .dock button[aria-current="page"]{background:var(--acc);color:#0F1712}
 :root[data-theme="dark"] .btn.ghost,:root[data-theme="dark"] .chips button,:root[data-theme="dark"] .wd{background:rgba(255,255,255,.07);color:var(--fg)}
+
+/* Home hero image card + friendlier product-photo placeholders */
+.hero-photo{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/3;max-height:300px;margin:0 0 16px;box-shadow:0 14px 34px -18px rgba(10,40,22,.6);background:#1D4D31}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-photo-t{position:absolute;left:14px;right:14px;bottom:14px;color:#fff}
+.hero-photo-t h3{font-size:clamp(24px,7vw,32px);font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:0 0 12px}
+.hero-photo-t h3 span{font-weight:500;opacity:.9}
+.hero-cta{width:100%;justify-content:space-between;padding:8px 8px 8px 20px;background:rgba(15,25,18,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25)}
+.hero-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#fff;color:#111}
+.hero-cta i svg{width:20px;height:20px}
+@media (min-width:860px){.hero-photo{max-width:720px;max-height:340px}}
+.p-img.ph{background:linear-gradient(145deg,var(--mint),#BFE3C6);color:var(--acc)}
