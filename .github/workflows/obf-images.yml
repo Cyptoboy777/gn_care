@@ -1,0 +1,28 @@
+# Manual: finds Open Beauty Facts (ODbL) photos for catalog products that have none.
+# Opens a pull request; only exact brand + name + pack-size matches are applied. Review before merging.
+name: OBF images (manual)
+on:
+  workflow_dispatch:
+jobs:
+  match:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node scripts/match-obf-images.mjs --apply
+      - uses: actions/upload-artifact@v4
+        with:
+          name: obf-matches
+          path: scripts/out/obf-matches.json
+      - uses: peter-evans/create-pull-request@v6
+        with:
+          branch: bot/obf-images
+          title: 'Add verified Open Beauty Facts product photos'
+          commit-message: 'Add verified Open Beauty Facts product photos (ODbL)'
+          body: 'Only exact brand, name and pack-size matches. See the obf-matches artifact for "review" rows that need a human check.'
+          add-paths: public/catalog.json

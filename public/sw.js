@@ -1,8 +1,8 @@
 /* GN Care service worker: offline app shell. Bump VERSION when you change shell files. */
-const VERSION = 'gn-care-v40';
+const VERSION = 'gn-care-v41';
 try { importScripts('/remind.js'); } catch (e) { /* reminders are optional */ }
 const SHELL = [
-  '/', '/index.html', '/offline.html', '/styles.css?v=38', '/deals.css?v=31', '/app.js?v=37', '/i18n.js?v=1', '/img/hero.svg', '/config.js', '/consent.js', '/ads.js', '/label.js', '/products.js', '/catalog.json', '/deals.json', '/picks.js?v=32', '/deals.js', '/skin-knowledge.js', '/ondevice.js', '/facescan.js', '/remind.js',
+  '/', '/index.html', '/offline.html', '/styles.css?v=39', '/deals.css?v=31', '/app.js?v=38', '/i18n.js?v=1', '/img/hero.svg', '/config.js', '/consent.js', '/ads.js', '/label.js', '/products.js', '/catalog.json', '/deals.json', '/picks.js?v=32', '/deals.js', '/skin-knowledge.js', '/ondevice.js', '/facescan.js', '/remind.js',
   '/manifest.webmanifest', '/icons/icon.svg', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/apple-touch-icon.png'
 ];
 const NETWORK_FIRST = ['/config.js', '/ads.js', '/products.js', '/catalog.json', '/deals.json', '/consent.js'];

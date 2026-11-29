@@ -45,6 +45,8 @@ function prog(){
   var d=dayDone(today()),r={};var done=0,total=0;
   ['am','pm'].forEach(function(p){var ids=S.steps[p].map(function(s){return s.id});var n=(d[p]||[]).filter(function(i){return ids.indexOf(i)>-1}).length;r[p]={done:n,total:ids.length};done+=n;total+=ids.length});
   r.pct=total?done/total:0;return r}
+function stepIcon(n){var x=String(n||'').toLowerCase();return /sun|spf/.test(x)?'i-sun':/night|retinol|sleep|repair/.test(x)?'i-moon':/serum|vitamin|niacin|essence|toner|mist|water/.test(x)?'i-drop':/mask|exfol|scrub|peel|acid/.test(x)?'i-star':'i-leaf'}
+function dateStrip(){return '<div class="date-strip" role="list" aria-label="This week">'+lastDays(7).map(function(x){var t=x.k===today();return '<div class="ds'+(t?' today':'')+'" role="listitem"'+(t?' aria-current="date"':'')+'><span>'+['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][x.d.getDay()]+'</span><b class="num">'+x.d.getDate()+'</b><i class="'+(periodDone(x.k,'am')&&periodDone(x.k,'pm')?'on':'')+'" aria-hidden="true"></i></div>'}).join('')+'</div>'}
 function lastDays(n){var a=[];for(var i=n-1;i>=0;i--){var d=new Date();d.setDate(d.getDate()-i);a.push({k:dk(d),d:d})}return a}
 function streak(){var c=0,d=new Date();if(!dayComplete(dk(d)))d.setDate(d.getDate()-1);while(dayComplete(dk(d))){c++;d.setDate(d.getDate()-1);if(c>3650)break}return c}
 function waterLog(){var w=S.water[today()];return Array.isArray(w)?w:[]}
@@ -109,7 +111,7 @@ function viewHome(){
   var date=new Date().toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'});
   var wk=lastDays(7).map(function(x){
     var wd=['S','M','T','W','T','F','S'][x.d.getDay()];
-    return '<div class="wd'+(x.k===today()?' today':'')+'">'+wd+'<i><b class="'+(periodDone(x.k,'am')?'on':'')+'" title="Morning"></b><b class="'+(periodDone(x.k,'pm')?'on':'')+'" title="Night"></b></i></div>'}).join('');
+    return '<div class="wd'+(x.k===today()?' today':'')+'">'+wd+'<strong class="num">'+x.d.getDate()+'</strong><i><b class="'+(periodDone(x.k,'am')?'on':'')+'" title="Morning"></b><b class="'+(periodDone(x.k,'pm')?'on':'')+'" title="Night"></b></i></div>'}).join('');
   var cat=uvCat(S.uv.index);
   var ci=S.checkins[today()];
   var moods=['Rough','Dull','Okay','Good','Glowing'].map(function(m,i){return '<button data-act="checkin" data-v="'+(i+1)+'" aria-pressed="'+(ci===i+1)+'">'+m+'</button>'}).join('');
@@ -146,11 +148,11 @@ function viewRoutine(){
   var tips={am:'Order matters in the morning: lightest texture first, <b>sunscreen last</b>. Give vitamin C a minute to settle before moisturizer.',
             pm:'At night, cleanse first and put <b>treatments on dry skin</b>. Use exfoliants and retinol on different nights.'};
   var skinTip=S.skin?(' For your '+esc(S.skin.type.toLowerCase())+' skin: '+({Oily:'keep textures light and gel based.',Dry:'layer hydration under a richer cream.',Combination:'use lighter products on the T-zone and richer ones on the cheeks.',Normal:'keep it simple and add one active at a time.'}[S.skin.type]||'')):'';
-  return '<div class="head"><p class="eyebrow">Skin ritual</p><h2 class="page-h">Your <em>'+(period==='am'?'morning':'night')+'</em> steps</h2></div>'+
+  return '<div class="head"><p class="eyebrow">Skin ritual</p><h2 class="page-h">Your <em>'+(period==='am'?'morning':'night')+'</em> steps</h2></div>'+dateStrip()+
   '<div class="grid"><section class="tile s7" style="gap:16px">'+
     '<div class="row sp wrap"><div class="seg" data-i="'+(period==='am'?0:1)+'" role="group" aria-label="Routine time"><span class="pill"></span><button data-act="period" data-v="am" aria-pressed="'+(period==='am')+'">'+ico('i-sun')+'Morning</button><button data-act="period" data-v="pm" aria-pressed="'+(period==='pm')+'">'+ico('i-moon')+'Night</button></div><span class="chip num">'+n+' of '+steps.length+' done</span></div>'+
     '<div class="meter"><i style="width:'+(steps.length?n/steps.length*100:0)+'%"></i></div>'+
-    '<div class="list" style="gap:10px">'+(steps.length?steps.map(function(s,i){var on=done.indexOf(s.id)>-1;return '<div class="step'+(on?' done':'')+'"><span class="ix num">'+(i+1)+'</span><span class="nm">'+esc(s.n)+'</span><button class="x-btn" data-act="delStep" data-v="'+esc(s.id)+'" aria-label="Remove '+esc(s.n)+'">'+ico('i-x')+'</button>'+tgl(on,'step',s.id,s.n+(on?' done':' not done'),true)+'</div>'}).join(''):'<p class="hint">No steps yet. Add your first one below.</p>')+'</div>'+
+    '<div class="list" style="gap:10px">'+(steps.length?steps.map(function(s,i){var on=done.indexOf(s.id)>-1;return '<div class="step'+(on?' done':'')+'"><span class="thumb" aria-hidden="true">'+ico(stepIcon(s.n))+'</span><span class="nm"><small class="num">Step '+(i+1)+'</small>'+esc(s.n)+'</span><button class="x-btn" data-act="delStep" data-v="'+esc(s.id)+'" aria-label="Remove '+esc(s.n)+'">'+ico('i-x')+'</button>'+tgl(on,'step',s.id,s.n+(on?' done':' not done'),true)+'</div>'}).join(''):'<p class="hint">No steps yet. Add your first one below.</p>')+'</div>'+
     '<form class="inline-form" data-form="step"><input class="input" id="step-input" placeholder="Add a step, e.g. Eye cream" maxlength="60" autocomplete="off" aria-label="New step"><button class="btn" type="submit">'+ico('i-plus')+'Add</button></form>'+
   '</section>'+
   '<section class="tile s5"><h3 class="t">Guidance</h3><div class="tip">'+tips[period]+skinTip+'</div><div class="tip"><b>Rule of thumb:</b> thinnest to thickest, water-based before oil-based, and wait about 30 seconds between actives.</div><button class="btn ghost sm" data-act="resetDay" style="align-self:flex-start">'+ico('i-reset')+'Reset today</button></section></div>'}
