@@ -536,8 +536,8 @@ async function t(name, fn) {
     assert.ok(app.indexOf("kitHtml=kitSummary") > -1 && app.indexOf('kitOtherOptions(r.items') > -1);
     assert.ok(app.indexOf('kitProductGrid(r.items,S.skin.type)') < 0, 'do not render the same kit items again as a card grid on scan results');
     assert.ok(/text-overflow:\s*ellipsis/.test(css) && /\.p-img\.ph\{[^}]*overflow:\s*hidden/.test(css));
-assert.ok(index.indexOf('styles.css?v=36') > -1 && index.indexOf('app.js?v=36') > -1);
-  assert.ok(sw.indexOf("gn-care-v38") > -1 && sw.indexOf('styles.css?v=36') > -1 && sw.indexOf('app.js?v=36') > -1);
+assert.ok(index.indexOf('styles.css?v=37') > -1 && index.indexOf('app.js?v=36') > -1);
+  assert.ok(sw.indexOf("gn-care-v39") > -1 && sw.indexOf('styles.css?v=37') > -1 && sw.indexOf('app.js?v=36') > -1);
     assert.ok(app.indexOf("Today\\'s ritual") < app.indexOf("</section>'+profileSetup()+"), 'daily ritual should appear before optional profile setup');
     assert.ok(app.includes("var MORE=['deals','timer','shelf','checker']"), 'deals should move into the mobile More menu');
 
@@ -1055,7 +1055,7 @@ assert.ok(index.indexOf('styles.css?v=36') > -1 && index.indexOf('app.js?v=36') 
 
   await t('sw caches deals assets and prefers a fresh deals.json', async () => {
     const sw = require('fs').readFileSync(require('path').join(__dirname, '../public/sw.js'), 'utf8');
-    assert.ok(sw.includes("const VERSION = 'gn-care-v38'"));
+    assert.ok(sw.includes("const VERSION = 'gn-care-v39'"));
     assert.ok(sw.includes('/deals.js') && sw.includes('/deals.css') && sw.includes('/deals.json'));
     assert.ok(/NETWORK_FIRST[\s\S]*\/deals\.json/.test(sw));
   });
