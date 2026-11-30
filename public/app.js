@@ -152,6 +152,7 @@ function viewRoutine(){
   '<div class="grid"><section class="tile s7" style="gap:16px">'+
     '<div class="row sp wrap"><div class="seg" data-i="'+(period==='am'?0:1)+'" role="group" aria-label="Routine time"><span class="pill"></span><button data-act="period" data-v="am" aria-pressed="'+(period==='am')+'">'+ico('i-sun')+'Morning</button><button data-act="period" data-v="pm" aria-pressed="'+(period==='pm')+'">'+ico('i-moon')+'Night</button></div><span class="chip num">'+n+' of '+steps.length+' done</span></div>'+
     '<div class="meter"><i style="width:'+(steps.length?n/steps.length*100:0)+'%"></i></div>'+
+    (steps.length&&window.GNRitual?'<button class="btn" data-act="ritual" style="align-self:stretch">'+ico('i-play')+'Start guided ritual</button>':'')+
     '<div class="list" style="gap:10px">'+(steps.length?steps.map(function(s,i){var on=done.indexOf(s.id)>-1;return '<div class="step'+(on?' done':'')+'"><span class="thumb" aria-hidden="true">'+ico(stepIcon(s.n))+'</span><span class="nm"><small class="num">Step '+(i+1)+'</small>'+esc(s.n)+'</span><button class="x-btn" data-act="delStep" data-v="'+esc(s.id)+'" aria-label="Remove '+esc(s.n)+'">'+ico('i-x')+'</button>'+tgl(on,'step',s.id,s.n+(on?' done':' not done'),true)+'</div>'}).join(''):'<p class="hint">No steps yet. Add your first one below.</p>')+'</div>'+
     '<form class="inline-form" data-form="step"><input class="input" id="step-input" placeholder="Add a step, e.g. Eye cream" maxlength="60" autocomplete="off" aria-label="New step"><button class="btn" type="submit">'+ico('i-plus')+'Add</button></form>'+
   '</section>'+
@@ -1039,6 +1040,7 @@ var A={
    var wasComplete=periodDone(k,period);
    if(i>-1)arr.splice(i,1);else arr.push(v);save();render();
    if(!wasComplete&&periodDone(k,period))toast((period==='am'?'Morning':'Night')+' ritual complete')},
+ ritual:function(){var pr=period,k=today();var left=S.steps[pr].filter(function(s){return (dayDone(k)[pr]||[]).indexOf(s.id)<0});if(!window.GNRitual||!GNRitual.start({steps:left.length?left:S.steps[pr],sound:S.sound,buzz:buzz,onStepDone:function(id){var d=S.done[k]||(S.done[k]={am:[],pm:[]});var arr=d[pr]||(d[pr]=[]);if(arr.indexOf(id)<0)arr.push(id);save()},onClose:function(){render()}}))toast('Add a step first')},
  delStep:function(v){S.steps[period]=S.steps[period].filter(function(s){return s.id!==v});save();render()},
  resetDay:function(){delete S.done[today()];save();render();toast('Today reset')},
  water:function(v){buzz(10);S.lastWaterAt=Date.now();var l=waterLog().slice();l.push(+v);S.water[today()]=l;save();render();if(waterTotal()>=S.goal&&waterTotal()-(+v)<S.goal)toast('Daily water goal reached')},

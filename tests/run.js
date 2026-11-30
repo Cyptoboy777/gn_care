@@ -516,6 +516,15 @@ async function t(name, fn) {
     assert.strictEqual(judge(p, { code: '1', brands: 'La Roche-Posay', product_name: 'Cicaplast Baume B5+', quantity: '40 ml', image_front_url: 'https://m.media-amazon.com/x.jpg' }).status, 'reject');
     assert.deepStrictEqual(parseSize('1 L'), { n: 1000, u: 'ml' });
   });
+  await t('Guided ritual: step durations and plan', async () => {
+    global.window = global; delete require.cache[require.resolve('../public/ritual.js')]; require('../public/ritual.js');
+    const R = global.GNRitual;
+    assert.strictEqual(R.secsFor('Gentle cleanser'), 60); assert.strictEqual(R.secsFor('Sheet mask'), 600);
+    assert.strictEqual(R.secsFor('Sunscreen SPF 50'), 45); assert.strictEqual(R.secsFor('Something else'), 45);
+    assert.deepStrictEqual(R.plan([{ id: 'a', n: 'Toner' }]), [{ id: 'a', n: 'Toner', secs: 30 }]);
+    assert.strictEqual(R.start({ steps: [] }), false);
+    delete global.window; delete global.GNRitual;
+  });
   await t('i18n: Telugu and Hindi cover the same keys and fall back to English', async () => {
     global.window = global; global.localStorage = { getItem: () => null, setItem: () => {} }; global.document = { documentElement: {} };
     delete require.cache[require.resolve('../public/i18n.js')]; require('../public/i18n.js');
@@ -547,8 +556,8 @@ async function t(name, fn) {
     assert.ok(app.indexOf("kitHtml=kitSummary") > -1 && app.indexOf('kitOtherOptions(r.items') > -1);
     assert.ok(app.indexOf('kitProductGrid(r.items,S.skin.type)') < 0, 'do not render the same kit items again as a card grid on scan results');
     assert.ok(/text-overflow:\s*ellipsis/.test(css) && /\.p-img\.ph\{[^}]*overflow:\s*hidden/.test(css));
-assert.ok(index.indexOf('styles.css?v=39') > -1 && index.indexOf('app.js?v=38') > -1);
-  assert.ok(sw.indexOf("gn-care-v41") > -1 && sw.indexOf('styles.css?v=39') > -1 && sw.indexOf('app.js?v=38') > -1);
+assert.ok(index.indexOf('styles.css?v=40') > -1 && index.indexOf('app.js?v=39') > -1);
+  assert.ok(sw.indexOf("gn-care-v42") > -1 && sw.indexOf('styles.css?v=40') > -1 && sw.indexOf('app.js?v=39') > -1);
     assert.ok(app.indexOf("Today\\'s ritual") < app.indexOf("</section>'+profileSetup()+"), 'daily ritual should appear before optional profile setup');
     assert.ok(app.includes("var MORE=['deals','timer','shelf','checker']"), 'deals should move into the mobile More menu');
 
@@ -1066,7 +1075,7 @@ assert.ok(index.indexOf('styles.css?v=39') > -1 && index.indexOf('app.js?v=38') 
 
   await t('sw caches deals assets and prefers a fresh deals.json', async () => {
     const sw = require('fs').readFileSync(require('path').join(__dirname, '../public/sw.js'), 'utf8');
-    assert.ok(sw.includes("const VERSION = 'gn-care-v41'"));
+    assert.ok(sw.includes("const VERSION = 'gn-care-v42'"));
     assert.ok(sw.includes('/deals.js') && sw.includes('/deals.css') && sw.includes('/deals.json'));
     assert.ok(/NETWORK_FIRST[\s\S]*\/deals\.json/.test(sw));
   });
