@@ -71,6 +71,7 @@
     q = String(q || '').replace(/<\/?user_input>/gi, '').replace(/\s+/g, ' ').trim().slice(0, mode === 'decode' ? 1500 : mode === 'picks' ? 900 : 500);
     var lines = [];
     if (ctx) lines.push('Skin profile: ' + ctx.type + ' skin' + (ctx.sensitive ? ', sensitive' : '') + ', sun exposure ' + ['low', 'moderate', 'high'][ctx.sun] + (ctx.concerns && ctx.concerns.length ? ', concerns: ' + ctx.concerns.join(', ') : '') + '.');
+    if (ctx && ctx.owns && ctx.owns.length) lines.push('Products the user already owns (names they typed): ' + ctx.owns.join('; ') + '.');
     lines.push(mode === 'decode' ? 'Ingredient list:' : mode === 'picks' ? 'Skin profile and products:' : 'Question:');
     lines.push('<user_input>' + q + '</user_input>');
     return engine.chat.completions.create({

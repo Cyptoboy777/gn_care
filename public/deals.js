@@ -88,6 +88,7 @@
       '</div>';
     return '<article class="store-deals-card">' + img +
       '<div class="store-deals-body">' +
+      (function () { var m = typeof window !== 'undefined' && window.GNRestock ? window.GNRestock(it.title) : null; return m ? '<p class="store-deals-match"><span class="chip good" title="' + esc(m.why) + '">' + esc(m.t) + '</span></p>' : ''; })() +
       (it.brand ? '<p class="store-deals-brand">' + esc(it.brand) + '</p>' : '') +
       '<h3 class="store-deals-title">' + esc(it.title) + '</h3>' +
       price +

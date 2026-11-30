@@ -30,9 +30,8 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 /* ---------- helpers ---------- */
 function tr(k){return window.GNI18n?GNI18n.t(k):k}
 var TABS=[
-  {id:'home',n:'Home',i:'i-home'},{id:'routine',n:'Routine',i:'i-check'},{id:'scan',n:'Face Scan',i:'i-scan'},{id:'picks',n:'Shop',i:'i-tag'},
-  {id:'deals',n:'Deals',i:'i-tag'},
-  {id:'timer',n:'Timer',i:'i-timer'},{id:'shelf',n:'Shelf & ₹',i:'i-bag'},{id:'checker',n:'Coach',i:'i-flask'}];
+  {id:'home',n:'Today',i:'i-home'},{id:'scan',n:'Scan',i:'i-scan'},{id:'shelf',n:'Shelf',i:'i-bag'},{id:'checker',n:'Coach',i:'i-flask'},
+  {id:'deals',n:'Deals',i:'i-tag'},{id:'picks',n:'Shop',i:'i-tag'},{id:'timer',n:'Timer',i:'i-timer'}];
 var tab='home',period=new Date().getHours()<15?'am':'pm';
 var toastT;
 function buzz(ms){try{if(S.motion!==false&&navigator.vibrate&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))navigator.vibrate(ms||10)}catch(e){}}
@@ -72,7 +71,8 @@ function uvNextText(){
 function addMonths(s,m){var p=s.split('-').map(Number);return new Date(p[0],p[1]-1+m,p[2])}
 function daysLeft(it){if(!it.o)return null;return Math.ceil((addMonths(it.o,it.m).getTime()-Date.now())/86400000)}
 function monthlyCost(){return S.shelf.reduce(function(a,it){return a+(it.m>0?it.p/it.m:0)},0)}
-function shelfStatus(it){var d=daysLeft(it);if(d===null)return {t:'Unopened',c:''};if(d<0)return {t:'Expired '+(-d)+'d ago',c:'bad'};if(d<=30)return {t:d+' days left',c:'warn'};return {t:d+' days left',c:'good'}}
+function shelfStatus(it){var d=daysLeft(it);if(d===null)return {t:'Unopened',c:''};if(d<0)return {t:'Expired '+(-d)+'d ago',c:'bad'};if(d<=30)return {t:'Use soon · '+d+(d===1?' day':' days')+' left',c:'warn'};return {t:'Fresh · '+d+' days left',c:'good'}}
+function paoBar(it){var d=daysLeft(it);if(d===null)return '';var tot=Math.max(1,it.m*30.4),used=Math.min(100,Math.max(0,(1-d/tot)*100));return '<div class="meter pao '+(d<0?'over':d<=30?'warnbar':'')+'" role="img" aria-label="'+Math.round(used)+' percent of shelf life used"><i style="width:'+used.toFixed(0)+'%"></i></div>'}
 
 /* ---------- ring, glass ---------- */
 function ring(pct,size,main,sub,id){
@@ -123,6 +123,7 @@ function viewHome(){
     :('<p style="font-size:14px">A selfie or a short note, your budget, then a kit and a routine you can set in one tap.</p><button class="btn sm" data-act="nav" data-v="scan" style="align-self:flex-start">'+ico('i-scan')+'Start face scan</button> <button class="btn ghost sm" data-act="profileEdit" style="align-self:flex-start">Set preferences</button>');
   return '<div class="head"><p class="eyebrow">'+date+'</p><h2 class="page-h">'+greet+', <em>glow</em> on.</h2></div>'+
   '<section class="hero-photo"><img src="/img/hero.svg" alt="" width="400" height="300" decoding="async"><div class="hero-photo-t"><h3>Smart care for<br><span>healthier skin</span></h3><button type="button" class="btn hero-cta" data-act="nav" data-v="scan"><span>Start my journey</span><i aria-hidden="true">'+ico('i-scan')+'</i></button></div></section>'+
+  '<div id="routine-sec" class="today-routine">'+routineHead()+routineBody()+'</div>'+
   '<div class="grid">'+
   '<section class="tile tile-hero s7"><h3 class="t">'+ico('i-leaf')+'Today\'s ritual</h3><div class="hero-row">'+ring(p.pct,136,Math.round(p.pct*100)+'%','done')+
     '<div class="hero-copy"><div class="stat-line"><div><b class="num">'+p.am.done+'/'+p.am.total+'</b><span>Morning</span></div><div><b class="num">'+p.pm.done+'/'+p.pm.total+'</b><span>Night</span></div></div>'+
@@ -143,15 +144,19 @@ function viewHome(){
   (installHome())+ratePrompt()+'</div>'}
 
 function viewRoutine(){
+  return routineHead()+routineBody()}
+function routineHead(){return '<div class="head"><p class="eyebrow">Skin ritual</p><h2 class="page-h">Your <em>'+(period==='am'?'morning':'night')+'</em> steps</h2></div>'}
+function routineBody(){
   var d=dayDone(today()),steps=S.steps[period],done=d[period]||[];
   var n=steps.filter(function(s){return done.indexOf(s.id)>-1}).length;
   var tips={am:'Order matters in the morning: lightest texture first, <b>sunscreen last</b>. Give vitamin C a minute to settle before moisturizer.',
             pm:'At night, cleanse first and put <b>treatments on dry skin</b>. Use exfoliants and retinol on different nights.'};
   var skinTip=S.skin?(' For your '+esc(S.skin.type.toLowerCase())+' skin: '+({Oily:'keep textures light and gel based.',Dry:'layer hydration under a richer cream.',Combination:'use lighter products on the T-zone and richer ones on the cheeks.',Normal:'keep it simple and add one active at a time.'}[S.skin.type]||'')):'';
-  return '<div class="head"><p class="eyebrow">Skin ritual</p><h2 class="page-h">Your <em>'+(period==='am'?'morning':'night')+'</em> steps</h2></div>'+dateStrip()+
+  return dateStrip()+
   '<div class="grid"><section class="tile s7" style="gap:16px">'+
     '<div class="row sp wrap"><div class="seg" data-i="'+(period==='am'?0:1)+'" role="group" aria-label="Routine time"><span class="pill"></span><button data-act="period" data-v="am" aria-pressed="'+(period==='am')+'">'+ico('i-sun')+'Morning</button><button data-act="period" data-v="pm" aria-pressed="'+(period==='pm')+'">'+ico('i-moon')+'Night</button></div><span class="chip num">'+n+' of '+steps.length+' done</span></div>'+
     '<div class="meter"><i style="width:'+(steps.length?n/steps.length*100:0)+'%"></i></div>'+
+    routineClashHTML(period)+
     (steps.length&&window.GNRitual?'<button class="btn" data-act="ritual" style="align-self:stretch">'+ico('i-play')+'Start guided ritual</button>':'')+
     '<div class="list" style="gap:10px">'+(steps.length?steps.map(function(s,i){var on=done.indexOf(s.id)>-1;return '<div class="step'+(on?' done':'')+'"><span class="thumb" aria-hidden="true">'+ico(stepIcon(s.n))+'</span><span class="nm"><small class="num">Step '+(i+1)+'</small>'+esc(s.n)+'</span><button class="x-btn" data-act="delStep" data-v="'+esc(s.id)+'" aria-label="Remove '+esc(s.n)+'">'+ico('i-x')+'</button>'+tgl(on,'step',s.id,s.n+(on?' done':' not done'),true)+'</div>'}).join(''):'<p class="hint">No steps yet. Add your first one below.</p>')+'</div>'+
     '<form class="inline-form" data-form="step"><input class="input" id="step-input" placeholder="Add a step, e.g. Eye cream" maxlength="60" autocomplete="off" aria-label="New step"><button class="btn" type="submit">'+ico('i-plus')+'Add</button></form>'+
@@ -216,12 +221,16 @@ function faceMap(){
     '<svg class="map" viewBox="0 0 200 260" preserveAspectRatio="xMidYMid meet" aria-hidden="true">'+inner+'</svg>'+
     msg+(scanning?'<span class="laser"></span>':'')+'</div>'}
 /* Progress photo timeline: small JPEGs kept only in this browser (max 12). Never uploaded. */
+function metricsDelta(f,l){
+  if(!f.m||!l.m)return '';
+  var rows=[['Shine','shine'],['Redness','redness'],['Evenness','evenness'],['Under-eye darkness','dark']];
+  return '<div class="cmp-wrap"><table class="cmp mdelta"><caption class="hint">Camera estimates, 0 to 100. Light and angle change them, so treat them as a rough guide, not a medical result.</caption><thead><tr><th scope="col">Estimate</th><th scope="col">Before</th><th scope="col">Latest</th></tr></thead><tbody>'+rows.map(function(r){var d=l.m[r[1]]-f.m[r[1]];return '<tr><th scope="row">'+r[0]+'</th><td class="num">'+f.m[r[1]]+'</td><td class="num">'+l.m[r[1]]+' <small>('+(d>0?'+':'')+d+')</small></td></tr>'}).join('')+'</tbody></table></div>'}
 function progressHTML(){
   var P=S.progress||[];
   var add=photo?'<button class="btn sm" data-act="progSave">'+ico('i-plus')+'Add this photo to my timeline</button>':'';
   if(!P.length)return add?'<section class="tile" style="max-width:640px;margin:0 auto 14px;width:100%"><h3 class="t">Progress timeline</h3><p class="hint">Save a photo each week in the same light to see real change over time. Stored only on this phone.</p>'+add+'</section>':'';
   var first=P[0],last=P[P.length-1];
-  var cmp=P.length>1?'<div class="prog-cmp"><figure><img src="'+esc(first.img)+'" alt="First progress photo, '+esc(first.d)+'"><figcaption>First · '+esc(first.d)+'</figcaption></figure><figure><img src="'+esc(last.img)+'" alt="Latest progress photo, '+esc(last.d)+'"><figcaption>Latest · '+esc(last.d)+'</figcaption></figure></div>':'';
+  var cmp=P.length>1?'<div class="ba" style="--pos:50%"><img src="'+esc(first.img)+'" alt="Earliest saved photo, '+esc(first.d)+'"><img class="ba-top" src="'+esc(last.img)+'" alt="Latest saved photo, '+esc(last.d)+'"><span class="ba-tag l">Before</span><span class="ba-tag r">Latest</span><span class="ba-bar" aria-hidden="true"></span><input class="ba-range" type="range" min="0" max="100" value="50" data-ba aria-label="Slide to compare earliest and latest photo"></div>'+metricsDelta(first,last):'';
   return '<section class="tile" style="max-width:640px;margin:0 auto 14px;width:100%"><h3 class="t">Progress timeline</h3>'+cmp+
     '<div class="prog-row">'+P.map(function(x,i){return '<div class="prog-item"><img src="'+esc(x.img)+'" alt="Progress photo '+esc(x.d)+'" loading="lazy"><span class="hint">'+esc(x.d)+(x.t?' · '+esc(x.t):'')+'</span><div class="row" style="gap:4px"><a class="btn ghost sm" href="'+esc(x.img)+'" download="gn-care-'+esc(x.k)+'.jpg" aria-label="Download photo '+esc(x.d)+'">Save</a><button class="btn ghost sm" data-act="progDel" data-v="'+i+'" aria-label="Delete photo '+esc(x.d)+'">Delete</button></div></div>'}).join('')+'</div>'+
     add+'<p class="hint">Photos stay in this browser only. Use Save to keep a copy in your gallery.</p></section>'}
@@ -314,6 +323,12 @@ var CATS=['Cleanser','Toner','Serum','Moisturizer','Sunscreen','Mask','Body','Ha
 /* Clash check across shelf products, from active-ingredient words in the product names you typed. */
 var SHELF_ACT=[['retinol',/retin(ol|al|oid)|adapalene|tretinoin|bakuchiol/],['vitc',/vitamin ?c|vit ?c\b|ascorb|\bvc\b/],['aha',/\baha\b|glycolic|lactic|mandelic|peel/],['bha',/\bbha\b|salicylic/],['bp',/benzoyl|\bbpo?\b/],['niac',/niacinamide/],['ha',/hyaluronic|\bha\b/],['pep',/peptide/],['spf',/\bspf\b|sunscreen|sun ?block/]];
 function shelfActives(it){var n=(it.n+' '+(it.c==='Sunscreen'?'spf':'')).toLowerCase();return SHELF_ACT.filter(function(a){return a[1].test(n)}).map(function(a){return a[0]})}
+function routineClashHTML(per){
+  var who={};(S.steps[per]||[]).forEach(function(s){shelfActives({n:s.n}).forEach(function(x){(who[x]=who[x]||[]).push(s.n)})});
+  var ids=Object.keys(who);if(ids.length<2)return '';
+  var c=labelConflicts(ids).filter(function(x){return x.lv==='bad'||x.lv==='warn'}).slice(0,3);if(!c.length)return '';
+  var sk=S.skin&&S.skin.type?' on '+esc(S.skin.type.toLowerCase())+' skin':'';
+  return '<div class="res warn" role="status"><span class="tag">Heads up</span><div>'+c.map(function(x){return '<p><b>'+esc(who[x.a].join(', '))+' + '+esc(who[x.b].join(', '))+'</b> in the same '+(per==='am'?'morning':'night')+' routine may irritate'+sk+'. '+esc(x.tx)+' Try alternating nights.</p>'}).join('')+'</div></div>'}
 function shelfClashHTML(){
   var who={};S.shelf.forEach(function(it){shelfActives(it).forEach(function(a){(who[a]=who[a]||[]).push(it.n)})});
   var ids=Object.keys(who);if(ids.length<2)return '';
@@ -330,8 +345,8 @@ function viewShelf(){
     '<div class="meter '+(run>S.budget?'over':'')+'"><i style="width:'+Math.min(100,S.budget?run/S.budget*100:0)+'%"></i></div>'+
     '<p class="hint">'+(run>S.budget?'Over budget by ₹'+inr.format(Math.round(run-S.budget))+' a month.':'₹'+inr.format(Math.max(0,Math.round(S.budget-run)))+' left each month.')+' Running cost is each price divided by its months of use.</p>'+
     '<label class="f">Monthly budget (₹)<input class="input num" id="budget-input" type="number" min="0" step="50" value="'+S.budget+'" inputmode="numeric"></label>'+
-    '<div class="list" style="gap:10px"><div class="row sp"><span class="hint">Shelf value</span><b class="num">₹'+inr.format(total)+'</b></div>'+cats.map(function(c){return '<div><div class="row sp"><span style="font-size:13px;font-weight:600">'+c+'</span><span class="hint num">₹'+inr.format(by[c])+'</span></div><div class="meter"><i style="width:'+(total?by[c]/total*100:0)+'%"></i></div></div>'}).join('')+'</div></section>'+
-  '<section class="tile s7"><h3 class="t">Products ('+S.shelf.length+')</h3><div class="list">'+(items.length?items.map(function(it){var s=shelfStatus(it);return '<div class="li"><div class="grow"><b>'+esc(it.n)+(it.sample?'<span class="sample">Sample</span>':'')+'</b><span>'+esc(it.c)+' · ₹'+inr.format(it.p)+' · '+it.m+' mo after opening</span></div>'+(s.c?'<span class="chip '+s.c+'">'+s.t+'</span>':'<span class="chip">'+s.t+'</span>')+'<button class="x-btn" data-act="delItem" data-v="'+esc(it.id)+'" aria-label="Remove '+esc(it.n)+'">'+ico('i-x')+'</button></div>'}).join(''):'<p class="hint">Your shelf is empty. Add a product below.</p>')+'</div>'+
+    '<div class="list" style="gap:10px"><div class="row sp"><span class="hint">Shelf value</span><b class="num">₹'+inr.format(total)+'</b></div><div class="row sp"><span class="hint">Cost per day (all products)</span><b class="num">₹'+(run/30.4).toFixed(1)+'</b></div>'+cats.map(function(c){return '<div><div class="row sp"><span style="font-size:13px;font-weight:600">'+c+'</span><span class="hint num">₹'+inr.format(by[c])+'</span></div><div class="meter"><i style="width:'+(total?by[c]/total*100:0)+'%"></i></div></div>'}).join('')+'</div></section>'+
+  '<section class="tile s7"><h3 class="t">Products ('+S.shelf.length+')</h3><div class="list">'+(items.length?items.map(function(it){var s=shelfStatus(it);return '<div class="li"><div class="grow"><b>'+esc(it.n)+(it.sample?'<span class="sample">Sample</span>':'')+'</b><span>'+esc(it.c)+' · ₹'+inr.format(it.p)+' · '+it.m+' mo after opening · about ₹'+(it.p/(it.m*30.4)).toFixed(1)+'/day</span>'+paoBar(it)+'</div>'+(s.c?'<span class="chip '+s.c+'">'+s.t+'</span>':'<span class="chip">'+s.t+'</span>')+'<button class="x-btn" data-act="delItem" data-v="'+esc(it.id)+'" aria-label="Remove '+esc(it.n)+'">'+ico('i-x')+'</button></div>'}).join(''):'<p class="hint">Your shelf is empty. Add a product below.</p>')+'</div>'+
     '<form data-form="item" style="display:flex;flex-direction:column;gap:10px;margin-top:4px"><div class="cols2"><label class="f">Product<input class="input" id="item-name" required maxlength="50" placeholder="Niacinamide serum"></label>'+
     '<label class="f">Category<select class="input" id="item-cat">'+CATS.map(function(c){return '<option>'+c+'</option>'}).join('')+'</select></label>'+
     '<label class="f">Price (₹)<input class="input num" id="item-price" type="number" min="0" required inputmode="numeric" placeholder="599"></label>'+
@@ -726,7 +741,18 @@ function postJSON(url,body){
   return fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){
     return r.json().then(function(j){j.status=r.status;return j},function(){return {ok:false,msg:'The service is not available here yet.'}})
   },function(){return {ok:false,msg:'No connection. The label scan and Checker still work offline.'}})}
-function aiCtx(){return (S.skin&&S.aiProfile!==false)?{type:S.skin.type,sensitive:!!S.skin.sensitive,sun:S.skin.sun,concerns:(S.skin.flags||[]).slice(0,8)}:null}
+function aiCtx(){
+  if(!(S.skin&&S.aiProfile!==false))return null;
+  var m=S.skin.metrics&&S.skin.metrics.ok?S.skin.metrics:null;
+  var owns=S.shelf.filter(function(it){var d=daysLeft(it);return d===null||d>=0}).slice(0,8).map(function(it){return it.n});
+  return {type:S.skin.type,sensitive:!!S.skin.sensitive,sun:S.skin.sun,concerns:(S.skin.flags||[]).slice(0,8),owns:owns,scan:m?{shine:m.shine,redness:m.redness,evenness:m.evenness,circles:m.darkCircles}:null}}
+/* Restock hint for Deals cards: shelf items nearly empty or expired that match the deal's category, or the user's skin type in the title. */
+var CAT_RX={Cleanser:/cleans|face ?wash/i,Toner:/toner|essence|mist/i,Serum:/serum/i,Moisturizer:/moistur|cream|gel cream|lotion/i,Sunscreen:/sunscreen|spf|sun ?block/i,Mask:/\bmask\b/i};
+window.GNRestock=function(title){
+  title=String(title||'');
+  for(var i=0;i<S.shelf.length;i++){var it=S.shelf[i],d=daysLeft(it);if(d!==null&&d<=30&&CAT_RX[it.c]&&CAT_RX[it.c].test(title))return {kind:'restock',t:'Restock match',why:it.n+(d<0?' has expired':' has '+d+' days left')}}
+  if(S.skin&&S.skin.type&&new RegExp('\\b'+S.skin.type+'\\b','i').test(title))return {kind:'skin',t:S.skin.type+' skin match',why:'Product name mentions your skin type'};
+  return null};
 function thumbs(on,act){
   if(on)return '<p class="hint">Thanks for the feedback.</p>';
   return '<div class="row wrap" style="gap:8px"><span class="hint">Was this helpful?</span><button class="btn ghost sm" data-act="'+act+'" data-v="5">Yes</button><button class="btn ghost sm" data-act="'+act+'" data-v="1">No</button></div>'}
@@ -827,18 +853,20 @@ function viewChecker(){
 /* ---------- render / nav ---------- */
 function buildNav(){
   var side=TABS.map(function(t){return '<button data-act="nav" data-v="'+t.id+'" data-tab="'+t.id+'">'+ico(t.i)+'<span>'+esc(tr(t.n))+'</span>'+(t.id==='timer'?'<span class="dot" style="display:none"></span>':'')+'</button>'}).join('');
-  var dock=TABS.filter(function(t){return MORE.indexOf(t.id)<0}).map(function(t){return '<button data-act="nav" data-v="'+t.id+'" data-tab="'+t.id+'">'+ico(t.i)+'<span>'+esc(tr(t.n.replace(' & ₹','')))+'</span></button>'}).join('')+
-    '<button data-act="openMore" id="dock-more" aria-haspopup="dialog">'+ico('i-more')+'<span>More</span></button>';
+  var dock=TABS.filter(function(t){return MORE.indexOf(t.id)<0}).map(function(t){return '<button data-act="nav" data-v="'+t.id+'" data-tab="'+t.id+'">'+ico(t.i)+'<span>'+esc(tr(t.n.replace(' & ₹','')))+'</span></button>'}).join('');
   $('#nav-side').innerHTML=side;$('#nav-dock').innerHTML=dock}
-var MORE=['deals','timer','shelf','checker'];
-var TITLES={home:'Home',routine:'Routine',scan:'Face scan',picks:'Shop',deals:'Deals',timer:'Ritual timer',shelf:'Shelf and budget',checker:'Coach and checker'};
+var MORE=['picks','timer'];
+var TITLES={home:'Today',routine:'Today',scan:'Scan',picks:'Shop',deals:'Deals',timer:'Ritual timer',shelf:'Shelf and budget',checker:'Coach and checker'};
 function moreHTML(){
   return '<div class="more-list">'+TABS.filter(function(t){return MORE.indexOf(t.id)>-1}).map(function(t){return '<button class="more-item" data-act="moreGo" data-v="'+t.id+'"'+(t.id===tab?' aria-current="page"':'')+'>'+ico(t.i)+'<span>'+esc(tr(t.n))+'</span></button>'}).join('')+
     '<button class="more-item" data-act="openSettings">'+ico('i-gear')+'<span>Settings</span></button></div>'+
     '<div class="legal" style="margin-top:10px"><a href="/guides/">Guides</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/about">About</a></div>'}
 function mark(){
   document.querySelectorAll('[data-tab]').forEach(function(b){if(b.dataset.tab===tab)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
-  var dm=$('#dock-more');if(dm){if(MORE.indexOf(tab)>-1)dm.setAttribute('aria-current','page');else dm.removeAttribute('aria-current')}
+  var tm=$('#top-more');if(tm){if(MORE.indexOf(tab)>-1)tm.setAttribute('aria-current','page');else tm.removeAttribute('aria-current')}
+  var ts=$('#top-skin'),tk=$('#top-streak');
+  if(ts){ts.textContent=S.skin?S.skin.type:'No profile';ts.hidden=false}
+  if(tk){var n=streak();tk.hidden=!n;tk.textContent=n+(n===1?' day':' days')}
   document.title=(TITLES[tab]||'Home')+' · GN Care';
   $('#side-skin').textContent=S.skin?S.skin.type+(S.skin.sensitive?' · sensitive':''):'Not scanned yet'}
 function viewDeals(){return window.GNDeals?GNDeals.view():'<div class="head"><h2 class="page-h">Deals</h2><p class="hint">Deals will appear here after the next Flipkart sync.</p></div>'}
@@ -848,10 +876,13 @@ function render(anim){
   if(anim){v.classList.remove('rise');void v.offsetWidth;v.classList.add('rise')}else v.classList.remove('rise');
   mark();tickTimer();if(window.GNAds)GNAds.show(['home','picks','deals','checker'].indexOf(tab)>-1);remCheck()}
 var booted=false;
+var wantRoutine=false;
 function go(t,quiet){
+  if(t==='routine'){t='home';wantRoutine=true}
   if(!views[t])t='home';
   if(t!==tab||!quiet){tab=t}
   render(true);window.scrollTo(0,0);
+  if(wantRoutine){wantRoutine=false;var rs=$('#routine-sec');if(rs){var calm=S.motion===false||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);setTimeout(function(){rs.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'})},60)}}
   if(booted){var v=$('#view');try{v.focus({preventScroll:true})}catch(e){}}}
 function onHash(){var h=location.hash.replace('#','');go(views[h]?h:'home',true)}
 
@@ -1034,7 +1065,7 @@ var A={
    if(!resetArm){resetArm=true;t.textContent='Tap again to erase';clearTimeout(resetT);resetT=setTimeout(function(){resetArm=false;t.textContent='Reset'},3500);return}
    try{localStorage.removeItem(KEY)}catch(e){}S=defaults();picked=[];clearScanPhoto();scanMsg='';scanStep=1;scanNote='';scanBudget=1000;scanFlags=[];routineSet=false;resetArm=false;applyPrefs();$('#sheet').hidden=true;render(true);toast('Data cleared')},
  period:function(v){period=v;render(true)},
- goRoutine:function(v){period=v;A.nav('routine')},
+ goRoutine:function(v){period=v;wantRoutine=true;if(tab==='home'){render();var rs=$('#routine-sec');if(rs)rs.scrollIntoView({behavior:'smooth',block:'start'});wantRoutine=false}else A.nav('home')},
  step:function(v){buzz(10);
    var k=today(),d=S.done[k]||(S.done[k]={am:[],pm:[]});var arr=d[period]||(d[period]=[]);var i=arr.indexOf(v);
    var wasComplete=periodDone(k,period);
@@ -1050,7 +1081,7 @@ var A={
  photo:function(){var i=$('#photo-in');if(i)i.click()},
  progSave:function(){
    if(!photo)return;var P=S.progress=S.progress||[];
-   var put=function(url){var d=new Date();P.push({img:url,k:dk(d),d:d.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'}),t:S.skin?S.skin.type:''});while(P.length>12)P.shift();save();render();buzz(10);toast(P.length>1?'Added. Compare first and latest below':'Saved to your timeline')};
+   var put=function(url){var d=new Date();P.push({img:url,k:dk(d),d:d.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'}),t:S.skin?S.skin.type:'',m:(S.skin&&S.skin.metrics&&S.skin.metrics.ok)?{shine:Math.round(S.skin.metrics.shine),redness:Math.round(S.skin.metrics.redness),evenness:Math.round(S.skin.metrics.evenness),dark:Math.round(S.skin.metrics.darkCircles)}:null});while(P.length>12)P.shift();save();render();buzz(10);toast(P.length>1?'Added. Compare first and latest below':'Saved to your timeline')};
    if(window.GNFaceScan&&GNFaceScan.resizeDataUrl)GNFaceScan.resizeDataUrl(photo,320,0.7).then(put,function(){toast('Could not save this photo')});else toast('Could not save this photo')},
  progDel:function(v){var P=S.progress||[];P.splice(+v,1);save();render();toast('Photo deleted')},
  savePhoto:function(){
@@ -1140,6 +1171,7 @@ document.addEventListener('submit',function(e){
       else{FB.err=(j&&j.msg)||'We could not send your feedback. Please try again later.';refreshFB()}})}
   if(f==='timer'){var m=Math.max(1,Math.min(180,+$('#t-custom').value||1));T={label:'Custom timer',total:m*60,left:m*60,end:null,running:false};render()}});
 document.addEventListener('input',function(e){
+  var ba=e.target&&e.target.closest&&e.target.closest('[data-ba]');if(ba){ba.parentNode.style.setProperty('--pos',ba.value+'%');return}
   if(e.target.id==='label-in')LB.text=e.target.value;
   if(e.target.id==='coach-in')CO.q=e.target.value;
   if(e.target.id==='fb-msg')FB.msg=e.target.value;
