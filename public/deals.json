@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T05:27:06.727+05:30",
+  "fetchedAt": "2026-12-14T20:08:17.608+05:30",
   "source": "Flipkart Affiliate API",
   "disclaimer": "Prices are Flipkart listings as of the fetched date. Check the store at checkout. No ratings or coupons are invented.",
   "offersResolved": 0,
@@ -19,7 +19,7 @@
           "url": "https://www.flipkart.com/yazole-solid-men-round-neck-black-light-green-t-shirt/p/itm289cff89c8372?pid=TSHHFKT3AQMJNBT6&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "TSHHNHP4UUHHTFGT",
@@ -32,20 +32,33 @@
           "url": "https://www.flipkart.com/nook-self-design-men-henley-neck-black-t-shirt/p/itm9d4b1776db4f2?pid=TSHHNHP4UUHHTFGT&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "SHTHPJPE5YGYKK6S",
-          "title": "METRONAUT Men Checkered Casual Light Blue, White Shirt",
-          "brand": "METRONAUT",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/shirt/5/g/h/l-met-1-checks-metronaut-original-imahpjpeqfexywgz.jpeg?q=90",
-          "price": 317,
-          "mrp": 1799,
-          "discount": 82,
-          "url": "https://www.flipkart.com/metronaut-men-checkered-casual-light-blue-white-shirt/p/itma7654b29734ec?pid=SHTHPJPE5YGYKK6S&affid=thisisnarenda",
+          "id": "SHTHP4YNAAKQEEPT",
+          "title": "Roadster Men Striped Casual Purple Shirt",
+          "brand": "Roadster",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/shirt/4/i/c/xl-rd1-plain-dark-purple-roadster-original-imahp4ymq5ddsuw7.jpeg?q=90",
+          "price": 378,
+          "mrp": 1999,
+          "discount": 81,
+          "url": "https://www.flipkart.com/roadster-men-striped-casual-purple-shirt/p/itma9e435ead1427?pid=SHTHP4YNAAKQEEPT&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "SHTHP4YYSMH7HMZH",
+          "title": "Roadster Men Striped Casual Brown Shirt",
+          "brand": "Roadster",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/shirt/s/r/d/l-rd1-plain-coffee-brown-roadster-original-imahp4yykkzudmga.jpeg?q=90",
+          "price": 378,
+          "mrp": 1999,
+          "discount": 81,
+          "url": "https://www.flipkart.com/roadster-men-striped-casual-brown-shirt/p/itm4c1962f788330?pid=SHTHP4YYSMH7HMZH&affid=thisisnarenda",
+          "inStock": true,
+          "category": "men-clothing",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "SHTHP4Z3N8SWTBTW",
@@ -58,20 +71,7 @@
           "url": "https://www.flipkart.com/roadster-men-striped-casual-dark-green-shirt/p/itm778c511f8c432?pid=SHTHP4Z3N8SWTBTW&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "SHTGGY3HQEGEZ9Q4",
-          "title": "HIGHLANDER Men Solid Casual White Shirt",
-          "brand": "HIGHLANDER",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/shirt/e/5/1/-original-imahq5t5hqbsf69x.jpeg?q=90",
-          "price": 399,
-          "mrp": 1999,
-          "discount": 80,
-          "url": "https://www.flipkart.com/highlander-men-solid-casual-white-shirt/p/itmeb80f4c4151e8?pid=SHTGGY3HQEGEZ9Q4&affid=thisisnarenda",
-          "inStock": true,
-          "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "SHTHMYZSGGSBHMGJ",
@@ -84,7 +84,7 @@
           "url": "https://www.flipkart.com/metronaut-men-solid-casual-light-blue-shirt/p/itmaec1e3ba55886?pid=SHTHMYZSGGSBHMGJ&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "SHTHMYZSVQCHCCJT",
@@ -97,7 +97,7 @@
           "url": "https://www.flipkart.com/metronaut-men-solid-casual-grey-shirt/p/itm2cf29d919bede?pid=SHTHMYZSVQCHCCJT&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "SHTHMYZSAF4CVVPZ",
@@ -110,7 +110,7 @@
           "url": "https://www.flipkart.com/metronaut-men-solid-casual-white-shirt/p/itme148e5a7d0102?pid=SHTHMYZSAF4CVVPZ&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "SHTHMYZSWGP46SGA",
@@ -123,7 +123,7 @@
           "url": "https://www.flipkart.com/metronaut-men-solid-casual-dark-blue-shirt/p/itm596ef9ed25a3a?pid=SHTHMYZSWGP46SGA&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "SHTHMYZSDATY6VQR",
@@ -136,7 +136,20 @@
           "url": "https://www.flipkart.com/metronaut-men-solid-casual-yellow-shirt/p/itmf6ec7aae4b83d?pid=SHTHMYZSDATY6VQR&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "JEAHHF92HHTGNXU7",
+          "title": "HIGHLANDER Loose Fit Men Blue Jeans",
+          "brand": "HIGHLANDER",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/jean/k/g/8/30-phjn000679-highlander-original-imahhf9fnuvzvyk6.jpeg?q=90",
+          "price": 681,
+          "mrp": 3099,
+          "discount": 78,
+          "url": "https://www.flipkart.com/highlander-loose-fit-men-blue-jeans/p/itm882c6b350e23b?pid=JEAHHF92HHTGNXU7&affid=thisisnarenda",
+          "inStock": true,
+          "category": "men-clothing",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "JEAH4ZSMAHAMWP9Y",
@@ -149,7 +162,7 @@
           "url": "https://www.flipkart.com/highlander-straight-fit-men-black-jeans/p/itm9dfd6d23b77aa?pid=JEAH4ZSMAHAMWP9Y&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "TSHHS4QPENJRMJRR",
@@ -162,20 +175,7 @@
           "url": "https://www.flipkart.com/roadster-self-design-men-zip-neck-multicolor-t-shirt/p/itm96f96e5da63f7?pid=TSHHS4QPENJRMJRR&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "TSHHMZ7KYH3DSKYQ",
-          "title": "HeraDawn Self Design Men Henley Neck Blue T-Shirt",
-          "brand": "HeraDawn",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/t-shirt/z/v/a/l-wf-henley-the-modern-soul-original-imahh2f68tnnukde.jpeg?q=90",
-          "price": 361,
-          "mrp": 1599,
-          "discount": 77,
-          "url": "https://www.flipkart.com/heradawn-self-design-men-henley-neck-blue-t-shirt/p/itm651764b510062?pid=TSHHMZ7KYH3DSKYQ&affid=thisisnarenda",
-          "inStock": true,
-          "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "JEAHZB6XW88FF8R3",
@@ -188,7 +188,7 @@
           "url": "https://www.flipkart.com/roadster-straight-fit-men-black-jeans/p/itmec50c765e1f82?pid=JEAHZB6XW88FF8R3&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "TROGYY59ZUYHXWHX",
@@ -201,7 +201,7 @@
           "url": "https://www.flipkart.com/cyphus-regular-fit-men-cream-trousers/p/itm14b821e1cd2ab?pid=TROGYY59ZUYHXWHX&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "TSHHGUM6T7VWK227",
@@ -214,7 +214,7 @@
           "url": "https://www.flipkart.com/sti-self-design-men-round-neck-white-t-shirt/p/itm73c5ca8847ee4?pid=TSHHGUM6T7VWK227&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "JEAHF77SKUYYHFJF",
@@ -227,20 +227,33 @@
           "url": "https://www.flipkart.com/snitch-straight-fit-men-light-blue-jeans/p/itm25a0725a2e060?pid=JEAHF77SKUYYHFJF&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "TSHHHCYCBKSHHUCH",
-          "title": "3BROS Solid Men Polo Neck Purple T-Shirt",
-          "brand": "3BROS",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/t-shirt/m/y/c/xs-1088-3bros-resized-original-imahkgd5rmgrye6p.jpeg?q=90",
-          "price": 283,
-          "mrp": 999,
-          "discount": 72,
-          "url": "https://www.flipkart.com/3bros-solid-men-polo-neck-purple-t-shirt/p/itm8ea4431394f39?pid=TSHHHCYCBKSHHUCH&affid=thisisnarenda",
+          "id": "TROFGPJWBWTHQSMF",
+          "title": "AD & AV Regular Fit Men Black Trousers",
+          "brand": "AD & AV",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/trouser/g/v/0/36-t-130-trouser-baleno-black-aa-ad-av-resized-original-imahyhgvhsndzhjy.jpeg?q=90",
+          "price": 417,
+          "mrp": 1545,
+          "discount": 73,
+          "url": "https://www.flipkart.com/ad-av-regular-fit-men-black-trousers/p/itmfgpmyczzn5hyz?pid=TROFGPJWBWTHQSMF&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "TSHGRNMHHXM36YBN",
+          "title": "UNNIBERRY Striped Men Polo Neck Maroon T-Shirt",
+          "brand": "UNNIBERRY",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/t-shirt/u/m/2/m-mt3-mr-unniberry-original-imahc5b4hzshxhps.jpeg?q=90",
+          "price": 398,
+          "mrp": 1499,
+          "discount": 73,
+          "url": "https://www.flipkart.com/unniberry-striped-men-polo-neck-maroon-t-shirt/p/itm97bf5621c1238?pid=TSHGRNMHHXM36YBN&affid=thisisnarenda",
+          "inStock": true,
+          "category": "men-clothing",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "JEAHKKZGPGGARM32",
@@ -253,20 +266,7 @@
           "url": "https://www.flipkart.com/pepe-jeans-slim-men-black/p/itm26cb7c70e8016?pid=JEAHKKZGPGGARM32&affid=thisisnarenda",
           "inStock": true,
           "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "JEAHMFGM9FDVPZKN",
-          "title": "Pepe Jeans Straight Fit Men Grey Jeans",
-          "brand": "Pepe Jeans",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/jean/f/f/g/36-pm2085743q073000-pepe-jeans-original-imahmfghsezumetv.jpeg?q=90",
-          "price": 927,
-          "mrp": 3199,
-          "discount": 71,
-          "url": "https://www.flipkart.com/pepe-jeans-straight-fit-men-grey/p/itmb1208b4cf5701?pid=JEAHMFGM9FDVPZKN&affid=thisisnarenda",
-          "inStock": true,
-          "category": "men-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         }
       ]
     },
@@ -274,6 +274,58 @@
       "id": "women-clothing",
       "label": "Women's clothing",
       "items": [
+        {
+          "id": "KTAGYGBWCCHQFJWA",
+          "title": "his&her Women Embroidered Straight Kurta(Red)",
+          "brand": "his&her",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/kurta/v/v/o/-resized-original-imahf8k5vy6v3ukm.jpeg?q=90",
+          "price": 273,
+          "mrp": 2499,
+          "discount": 89,
+          "url": "https://www.flipkart.com/his-her-women-embroidered-straight-kurta/p/itmb29468fb7dc47?pid=KTAGYGBWCCHQFJWA&affid=thisisnarenda",
+          "inStock": true,
+          "category": "women-clothing",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "TOPHQFR6NPMCDNSE",
+          "title": "JR JEZREEL Casual Embroidered Women Red Top",
+          "brand": "JR JEZREEL",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/top/n/s/h/xl-1-v-neck-red1-top-s-jr-jezreel-original-imahqfr5wyfz4mgf.jpeg?q=90",
+          "price": 217,
+          "mrp": 1999,
+          "discount": 89,
+          "url": "https://www.flipkart.com/jr-jezreel-casual-embroidered-women-red-top/p/itm9e16736a25683?pid=TOPHQFR6NPMCDNSE&affid=thisisnarenda",
+          "inStock": true,
+          "category": "women-clothing",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "TOPHG6USNSMA4QKB",
+          "title": "JR JEZREEL Casual Embroidered Women Black Top",
+          "brand": "JR JEZREEL",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/top/6/1/y/xxl-1-v-neck-black1-top-s-jr-jezreel-original-imahpy4z7jdmzmut.jpeg?q=90",
+          "price": 224,
+          "mrp": 1999,
+          "discount": 89,
+          "url": "https://www.flipkart.com/jr-jezreel-casual-embroidered-women-black-top/p/itm800ead3d8cf87?pid=TOPHG6USNSMA4QKB&affid=thisisnarenda",
+          "inStock": true,
+          "category": "women-clothing",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "KTAHFFGGNW9JGNK3",
+          "title": "his&her Women Embroidered, Embellished Straight Kurta(Yellow)",
+          "brand": "his&her",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/kurta/a/5/5/4xl-pedembred-his-her-resized-original-imahffgheuhe62jh.jpeg?q=90",
+          "price": 298,
+          "mrp": 2499,
+          "discount": 88,
+          "url": "https://www.flipkart.com/his-her-women-embroidered-embellished-straight-kurta/p/itm18e3ad3d04eca?pid=KTAHFFGGNW9JGNK3&affid=thisisnarenda",
+          "inStock": true,
+          "category": "women-clothing",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
         {
           "id": "KTAHFFHGNGVWWVHT",
           "title": "his&her Women Embroidered, Embellished Straight Kurta(Red)",
@@ -285,46 +337,33 @@
           "url": "https://www.flipkart.com/his-her-women-embroidered-embellished-straight-kurta/p/itm32549b0195847?pid=KTAHFFHGNGVWWVHT&affid=thisisnarenda",
           "inStock": true,
           "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "TOPHQFR6NPMCDNSE",
-          "title": "JR JEZREEL Casual Embroidered Women Red Top",
-          "brand": "JR JEZREEL",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/top/n/s/h/xl-1-v-neck-red1-top-s-jr-jezreel-original-imahqfr5wyfz4mgf.jpeg?q=90",
-          "price": 236,
-          "mrp": 1999,
+          "id": "TOPHFMK9QGFPTBC8",
+          "title": "TUSI Casual Solid Women Black Top",
+          "brand": "TUSI",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/shopsy-t-shirt/t/n/i/l-349-kushi-flyer-resized-original-imah2bxux2stbgz5.jpeg?q=90",
+          "price": 186,
+          "mrp": 1599,
           "discount": 88,
-          "url": "https://www.flipkart.com/jr-jezreel-casual-embroidered-women-red-top/p/itm9e16736a25683?pid=TOPHQFR6NPMCDNSE&affid=thisisnarenda",
+          "url": "https://www.flipkart.com/tusi-casual-solid-women-black-top/p/itm35e3bc7343ca6?pid=TOPHFMK9QGFPTBC8&affid=thisisnarenda",
           "inStock": true,
           "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "TOPHG6USNSMA4QKB",
-          "title": "JR JEZREEL Casual Embroidered Women Black Top",
-          "brand": "JR JEZREEL",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/top/6/1/y/xxl-1-v-neck-black1-top-s-jr-jezreel-original-imahpy4z7jdmzmut.jpeg?q=90",
-          "price": 236,
+          "id": "DREHKKMQTDT3SVEX",
+          "title": "METRONAUT Women Fit and Flare Multicolor Maxi/Full Length Dress",
+          "brand": "METRONAUT",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/shopsy-dress/l/b/r/xxl-d21-m1-shopsy-zwerlon-original-imahkjzbemqtbbz7.jpeg?q=90",
+          "price": 288,
           "mrp": 1999,
-          "discount": 88,
-          "url": "https://www.flipkart.com/jr-jezreel-casual-embroidered-women-black-top/p/itm800ead3d8cf87?pid=TOPHG6USNSMA4QKB&affid=thisisnarenda",
+          "discount": 86,
+          "url": "https://www.flipkart.com/metronaut-women-fit-flare-multicolor-maxi-full-length-dress/p/itm1205ab9cb0c12?pid=DREHKKMQTDT3SVEX&affid=thisisnarenda",
           "inStock": true,
           "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "JEAHJ8Z5GVUVYFFK",
-          "title": "VBEAUTI Regular Women Grey Jeans",
-          "brand": "VBEAUTI",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/jean/e/j/e/42-1205rcdwh2025-r-code-by-the-roadster-life-co-original-imahj8vfgeszh2n9.jpeg?q=90",
-          "price": 615,
-          "mrp": 3999,
-          "discount": 85,
-          "url": "https://www.flipkart.com/vbeauti-regular-women-grey-jeans/p/itm73c821a6a5670?pid=JEAHJ8Z5GVUVYFFK&affid=thisisnarenda",
-          "inStock": true,
-          "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "DREHKKGKDB3P7N3A",
@@ -337,33 +376,33 @@
           "url": "https://www.flipkart.com/metronaut-women-fit-flare-brown-maxi-full-length-dress/p/itm5a901fa1e52eb?pid=DREHKKGKDB3P7N3A&affid=thisisnarenda",
           "inStock": true,
           "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "TOPH97YJRQQZPV6W",
-          "title": "RR SA KURTIS Casual Embroidered Women White Top",
-          "brand": "RR SA KURTIS",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/top/o/c/o/l-1-128-rr-sa-kurtis-original-imahmb647eupyapy.jpeg?q=90",
-          "price": 295,
-          "mrp": 1599,
-          "discount": 82,
-          "url": "https://www.flipkart.com/rr-sa-kurtis-casual-embroidered-women-white-top/p/itmf4b467bf99c8e?pid=TOPH97YJRQQZPV6W&affid=thisisnarenda",
-          "inStock": true,
-          "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "JEAHQDKCJH4UCFGB",
           "title": "MERCEL Loose Fit Women Black Jeans",
           "brand": "MERCEL",
           "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/jean/s/n/6/30-3101-black-mercel-original-imahqdkckfmsbe8d.jpeg?q=90",
-          "price": 746,
+          "price": 686,
           "mrp": 3999,
-          "discount": 81,
+          "discount": 83,
           "url": "https://www.flipkart.com/mercel-loose-fit-women-black-jeans/p/itmbb5ae76d16674?pid=JEAHQDKCJH4UCFGB&affid=thisisnarenda",
           "inStock": true,
           "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "TOPHQCH2FHEHZQPN",
+          "title": "Kavisaa Formal Striped Women Dark Blue Top",
+          "brand": "Kavisaa",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/top/f/u/a/xs-1-313-top-kavisaa-original-imahqchfkmdfsgj5.jpeg?q=90",
+          "price": 289,
+          "mrp": 1499,
+          "discount": 81,
+          "url": "https://www.flipkart.com/kavisaa-formal-striped-women-dark-blue-top/p/itm6cfff5fce2259?pid=TOPHQCH2FHEHZQPN&affid=thisisnarenda",
+          "inStock": true,
+          "category": "women-clothing",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "KTAHQXXZVQSJRQTY",
@@ -376,7 +415,7 @@
           "url": "https://www.flipkart.com/salwa-women-solid-straight-kurta/p/itmc1df843b1e6ca?pid=KTAHQXXZVQSJRQTY&affid=thisisnarenda",
           "inStock": true,
           "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "JEAHRZ7QSKXG56KQ",
@@ -389,7 +428,7 @@
           "url": "https://www.flipkart.com/kotty-wide-leg-women-black-jeans/p/itm0fba821ef635c?pid=JEAHRZ7QSKXG56KQ&affid=thisisnarenda",
           "inStock": true,
           "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "JEAHRPCFFZYT3GXS",
@@ -402,46 +441,20 @@
           "url": "https://www.flipkart.com/kotty-wide-leg-women-blue-jeans/p/itme4437b75ce9b4?pid=JEAHRPCFFZYT3GXS&affid=thisisnarenda",
           "inStock": true,
           "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "KTAHQH6MDCK9NFMM",
           "title": "JODAA Women Printed Anarkali Kurta(Black)",
           "brand": "JODAA",
           "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/kurta/f/j/e/l-gownblack-jodaa-original-imahqh6mmxhzhgka.jpeg?q=90",
-          "price": 406,
+          "price": 410,
           "mrp": 1999,
-          "discount": 80,
+          "discount": 79,
           "url": "https://www.flipkart.com/jodaa-women-printed-anarkali-kurta/p/itmd585d44384963?pid=KTAHQH6MDCK9NFMM&affid=thisisnarenda",
           "inStock": true,
           "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "KTAHFJUN7BBBCQJG",
-          "title": "Fyunl Women Printed Straight Kurta(Dark Blue)",
-          "brand": "Fyunl",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/kurta/q/n/c/l-kurta-106789-jsimar-original-imah8gf2phfcwzah.jpeg?q=90",
-          "price": 257,
-          "mrp": 1299,
-          "discount": 80,
-          "url": "https://www.flipkart.com/fyunl-women-printed-straight-kurta/p/itmdea1fee92c57d?pid=KTAHFJUN7BBBCQJG&affid=thisisnarenda",
-          "inStock": true,
-          "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "KTAHFJUHADFMGNKX",
-          "title": "Fyunl Women Printed Straight Kurta(Red)",
-          "brand": "Fyunl",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/kurta/g/h/z/xl-long-kurtis-fyunl-original-imahhzkg2vrh8gff.jpeg?q=90",
-          "price": 260,
-          "mrp": 1299,
-          "discount": 80,
-          "url": "https://www.flipkart.com/fyunl-women-printed-straight-kurta/p/itm932b3430b4f85?pid=KTAHFJUHADFMGNKX&affid=thisisnarenda",
-          "inStock": true,
-          "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "TOPHJ8CRP73VZAUY",
@@ -454,33 +467,46 @@
           "url": "https://www.flipkart.com/sasafaras-casual-solid-women-black-top/p/itmc356458cb7fe2?pid=TOPHJ8CRP73VZAUY&affid=thisisnarenda",
           "inStock": true,
           "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "DREHKHA3NGQHPGUS",
+          "id": "DREHKHA3G82ZQU8C",
           "title": "all about you Women A-line Brown Knee Length Dress",
           "brand": "all about you",
           "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/dress/u/f/j/s-37505893-all-about-you-original-imahkh6whd9ycayc.jpeg?q=90",
           "price": 430,
           "mrp": 1999,
           "discount": 78,
-          "url": "https://www.flipkart.com/all-you-women-a-line-brown-knee-length-dress/p/itm5626c9ad5b792?pid=DREHKHA3NGQHPGUS&affid=thisisnarenda",
+          "url": "https://www.flipkart.com/all-you-women-a-line-brown-knee-length-dress/p/itm5626c9ad5b792?pid=DREHKHA3G82ZQU8C&affid=thisisnarenda",
           "inStock": true,
           "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "KTAHHDK8XQNGRHKY",
-          "title": "Valveera Women Printed Straight Kurta(Light Blue)",
-          "brand": "Valveera",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/top/y/g/h/m-1-kp-dsd-top-3-valveera-original-imahkz4dwvzcq3fy.jpeg?q=90",
-          "price": 329,
-          "mrp": 1499,
+          "id": "KTAHFJUN7BBBCQJG",
+          "title": "Fyunl Women Printed Straight Kurta(Dark Blue)",
+          "brand": "Fyunl",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/kurta/q/n/c/l-kurta-106789-jsimar-original-imah8gf2phfcwzah.jpeg?q=90",
+          "price": 280,
+          "mrp": 1299,
           "discount": 78,
-          "url": "https://www.flipkart.com/valveera-women-printed-straight-kurta/p/itm2ce01fef3559c?pid=KTAHHDK8XQNGRHKY&affid=thisisnarenda",
+          "url": "https://www.flipkart.com/fyunl-women-printed-straight-kurta/p/itmdea1fee92c57d?pid=KTAHFJUN7BBBCQJG&affid=thisisnarenda",
           "inStock": true,
           "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "KTAHFJUHADFMGNKX",
+          "title": "Fyunl Women Printed Straight Kurta(Red)",
+          "brand": "Fyunl",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/kurta/g/h/z/xl-long-kurtis-fyunl-original-imahhzkg2vrh8gff.jpeg?q=90",
+          "price": 283,
+          "mrp": 1299,
+          "discount": 78,
+          "url": "https://www.flipkart.com/fyunl-women-printed-straight-kurta/p/itm932b3430b4f85?pid=KTAHFJUHADFMGNKX&affid=thisisnarenda",
+          "inStock": true,
+          "category": "women-clothing",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "TOPHJ5S3DDXEENMY",
@@ -493,7 +519,7 @@
           "url": "https://www.flipkart.com/kotty-casual-self-design-women-black-top/p/itme34ce7e005f7f?pid=TOPHJ5S3DDXEENMY&affid=thisisnarenda",
           "inStock": true,
           "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "JEAHJV2WXMDVZDNC",
@@ -506,33 +532,7 @@
           "url": "https://www.flipkart.com/dressberry-straight-fit-women-brown-jeans/p/itm3b048e9f75da8?pid=JEAHJV2WXMDVZDNC&affid=thisisnarenda",
           "inStock": true,
           "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "JEAHNPF4VQHFGE4Z",
-          "title": "KASHIAN Loose Fit Women Grey Jeans",
-          "brand": "KASHIAN",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/jean/m/f/f/34-j-nonstrech-02-grey-kashian-original-imahnzz6zhyybxba.jpeg?q=90",
-          "price": 463,
-          "mrp": 1999,
-          "discount": 77,
-          "url": "https://www.flipkart.com/kashian-loose-fit-women-grey-jeans/p/itm5acab4864216e?pid=JEAHNPF4VQHFGE4Z&affid=thisisnarenda",
-          "inStock": true,
-          "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "DREGW2SYFTWRH6ZV",
-          "title": "VEERANSU Women Fit and Flare Light Blue, White Above Knee/Mid Thigh Length Dress",
-          "brand": "VEERANSU",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/dress/k/g/r/xxl-qw1-veeransu-original-imahcghfugwhzhrh.jpeg?q=90",
-          "price": 469,
-          "mrp": 1999,
-          "discount": 77,
-          "url": "https://www.flipkart.com/veeransu-women-fit-flare-light-blue-white-above-knee-mid-thigh-length-dress/p/itm7463c4b7451f5?pid=DREGW2SYFTWRH6ZV&affid=thisisnarenda",
-          "inStock": true,
-          "category": "women-clothing",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         }
       ]
     },
@@ -541,17 +541,43 @@
       "label": "Laptops",
       "items": [
         {
+          "id": "COMHQY8BG7AAVSJX",
+          "title": "ASUS ExpertBook P1 Intel Core 3 100U - (8 GB/512 GB SSD/Windows 11 Home) P1503CVAYB-S73384WS Thin and Light Laptop(15.6 inch, Misty Grey, 1.63 Kg, With MS Office)",
+          "brand": "ASUS",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/computer/i/1/w/-original-imahs3nezcjdxhzz.jpeg?q=90",
+          "price": 49990,
+          "mrp": 95990,
+          "discount": 48,
+          "url": "https://www.flipkart.com/asus-expertbook-p1-intel-core-3-100u-8-gb-512-gb-ssd-windows-11-home-p1503cvayb-s73384ws-thin-light-laptop/p/itmd6098df77b3b8?pid=COMHQY8BG7AAVSJX&affid=thisisnarenda",
+          "inStock": true,
+          "category": "laptops",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
           "id": "COMHPQ7ZHJGYRJHH",
           "title": "GIGABYTE A16 Intel Core i5 13th Gen 13420H - (16 GB/512 GB SSD/Windows 11 Home/6 GB Graphics/NVIDIA GeForce RTX 4050) GAMING A16 CMHH2IN893SH Gaming Laptop(16 inch, Black Steel, 2.",
           "brand": "GIGABYTE",
           "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/computer/u/c/a/-original-imahr8vatsfguq7g.jpeg?q=90",
-          "price": 96990,
+          "price": 109990,
           "mrp": 199300,
-          "discount": 51,
+          "discount": 45,
           "url": "https://www.flipkart.com/gigabyte-a16-intel-core-i5-13th-gen-13420h-16-gb-512-gb-ssd-windows-11-home-6-graphics-nvidia-geforce-rtx-4050-gaming-cmhh2in893sh-laptop/p/itmc41c6d55b492f?pid=COMHPQ7ZHJGYRJHH&affid=thisisnarenda",
           "inStock": true,
           "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "COMHPE4FG5QGHGZH",
+          "title": "Acer Aspire 7 Intel Core 5 210H - (16 GB/512 GB SSD/Windows 11 Home/4 GB Graphics/NVIDIA GeForce RTX 3050) A715-79G Gaming Laptop(15.6 inch, Titanium Black, 1.99 kg)",
+          "brand": "Acer",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/computer/n/y/6/-original-imahr5drrgeak6nz.jpeg?q=90",
+          "price": 92990,
+          "mrp": 165990,
+          "discount": 44,
+          "url": "https://www.flipkart.com/acer-aspire-7-intel-core-5-210h-16-gb-512-gb-ssd-windows-11-home-4-graphics-nvidia-geforce-rtx-3050-a715-79g-gaming-laptop/p/itm16e348955bedb?pid=COMHPE4FG5QGHGZH&affid=thisisnarenda",
+          "inStock": true,
+          "category": "laptops",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "COMHPCMUDZ93GZRY",
@@ -564,33 +590,7 @@
           "url": "https://www.flipkart.com/acer-nitro-5-intel-core-i5-14th-gen-14450hx-16-gb-1-tb-ssd-windows-11-home-6-gb-graphics-nvidia-geforce-rtx-4050-an516-73g1-gaming-laptop/p/itm1f0997662756c?pid=COMHPCMUDZ93GZRY&affid=thisisnarenda",
           "inStock": true,
           "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "COMHGYAFJWATPZ8K",
-          "title": "ASUS ExpertBook P1 with 1 Yr ADP (i5 14th Gen) Intel Core 5 210H - (16 GB/512 GB SSD/Windows 11 Home) P1403CVA-S61565WS / P1403CVAYB-S62423WS Thin and Light Laptop(14 Inch, Misty G",
-          "brand": "ASUS",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/computer/q/m/t/-original-imahs3nedjwy4nxd.jpeg?q=90",
-          "price": 70990,
-          "mrp": 120990,
-          "discount": 41,
-          "url": "https://www.flipkart.com/asus-expertbook-p1-1-yr-adp-i5-14th-gen-intel-core-5-210h-16-gb-512-gb-ssd-windows-11-home-p1403cva-s61565ws-p1403cvayb-s62423ws-thin-light-laptop/p/itmd8d14da7d4e32?pid=COMHGYAFJWATPZ8K&affid=thisisnarenda",
-          "inStock": true,
-          "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "COMHHAFFWUT4K2XJ",
-          "title": "ASUS Vivobook 15 (2026) with Office 2024 + M365 Basic(i3 14th Gen) Intel Core 3 14th Gen 100U - (8 GB/512 GB SSD/Windows 11 Home) X1504VAP-BQ1321WS Thin and Light Laptop(15.6 inch,",
-          "brand": "ASUS",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/computer/g/p/b/-original-imahmbf8z3s94xxt.jpeg?q=90",
-          "price": 49990,
-          "mrp": 84990,
-          "discount": 41,
-          "url": "https://www.flipkart.com/asus-vivobook-15-2026-office-2024-m365-basic-i3-14th-gen-intel-core-3-gen-100u-8-gb-512-gb-ssd-windows-11-home-x1504vap-bq1321ws-thin-light-laptop/p/itmbbafb8a3c6fe8?pid=COMHHAFFWUT4K2XJ&affid=thisisnarenda",
-          "inStock": true,
-          "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "COMHPCMUDUR3HZM5",
@@ -603,7 +603,20 @@
           "url": "https://www.flipkart.com/acer-nitro-5-intel-core-i7-14th-gen-14650hx-16-gb-1-tb-ssd-windows-11-home-6-gb-graphics-nvidia-geforce-rtx-4050-an516-73g1-gaming-laptop/p/itm96931b0cabc02?pid=COMHPCMUDUR3HZM5&affid=thisisnarenda",
           "inStock": true,
           "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "COMHHAFFWUT4K2XJ",
+          "title": "ASUS Vivobook 15 (2026) with Office 2024 + M365 Basic(i3 14th Gen) Intel Core 3 14th Gen 100U - (8 GB/512 GB SSD/Windows 11 Home) X1504VAP-BQ1321WS Thin and Light Laptop(15.6 inch,",
+          "brand": "ASUS",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/computer/g/p/b/-original-imahmbf8z3s94xxt.jpeg?q=90",
+          "price": 52990,
+          "mrp": 84990,
+          "discount": 38,
+          "url": "https://www.flipkart.com/asus-vivobook-15-2026-office-2024-m365-basic-i3-14th-gen-intel-core-3-gen-100u-8-gb-512-gb-ssd-windows-11-home-x1504vap-bq1321ws-thin-light-laptop/p/itmbbafb8a3c6fe8?pid=COMHHAFFWUT4K2XJ&affid=thisisnarenda",
+          "inStock": true,
+          "category": "laptops",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "COMHPKRTXGPRHUBT",
@@ -616,46 +629,20 @@
           "url": "https://www.flipkart.com/hp-victus-intel-core-5-210h-24-gb-512-gb-ssd-windows-11-home-6-graphics-nvidia-geforce-rtx-4050-15-fa2506tx-gaming-laptop/p/itmc708f3e4804ee?pid=COMHPKRTXGPRHUBT&affid=thisisnarenda",
           "inStock": true,
           "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "COMHPE4FG5QGHGZH",
-          "title": "Acer Aspire 7 Intel Core 5 210H - (16 GB/512 GB SSD/Windows 11 Home/4 GB Graphics/NVIDIA GeForce RTX 3050) A715-79G Gaming Laptop(15.6 inch, Titanium Black, 1.99 kg)",
-          "brand": "Acer",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/computer/n/y/6/-original-imahr5drrgeak6nz.jpeg?q=90",
-          "price": 81990,
-          "mrp": 130990,
-          "discount": 37,
-          "url": "https://www.flipkart.com/acer-aspire-7-intel-core-5-210h-16-gb-512-gb-ssd-windows-11-home-4-graphics-nvidia-geforce-rtx-3050-a715-79g-gaming-laptop/p/itm16e348955bedb?pid=COMHPE4FG5QGHGZH&affid=thisisnarenda",
-          "inStock": true,
-          "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "COMHPGEHCP3M2MHQ",
-          "title": "ASUS TUF Gaming A16 (2026) AMD Ryzen 7 260 - (16 GB/512 GB SSD/Windows 11 Home/8 GB Graphics/NVIDIA GeForce RTX 5050/144 Hz) FA608UHI-TU238WS Gaming Laptop(16 inch, Jaeger Gray, 2.",
-          "brand": "ASUS",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/computer/i/p/w/-original-imahq92vrxszekgz.jpeg?q=90",
-          "price": 175090,
-          "mrp": 259990,
-          "discount": 33,
-          "url": "https://www.flipkart.com/asus-tuf-gaming-a16-2026-amd-ryzen-7-260-16-gb-512-gb-ssd-windows-11-home-8-graphics-nvidia-geforce-rtx-5050-144-hz-fa608uhi-tu238ws-laptop/p/itm694a6ad23b5b9?pid=COMHPGEHCP3M2MHQ&affid=thisisnarenda",
-          "inStock": true,
-          "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "COMHPQ7ZHBNU9UBW",
           "title": "GIGABYTE GAMING A16 AMD Ryzen 7 260 - (16 GB/512 GB SSD/Windows 11 Home/8 GB Graphics/NVIDIA GeForce RTX 5060) GAMING A16 3VHK3IN893SH Gaming Laptop(16 inch, Black Steel, 2.2 kg)",
           "brand": "GIGABYTE",
           "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/computer/u/c/a/-original-imahr8vatsfguq7g.jpeg?q=90",
-          "price": 137990,
+          "price": 149990,
           "mrp": 207000,
-          "discount": 33,
+          "discount": 28,
           "url": "https://www.flipkart.com/gigabyte-gaming-a16-amd-ryzen-7-260-16-gb-512-gb-ssd-windows-11-home-8-graphics-nvidia-geforce-rtx-5060-3vhk3in893sh-laptop/p/itm13d22b42f6ffb?pid=COMHPQ7ZHBNU9UBW&affid=thisisnarenda",
           "inStock": true,
           "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "COMHJQRFSDAZZ4ZQ",
@@ -668,7 +655,7 @@
           "url": "https://www.flipkart.com/hp-hyperx-omen-intel-core-i7-14th-gen-14650hx-24-gb-1-tb-ssd-windows-11-home-8-gb-graphics-nvidia-geforce-rtx-5060-15-ga0005tx-gaming-laptop/p/itm4d467194a6020?pid=COMHJQRFSDAZZ4ZQ&affid=thisisnarenda",
           "inStock": true,
           "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "COMHGWQESQN4BAHV",
@@ -681,33 +668,33 @@
           "url": "https://www.flipkart.com/hp-victus-intel-core-i5-13th-gen-13420-h-16-gb-512-gb-ssd-windows-11-home-6-graphics-nvidia-geforce-rtx-3050-15-fa2196tx-15-fa2197tx-gaming-laptop/p/itm8143e1b0af034?pid=COMHGWQESQN4BAHV&affid=thisisnarenda",
           "inStock": true,
           "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "COMHBGQ4EJZZCR3C",
+          "title": "ASUS ROG Strix G16 (2025) with Office 2024 + M365 Basic* AMD Ryzen 9 16 Core 8940HX - (16 GB/1 TB SSD/Windows 11 Home/12 GB Graphics/NVIDIA GeForce RTX 5070 Ti/165 Hz/140 W) G614PR",
+          "brand": "ASUS",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/computer/k/5/m/-original-imahrx7gafvgghhe.jpeg?q=90",
+          "price": 299990,
+          "mrp": 359990,
+          "discount": 17,
+          "url": "https://www.flipkart.com/asus-rog-strix-g16-2025-office-2024-m365-basic-amd-ryzen-9-16-core-8940hx-16-gb-1-tb-ssd-windows-11-home-12-gb-graphics-nvidia-geforce-rtx-5070-ti-165-hz-140-w-g614pr-rv032ws-gaming-laptop/p/itm2ba68f87808a6?pid=COMHBGQ4EJZZCR3C&affid=thisisnarenda",
+          "inStock": true,
+          "category": "laptops",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "COMGZUYDGFJGHZR4",
           "title": "Samsung Galaxy Book4 Metal Intel Core i5 13th Gen 1335U - (16 GB/512 GB SSD/Windows 11 Home) NP750XGJ Thin and Light Laptop(15.6 Inch, Gray, 1.55 Kg, With MS Office)",
           "brand": "Samsung",
           "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/minutes_enrichment_original/-enriched-original-COMGZUYDGFJGHZR4_0.jpg?q=90",
-          "price": 64990,
+          "price": 68990,
           "mrp": 82789,
-          "discount": 21,
+          "discount": 17,
           "url": "https://www.flipkart.com/samsung-galaxy-book4-metal-intel-core-i5-13th-gen-1335u-16-gb-512-gb-ssd-windows-11-home-np750xgj-thin-light-laptop/p/itm1df5212efb9fc?pid=COMGZUYDGFJGHZR4&affid=thisisnarenda",
           "inStock": true,
           "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "COMGZUYDYPUZAAXD",
-          "title": "Samsung Galaxy Book4 Metal Intel Core i7 13th Gen 1355U - (16 GB/512 GB SSD/Windows 11 Home) NP750XGJ-KG3IN / NP750XGJ-LG3IN / NP750XGJ-LG8IN Thin and Light Laptop(15.6 Inch, Gray,",
-          "brand": "Samsung",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/computer/f/t/d/-enriched-transparent-original-imahg5fxya83gevp.png?q=90",
-          "price": 76490,
-          "mrp": 89689,
-          "discount": 15,
-          "url": "https://www.flipkart.com/samsung-galaxy-book4-metal-intel-core-i7-13th-gen-1355u-16-gb-512-gb-ssd-windows-11-home-np750xgj-kg3in-np750xgj-lg3in-np750xgj-lg8in-thin-light-laptop/p/itm1df5212efb9fc?pid=COMGZUYDYPUZAAXD&affid=thisisnarenda",
-          "inStock": true,
-          "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "COMHZQX4TQ3P9H3Z",
@@ -720,7 +707,7 @@
           "url": "https://www.flipkart.com/apple-macbook-neo-a18-pro-2026-pro-8-gb-512-gb-ssd-tahoe-mhfg4hn-a/p/itmf87d0895be647?pid=COMHZQX4TQ3P9H3Z&affid=thisisnarenda",
           "inStock": true,
           "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "COMHZQX42XFPXDAE",
@@ -733,7 +720,7 @@
           "url": "https://www.flipkart.com/apple-macbook-neo-a18-pro-2026-pro-8-gb-256-gb-ssd-tahoe-mhff4hn-a/p/itm8c46a289d349a?pid=COMHZQX42XFPXDAE&affid=thisisnarenda",
           "inStock": true,
           "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "COMHZQX4DAXF5U9M",
@@ -746,7 +733,7 @@
           "url": "https://www.flipkart.com/apple-macbook-neo-a18-pro-2026-pro-8-gb-256-gb-ssd-tahoe-mhfh4hn-a/p/itmca8bd5b2e2477?pid=COMHZQX4DAXF5U9M&affid=thisisnarenda",
           "inStock": true,
           "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "COMHZQX4SVZYKGJY",
@@ -759,7 +746,7 @@
           "url": "https://www.flipkart.com/apple-macbook-neo-a18-pro-2026-pro-8-gb-256-gb-ssd-tahoe-mhfd4hn-a/p/itm31e1db14c31e1?pid=COMHZQX4SVZYKGJY&affid=thisisnarenda",
           "inStock": true,
           "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "COMHZQX4YFJWRPYZ",
@@ -772,7 +759,7 @@
           "url": "https://www.flipkart.com/apple-macbook-neo-a18-pro-2026-pro-8-gb-256-gb-ssd-tahoe-mhfa4hn-a/p/itm9fce39e65bd7e?pid=COMHZQX4YFJWRPYZ&affid=thisisnarenda",
           "inStock": true,
           "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "COMHZQX48T78QSFH",
@@ -785,20 +772,33 @@
           "url": "https://www.flipkart.com/apple-macbook-air-m5-2026-m5-16-gb-512-gb-ssd-tahoe-mdhh4hn-a/p/itm5a19d35343c46?pid=COMHZQX48T78QSFH&affid=thisisnarenda",
           "inStock": true,
           "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "COMHPE4FNVZPYDQ6",
-          "title": "Acer Aspire 7 Intel Core 7 240H - (16 GB/512 GB SSD/Windows 11 Home/4 GB Graphics/NVIDIA GeForce RTX 3050) A715-79G Gaming Laptop(15.6 inch, Flame Black, 1.99 kg)",
-          "brand": "Acer",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/computer/h/z/1/-original-imahrbzeecuq3uuh.jpeg?q=90",
-          "price": 140999,
-          "mrp": 140999,
-          "discount": null,
-          "url": "https://www.flipkart.com/acer-aspire-7-intel-core-240h-16-gb-512-gb-ssd-windows-11-home-4-graphics-nvidia-geforce-rtx-3050-a715-79g-gaming-laptop/p/itmaeb55e53ac68c?pid=COMHPE4FNVZPYDQ6&affid=thisisnarenda",
+          "id": "COMGZUYDYPUZAAXD",
+          "title": "Samsung Galaxy Book4 Metal Intel Core i7 13th Gen 1355U - (16 GB/512 GB SSD/Windows 11 Home) NP750XGJ-KG3IN / NP750XGJ-LG3IN / NP750XGJ-LG8IN Thin and Light Laptop(15.6 Inch, Gray,",
+          "brand": "Samsung",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/computer/f/t/d/-enriched-transparent-original-imahg5fxya83gevp.png?q=90",
+          "price": 84990,
+          "mrp": 89689,
+          "discount": 5,
+          "url": "https://www.flipkart.com/samsung-galaxy-book4-metal-intel-core-i7-13th-gen-1355u-16-gb-512-gb-ssd-windows-11-home-np750xgj-kg3in-np750xgj-lg3in-np750xgj-lg8in-thin-light-laptop/p/itm1df5212efb9fc?pid=COMGZUYDYPUZAAXD&affid=thisisnarenda",
           "inStock": true,
           "category": "laptops",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "COMHCQ4TNZJDSNGQ",
+          "title": "MSI Katana 15 Intel Core i5 13th Gen 13420H - (16 GB/1 TB SSD/Windows 11 Home/6 GB Graphics/NVIDIA GeForce RTX 3050/144 Hz/75 W) Katana 15 B13UDXK Gaming Laptop(15.6 Inch, Black, 2",
+          "brand": "MSI",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/computer/u/z/z/-original-imahgfdfhgfddc5j.jpeg?q=90",
+          "price": 94990,
+          "mrp": 94990,
+          "discount": null,
+          "url": "https://www.flipkart.com/msi-katana-15-intel-core-i5-13th-gen-13420h-16-gb-1-tb-ssd-windows-11-home-6-gb-graphics-nvidia-geforce-rtx-3050-144-hz-75-w-b13udxk-gaming-laptop/p/itm46d7fa4f505a2?pid=COMHCQ4TNZJDSNGQ&affid=thisisnarenda",
+          "inStock": true,
+          "category": "laptops",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         }
       ]
     },
@@ -817,72 +817,33 @@
           "url": "https://www.flipkart.com/sb-80-w-supervooc-7-3-wall-charger-mobile-detachable-cable/p/itme83e763f970bb?pid=ACCHG65UQHK3NDZR&affid=thisisnarenda",
           "inStock": true,
           "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "ACCHBQSXTUFKZYHA",
           "title": "TechBlaze 80 W SuperVOOC 7.3 A Wall Charger for Mobile with Detachable Cable(White, Cable Included)",
           "brand": "TechBlaze",
           "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/battery-charger/6/j/f/80w-supervooc-charger-with-type-c-cable-warp-dash-compatible-original-imahf64z9tyrawq9.jpeg?q=90",
-          "price": 298,
+          "price": 300,
           "mrp": 2499,
           "discount": 88,
           "url": "https://www.flipkart.com/techblaze-80-w-supervooc-7-3-wall-charger-mobile-detachable-cable/p/itm97791b43d2ce3?pid=ACCHBQSXTUFKZYHA&affid=thisisnarenda",
           "inStock": true,
           "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "ACCHCUVFDQFTSPGG",
-          "title": "CLOVYR iQOO Z9 Lite / Vivo T3 Lite 5G / Y18 / Y18e / Y03 / Y28s Bumper Silicon Transparent Case Back Cover(Transparent, Camera Bump Protector, Silicon, Pack of: 1)",
-          "brand": "CLOVYR",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/q/z/c/cl-iqooz9lite-vivot3lite5g-bumper2-clovyr-original-imahcuveufaxugdu.jpeg?q=90",
-          "price": 123,
-          "mrp": 999,
-          "discount": 88,
-          "url": "https://www.flipkart.com/clovyr-iqoo-z9-lite-vivo-t3-5g-y18-y18e-y03-y28s-bumper-silicon-transparent-case-back-cover/p/itm9bf9988f5a58b?pid=ACCHCUVFDQFTSPGG&affid=thisisnarenda",
-          "inStock": true,
-          "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "ACCGP7PT5YTHMCB6",
-          "title": "COVERLINE Vivo T2x 5G Perfect Fit Crystal Clear Bumper Transparent Case Back Cover(Transparent, Shock Proof, Silicon, Pack of: 1)",
-          "brand": "COVERLINE",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/r/2/c/cl-vivo-t2x-5g-bumper1-coverline-original-imahhpacbzhxb2y8.jpeg?q=90",
-          "price": 130,
-          "mrp": 999,
+          "id": "ACCHBBGFJCUZBGNG",
+          "title": "City Soles iphone 16 Back Cover(Blue, Grip Case, Silicon, Pack of: 1)",
+          "brand": "City Soles",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/i/e/t/16-taslim-original-imahkg63wmutxyn6.jpeg?q=90",
+          "price": 192,
+          "mrp": 1499,
           "discount": 87,
-          "url": "https://www.flipkart.com/coverline-vivo-t2x-5g-perfect-fit-crystal-clear-bumper-transparent-case-back-cover/p/itm9f998fa25e54b?pid=ACCGP7PT5YTHMCB6&affid=thisisnarenda",
+          "url": "https://www.flipkart.com/city-soles-iphone-16-back-cover/p/itma7386e8a5a17b?pid=ACCHBBGFJCUZBGNG&affid=thisisnarenda",
           "inStock": true,
           "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "ACCHHJ4ZZBJBMDCX",
-          "title": "Arha SAMSUNG GALAXY A15 Back Cover(Transparent, Magsafe, Silicon, Pack of: 1)",
-          "brand": "Arha",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/u/s/r/ndmcc-10-arha-original-imahhj4zsygzbkdy.jpeg?q=90",
-          "price": 133,
-          "mrp": 999,
-          "discount": 87,
-          "url": "https://www.flipkart.com/arha-samsung-galaxy-a15-back-cover/p/itm9653822f438b8?pid=ACCHHJ4ZZBJBMDCX&affid=thisisnarenda",
-          "inStock": true,
-          "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "ACCHD2GNUT2YXNJR",
-          "title": "CLOYAAR Nothing Phone (3a) Back Cover(Transparent, Camera Bump Protector, Silicon, Pack of: 1)",
-          "brand": "CLOYAAR",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/k/s/f/cl-nothing-phone-3a-5g-bom2-cloyaar-original-imahhgxbjzpnkguz.jpeg?q=90",
-          "price": 100,
-          "mrp": 799,
-          "discount": 87,
-          "url": "https://www.flipkart.com/cloyaar-nothing-phone-3a-back-cover/p/itmcb319f130c632?pid=ACCHD2GNUT2YXNJR&affid=thisisnarenda",
-          "inStock": true,
-          "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "ACCHNNY9BERXHV2W",
@@ -895,59 +856,137 @@
           "url": "https://www.flipkart.com/shopbucket-80-w-supervooc-7-3-wall-charger-mobile-detachable-cable/p/itm21ba5c58faa04?pid=ACCHNNY9BERXHV2W&affid=thisisnarenda",
           "inStock": true,
           "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "ACCHCW4AMMVSFQUR",
-          "title": "CLOVYR Oppo F25 Pro 5G Back Cover(Black, Camera Bump Protector, Silicon, Pack of: 1)",
-          "brand": "CLOVYR",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/m/b/d/cl-oppof25pro5g-candy2-clovyr-original-imahcw4agvvygczm.jpeg?q=90",
-          "price": 142,
-          "mrp": 999,
+          "id": "ACCHGPYMHGPKG4KM",
+          "title": "Oldcrew Apple iPhone 15 Back Cover(White, Matte Finish, Silicon, Pack of: 1)",
+          "brand": "Oldcrew",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/n/y/t/apple-iphone-15-oldcrew-original-imahgpywuyvqx3wn.jpeg?q=90",
+          "price": 176,
+          "mrp": 1299,
           "discount": 86,
-          "url": "https://www.flipkart.com/clovyr-oppo-f25-pro-5g-back-cover/p/itm0cb67e68c212c?pid=ACCHCW4AMMVSFQUR&affid=thisisnarenda",
+          "url": "https://www.flipkart.com/oldcrew-apple-iphone-15-back-cover/p/itme4300297c1bee?pid=ACCHGPYMHGPKG4KM&affid=thisisnarenda",
           "inStock": true,
           "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "ACCG57UKC97UG62P",
-          "title": "Micvir Vivo Y72 5G Back Cover(Transparent, Black, Shock Proof, Polycarbonate, Pack of: 1)",
+          "id": "ACCHG5YNFBPJASGY",
+          "title": "SAMRIN SAMSUNG GALAXY F17 Back Cover(Transparent, Magnetic Case, Polycarbonate, Pack of: 1)",
+          "brand": "SAMRIN",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/z/o/f/galaxy-a17-5g-f17-5g-samrin-original-imahg5ynfznmjd8v.jpeg?q=90",
+          "price": 136,
+          "mrp": 999,
+          "discount": 86,
+          "url": "https://www.flipkart.com/samrin-samsung-galaxy-f17-back-cover/p/itm0a5366e0004a4?pid=ACCHG5YNFBPJASGY&affid=thisisnarenda",
+          "inStock": true,
+          "category": "mobile-accessories",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "ACCH8AE8PEFBGZ3C",
+          "title": "Doubledicestore iphone 16 Back Cover(Transparent, Magsafe, Thermoplastic Polyurethane, Pack of: 1)",
+          "brand": "Doubledicestore",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/h/v/t/ipppp-16-doubledicestore-original-imahtzwkdchmppes.jpeg?q=90",
+          "price": 139,
+          "mrp": 999,
+          "discount": 86,
+          "url": "https://www.flipkart.com/doubledicestore-iphone-16-back-cover/p/itm27fdef340eeed?pid=ACCH8AE8PEFBGZ3C&affid=thisisnarenda",
+          "inStock": true,
+          "category": "mobile-accessories",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "ACCH9QZZZJE8BBCQ",
+          "title": "Flipkart SmartBuy Apple iPhone 15 Back Cover(Transparent, Black, Magsafe, Plastic)",
+          "brand": "Flipkart SmartBuy",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/u/s/h/black-magsafe-15-flipkart-smartbuy-original-imahtzdychhz8a9k.jpeg?q=90",
+          "price": 144,
+          "mrp": 999,
+          "discount": 86,
+          "url": "https://www.flipkart.com/flipkart-smartbuy-apple-iphone-15-back-cover/p/itmb6bef498b56d5?pid=ACCH9QZZZJE8BBCQ&affid=thisisnarenda",
+          "inStock": true,
+          "category": "mobile-accessories",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "ACCHDGDSURSU8JWH",
+          "title": "SB 20 W Quick Charge 3 A Wall Charger for Mobile with Detachable Cable(White, Cable Included)",
+          "brand": "SB",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/battery-charger/x/3/v/-original-imahz4cqkk4buexr.jpeg?q=90",
+          "price": 408,
+          "mrp": 2799,
+          "discount": 85,
+          "url": "https://www.flipkart.com/sb-20-w-quick-charge-3-wall-charger-mobile-detachable-cable/p/itmb7f7799e51990?pid=ACCHDGDSURSU8JWH&affid=thisisnarenda",
+          "inStock": true,
+          "category": "mobile-accessories",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "ACCFZ6ZXFQYB3EAR",
+          "title": "Micvir Poco M3 Back Cover(Transparent, Black, Shock Proof, Polycarbonate, Pack of: 1)",
           "brand": "Micvir",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/7/o/x/egl-vivy725g-blk-micvir-original-imahmskybmguyusf.jpeg?q=90",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/k/f/k/egl-pcom3-blk-micvir-original-imahmtmrdskzjmxh.jpeg?q=90",
           "price": 145,
           "mrp": 999,
           "discount": 85,
-          "url": "https://www.flipkart.com/micvir-vivo-y72-5g-back-cover/p/itm1b12e744082ea?pid=ACCG57UKC97UG62P&affid=thisisnarenda",
+          "url": "https://www.flipkart.com/micvir-poco-m3-back-cover/p/itm4270dd82f83e8?pid=ACCFZ6ZXFQYB3EAR&affid=thisisnarenda",
           "inStock": true,
           "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "ACCHR7QBYV6P2YMJ",
-          "title": "Oldcrew Apple iPhone 14, with inner Microfiber Lining Back Cover(Black, Matte Finish, Silicon, Pack of: 1)",
-          "brand": "Oldcrew",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/q/n/f/apple-iphone-14-oldcrew-original-imahr6ayhzpenhny.jpeg?q=90",
-          "price": 180,
+          "id": "ACCH4PKH4SZN5HX3",
+          "title": "Flipkart SmartBuy Apple iPhone 15 Back Cover(Transparent, Magsafe, Plastic)",
+          "brand": "Flipkart SmartBuy",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/z/v/9/15casefksbnew-flipkart-smartbuy-original-imahtzy4xdmfdvxa.jpeg?q=90",
+          "price": 150,
           "mrp": 999,
-          "discount": 82,
-          "url": "https://www.flipkart.com/oldcrew-apple-iphone-14-inner-microfiber-lining-back-cover/p/itm8923c617c5ae1?pid=ACCHR7QBYV6P2YMJ&affid=thisisnarenda",
+          "discount": 85,
+          "url": "https://www.flipkart.com/flipkart-smartbuy-apple-iphone-15-back-cover/p/itmac1f0f873ca04?pid=ACCH4PKH4SZN5HX3&affid=thisisnarenda",
           "inStock": true,
           "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "ACCHNWHGQEZ9FPKZ",
-          "title": "Sankhala Motorola Edge 70 Fusion 5G, Moto Edge 70 Fusion 5G Back Cover(Black, Grip Case, Rubber, Plastic, Pack of: 1)",
-          "brand": "Sankhala",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/n/c/6/npj-21-runicha-original-imahnwgvsvdyyzfx.jpeg?q=90",
-          "price": 144,
-          "mrp": 699,
-          "discount": 79,
-          "url": "https://www.flipkart.com/sankhala-motorola-edge-70-fusion-5g-moto-5g-back-cover/p/itmf6b3bede34f21?pid=ACCHNWHGQEZ9FPKZ&affid=thisisnarenda",
+          "id": "ACCH9QT9M6HTKZKH",
+          "title": "Doubledicestore iphone 16 Back Cover(Transparent, Black, Magsafe, Thermoplastic Polyurethane, Pack of: 1)",
+          "brand": "Doubledicestore",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/b/r/g/black-magsafe-16-doubledicestore-original-imahuyn6sbgs4hdh.jpeg?q=90",
+          "price": 160,
+          "mrp": 999,
+          "discount": 84,
+          "url": "https://www.flipkart.com/doubledicestore-iphone-16-back-cover/p/itm7ba78a213171c?pid=ACCH9QT9M6HTKZKH&affid=thisisnarenda",
           "inStock": true,
           "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "ACCHBA8KBMXGEFPH",
+          "title": "Oldcrew Apple iPhone 15 Back Cover(Black, Shock Proof, Silicon, Pack of: 1)",
+          "brand": "Oldcrew",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/o/1/0/apple-iphone-15-oldcrew-original-imahhnhzabmdrtxm.jpeg?q=90",
+          "price": 172,
+          "mrp": 1000,
+          "discount": 83,
+          "url": "https://www.flipkart.com/oldcrew-apple-iphone-15-back-cover/p/itm26db3c0ea3ae5?pid=ACCHBA8KBMXGEFPH&affid=thisisnarenda",
+          "inStock": true,
+          "category": "mobile-accessories",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "ACCH2PKWWSAFZCTE",
+          "title": "PTron Bassbuds Vibe w/ 50hrs Playtime, Mobile App, Clear Calls, 13mm Drivers, BT5.3 Bluetooth(Black, True Wireless)",
+          "brand": "PTron",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/headphone/u/g/i/-original-imahsj84hy4pg6mq.jpeg?q=90",
+          "price": 599,
+          "mrp": 2899,
+          "discount": 79,
+          "url": "https://www.flipkart.com/ptron-bassbuds-vibe-w-50hrs-playtime-mobile-app-clear-calls-13mm-drivers-bt5-3-bluetooth/p/itmbdf78b3a7cb80?pid=ACCH2PKWWSAFZCTE&affid=thisisnarenda",
+          "inStock": true,
+          "category": "mobile-accessories",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "ACCHF9PJNHWWFC4J",
@@ -960,59 +999,20 @@
           "url": "https://www.flipkart.com/oppo-45-w-supervooc-4-wall-charger-mobile-detachable-cable/p/itm8a5a1d6f2b89a?pid=ACCHF9PJNHWWFC4J&affid=thisisnarenda",
           "inStock": true,
           "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "ACCHHNJZVFR4SQEX",
-          "title": "kartflesh Apple iPhone 17 Pro Max 5G, Apple iPhone 18 Pro Max 5G Back Cover(Orange, Magsafe, Thermoplastic Polyurethane, Pack of: 1)",
-          "brand": "kartflesh",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/y/k/e/diamond-ring-orng-17-pro-max-kartflesh-original-imahhnjz7d4eqep6.jpeg?q=90",
-          "price": 282,
-          "mrp": 1299,
+          "id": "ACCH2YD2E56JG4DB",
+          "title": "SmartPoint POCO X6 Neo 5G Back Cover(Black, Matte Finish, Silicon, Pack of: 1)",
+          "brand": "SmartPoint",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/s/s/r/bazxs-72-smartpoint-original-imah2yd2bhewbv7h.jpeg?q=90",
+          "price": 154,
+          "mrp": 699,
           "discount": 78,
-          "url": "https://www.flipkart.com/kartflesh-apple-iphone-17-pro-max-5g-18-5g-back-cover/p/itmb716c60242365?pid=ACCHHNJZVFR4SQEX&affid=thisisnarenda",
+          "url": "https://www.flipkart.com/smartpoint-poco-x6-neo-5g-back-cover/p/itm7dfed716d13bb?pid=ACCH2YD2E56JG4DB&affid=thisisnarenda",
           "inStock": true,
           "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "ACCHCJW3JXTHN4HH",
-          "title": "boAt Airdopes 219, 40H Battery, Free Music Streaming & Best in Segment for Calling Bluetooth(Carbon Black, True Wireless)",
-          "brand": "boAt",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/headphone/n/l/p/-original-imahdt83n3zug3qq.jpeg?q=90",
-          "price": 999,
-          "mrp": 3990,
-          "discount": 75,
-          "url": "https://www.flipkart.com/boat-airdopes-219-40h-battery-free-music-streaming-best-segment-calling-bluetooth/p/itm6492423f46c95?pid=ACCHCJW3JXTHN4HH&affid=thisisnarenda",
-          "inStock": true,
-          "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "ACCFZ95M5JTZQH3F",
-          "title": "boAt Rockerz 255 Pro+, 60H Battery, ASAP Charge, App Support Bluetooth(Active Black, In the Ear)",
-          "brand": "boAt",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/headphone/f/s/e/-original-imagzuzzgteshegg.jpeg?q=90",
-          "price": 999,
-          "mrp": 3990,
-          "discount": 75,
-          "url": "https://www.flipkart.com/boat-rockerz-255-pro-60h-battery-asap-charge-app-support-bluetooth/p/itmd77038e81de30?pid=ACCFZ95M5JTZQH3F&affid=thisisnarenda",
-          "inStock": true,
-          "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "ACCHC9V3KGDUNMGT",
-          "title": "vivo 44 W Quick Charge 4 A Wall Charger for Mobile with Detachable Cable(White, Cable Included)",
-          "brand": "vivo",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/battery-charger/k/m/0/-original-imahzgf846uptzsj.jpeg?q=90",
-          "price": 500,
-          "mrp": 1999,
-          "discount": 75,
-          "url": "https://www.flipkart.com/vivo-44-w-quick-charge-4-wall-charger-mobile-detachable-cable/p/itm734797bbb23ad?pid=ACCHC9V3KGDUNMGT&affid=thisisnarenda",
-          "inStock": true,
-          "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "ACCHJ3CSY6CJJRGX",
@@ -1025,20 +1025,20 @@
           "url": "https://www.flipkart.com/hammer-airflow-neo-earbuds-80h-playtime-13mm-titanium-driver-40ms-gaming-mode-bluetooth/p/itma14e9abb2a20a?pid=ACCHJ3CSY6CJJRGX&affid=thisisnarenda",
           "inStock": true,
           "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "ACCHHWEY8FXQWSHJ",
-          "title": "Reyanshstore Apple iPhone 16 Back Cover(Silver, Thermoplastic Polyurethane, Pack of: 1)",
-          "brand": "Reyanshstore",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/cases-covers/back-cover/i/j/l/apple-iphone-17-reyanshstore-original-imahhwdjfhfm5qtj.jpeg?q=90",
-          "price": 286,
-          "mrp": 999,
-          "discount": 71,
-          "url": "https://www.flipkart.com/reyanshstore-apple-iphone-16-back-cover/p/itm166f0e8d6127b?pid=ACCHHWEY8FXQWSHJ&affid=thisisnarenda",
+          "id": "ACCFZ95M5JTZQH3F",
+          "title": "boAt Rockerz 255 Pro+, 60H Battery, ASAP Charge, App Support Bluetooth(Active Black, In the Ear)",
+          "brand": "boAt",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/headphone/f/s/e/-original-imagzuzzgteshegg.jpeg?q=90",
+          "price": 1199,
+          "mrp": 3990,
+          "discount": 70,
+          "url": "https://www.flipkart.com/boat-rockerz-255-pro-60h-battery-asap-charge-app-support-bluetooth/p/itmd77038e81de30?pid=ACCFZ95M5JTZQH3F&affid=thisisnarenda",
           "inStock": true,
           "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "PWBHB98VQXGVHUTM",
@@ -1051,7 +1051,7 @@
           "url": "https://www.flipkart.com/boat-10000-mah-22-5-w-wired-wireless-magsafe-compact-pocket-size-power-bank/p/itm415d9c8dec5d2?pid=PWBHB98VQXGVHUTM&affid=thisisnarenda",
           "inStock": true,
           "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "PWBH47Z6SGUT2MPU",
@@ -1064,7 +1064,7 @@
           "url": "https://www.flipkart.com/goboult-20000-mah-22-5-w-ultra-compact-pocket-size-power-bank/p/itm96a75d7661cbc?pid=PWBH47Z6SGUT2MPU&affid=thisisnarenda",
           "inStock": true,
           "category": "mobile-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         }
       ]
     },
@@ -1072,19 +1072,6 @@
       "id": "electronics-accessories",
       "label": "Electronics accessories",
       "items": [
-        {
-          "id": "ACCHNWZCSJ5TZARK",
-          "title": "Flipkart SmartBuy USB Type C Cable 10 A 1 m 100W,80W,65W,45W, DART/VOOC/SUPERDART/SUPERVOOC realme/oneplus FAST CHARGING CABLE(Compatible with All Type C Devices, White, One Cable,",
-          "brand": "Flipkart SmartBuy",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/data-cable/usb-type-c-cable/d/k/p/100w-80w-65w-45w-dart-vooc-superdart-supervooc-realme-oneplus-original-imahnwzc2qkfsege.jpeg?q=90",
-          "price": 197,
-          "mrp": 1899,
-          "discount": 90,
-          "url": "https://www.flipkart.com/flipkart-smartbuy-usb-type-c-cable-10-1-m-100w-80w-65w-45w-dart-vooc-superdart-supervooc-realme-oneplus-fast-charging/p/itm74bab5c12adc7?pid=ACCHNWZCSJ5TZARK&affid=thisisnarenda",
-          "inStock": true,
-          "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
         {
           "id": "ACCHCJ8Q4YSUX8GC",
           "title": "Flipkart SmartBuy USB Type C Cable 10 A 1 m 100W SuperVOOC Cable 80W SuperVOOC Cable(Compatible with All Type C Devices, Red, White, One Cable, USB Type A To USB Type C)",
@@ -1096,7 +1083,20 @@
           "url": "https://www.flipkart.com/flipkart-smartbuy-usb-type-c-cable-10-1-m-100w-supervooc-80w/p/itmfe9ad34be54a1?pid=ACCHCJ8Q4YSUX8GC&affid=thisisnarenda",
           "inStock": true,
           "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "ACCHNWZCSJ5TZARK",
+          "title": "Flipkart SmartBuy USB Type C Cable 10 A 1 m 100W,80W,65W,45W, DART/VOOC/SUPERDART/SUPERVOOC realme/oneplus FAST CHARGING CABLE(Compatible with All Type C Devices, White, One Cable,",
+          "brand": "Flipkart SmartBuy",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/data-cable/usb-type-c-cable/d/k/p/100w-80w-65w-45w-dart-vooc-superdart-supervooc-realme-oneplus-original-imahnwzc2qkfsege.jpeg?q=90",
+          "price": 250,
+          "mrp": 1899,
+          "discount": 87,
+          "url": "https://www.flipkart.com/flipkart-smartbuy-usb-type-c-cable-10-1-m-100w-80w-65w-45w-dart-vooc-superdart-supervooc-realme-oneplus-fast-charging/p/itm74bab5c12adc7?pid=ACCHNWZCSJ5TZARK&affid=thisisnarenda",
+          "inStock": true,
+          "category": "electronics-accessories",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "BKPH5YYWSZTSRHYZ",
@@ -1109,20 +1109,7 @@
           "url": "https://www.flipkart.com/hinex-bags-35-l-school-men-bag-laptop-backpack/p/itm56ab0ed675ee1?pid=BKPH5YYWSZTSRHYZ&affid=thisisnarenda",
           "inStock": true,
           "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "ACCHSBTSEFUPGWZQ",
-          "title": "MP 2IN1-OTG 128 GB Pen Drive Compatible with Audio Player, Desktop Computer, Gaming Console, Laptop, Mobile, Netbook, Tablet, Television Lightning Metal Case(Silver)",
-          "brand": "MP",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/pendrive/pendrive/t/f/t/2in1-otg-mp-original-imahsbsfnprvhbfn.jpeg?q=90",
-          "price": 498,
-          "mrp": 2999,
-          "discount": 83,
-          "url": "https://www.flipkart.com/mp-2in1-otg-128-gb-pen-drive-compatible-audio-player-desktop-computer-gaming-console-laptop-mobile-netbook-tablet-television-lightning-metal-case/p/itm5e2f2de1fb0f7?pid=ACCHSBTSEFUPGWZQ&affid=thisisnarenda",
-          "inStock": true,
-          "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "ACCGRGMV2BX932YK",
@@ -1135,7 +1122,20 @@
           "url": "https://www.flipkart.com/hp-v236w-128-gb-pen-drive-compatible-audio-player-desktop-computer-gaming-console-laptop-mobile-netbook-tablet-television-usb-2-0-metal-case/p/itmcd00ee5b57ab1?pid=ACCGRGMV2BX932YK&affid=thisisnarenda",
           "inStock": true,
           "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "ACCE4U6JNPGWQVYZ",
+          "title": "SanDisk Cruze Blade SDCZ50 128 GB Pen Drive Compatible with Desktop Computer, Laptop, Television USB 2.0 Plastic Case(Red, Black)",
+          "brand": "SanDisk",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/shopsy-pendrive/j/r/7/1-cruze-blade-sdcz50-sandisk-64-enriched-transparent-original-imahcf8yrmqsz3qt.png?q=90",
+          "price": 1308,
+          "mrp": 6100,
+          "discount": 79,
+          "url": "https://www.flipkart.com/sandisk-cruze-blade-sdcz50-128-gb-pen-drive-compatible-desktop-computer-laptop-television-usb-2-0-plastic-case/p/itm0db732783b190?pid=ACCE4U6JNPGWQVYZ&affid=thisisnarenda",
+          "inStock": true,
+          "category": "electronics-accessories",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "ACCDZ583WDDSDY3F",
@@ -1148,7 +1148,20 @@
           "url": "https://www.flipkart.com/sandisk-cruze-blade-sdcz50-64-gb-pen-drive-compatible-desktop-computer-laptop-television-usb-2-0-plastic-case/p/itm77a3e7c8c4f3a?pid=ACCDZ583WDDSDY3F&affid=thisisnarenda",
           "inStock": true,
           "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "BKPH43GWBH7JUSZG",
+          "title": "ONEGO Multi-Use Water-Resistant bag for Daily College Office Study and Travel 30 L Laptop Backpack(Black)",
+          "brand": "ONEGO",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/backpack/c/h/1/6-multi-use-water-resistant-bag-for-daily-college-office-study-original-imahsgp4nxpfbvbg.jpeg?q=90",
+          "price": 373,
+          "mrp": 1699,
+          "discount": 78,
+          "url": "https://www.flipkart.com/onego-multi-use-water-resistant-bag-daily-college-office-study-travel-30-l-laptop-backpack/p/itm81f78deea753e?pid=BKPH43GWBH7JUSZG&affid=thisisnarenda",
+          "inStock": true,
+          "category": "electronics-accessories",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "BKPH43H4ZMKU82DG",
@@ -1161,20 +1174,33 @@
           "url": "https://www.flipkart.com/onego-multi-use-water-resistant-bag-daily-college-office-study-travel-30-l-laptop-backpack/p/itme14f2945cf3f3?pid=BKPH43H4ZMKU82DG&affid=thisisnarenda",
           "inStock": true,
           "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "ACCGX9KNQYBE4ZPV",
-          "title": "Portronics USB Type C Cable 3 A 2 m Konnect X Nylon Braided Fast Charging and Data Sync(Compatible with Smartphones, Tablets, Powerbanks, Earbuds, Speakers, White, One Cable, NA)",
-          "brand": "Portronics",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/data-cable/usb-type-c-cable/m/m/i/konnect-x-nylon-braided-fast-charging-and-data-sync-portronics-enriched-transparent-original-imah4v3gd7y88fgh.png?q=90",
-          "price": 199,
-          "mrp": 899,
+          "id": "ACCG5GW3HWQSQERA",
+          "title": "ZEBRONICS Jaguar Ambidextrous Optical Mouse High Precision, 4 Buttons, Plug & Play(2.4GHz Wireless, White)",
+          "brand": "ZEBRONICS",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/mouse/m/p/g/zeb-jaguar-zebronics-enriched-transparent-original-imahmdyuzejbgxqy.png?q=90",
+          "price": 256,
+          "mrp": 1190,
           "discount": 78,
-          "url": "https://www.flipkart.com/portronics-usb-type-c-cable-3-2-m-konnect-x-nylon-braided-fast-charging-data-sync/p/itmdda55843f88c9?pid=ACCGX9KNQYBE4ZPV&affid=thisisnarenda",
+          "url": "https://www.flipkart.com/zebronics-jaguar-ambidextrous-optical-mouse-high-precision-4-buttons-plug-play/p/itmcde0156fb6e24?pid=ACCG5GW3HWQSQERA&affid=thisisnarenda",
           "inStock": true,
           "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "ACCG99BTZHZHNB3G",
+          "title": "Portronics Micro USB Cable 3 A 1 m Nylon Braided Konnect B(Compatible with Mobile, Computer, Tablet, Power Bank, Black, One Cable, USB Type A To Micro USB, 15 W)",
+          "brand": "Portronics",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/data-cable/micro-usb-cable/x/l/s/konnect-b-portronics-original-imah47smvpzyd4sz.jpeg?q=90",
+          "price": 109,
+          "mrp": 499,
+          "discount": 78,
+          "url": "https://www.flipkart.com/portronics-micro-usb-cable-3-1-m-nylon-braided-konnect-b/p/itmc5cbea42830a8?pid=ACCG99BTZHZHNB3G&affid=thisisnarenda",
+          "inStock": true,
+          "category": "electronics-accessories",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "ACCDZ34F82FWXAGM",
@@ -1187,7 +1213,7 @@
           "url": "https://www.flipkart.com/sandisk-sdcz48-064g-i35-64-gb-pen-drive-compatible-desktop-computer-laptop-television-usb-3-0-plastic-case/p/itm392f90809169c?pid=ACCDZ34F82FWXAGM&affid=thisisnarenda",
           "inStock": true,
           "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "ACCHKH5GHGTWCPCF",
@@ -1200,46 +1226,7 @@
           "url": "https://www.flipkart.com/oppo-usb-type-c-cable-4-5-1-m-brand-original-supervooc-usb-a-type-c/p/itme009016c119d6?pid=ACCHKH5GHGTWCPCF&affid=thisisnarenda",
           "inStock": true,
           "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "ACCEMA53DFSNZMHU",
-          "title": "HP MM-USB064GB-36P 64 GB Pen Drive Compatible with Audio Player, Desktop Computer, Gaming Console, Laptop, Mobile, Netbook, Tablet, Television USB 2.0 Metal Case(Silver)",
-          "brand": "HP",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/pendrive/pendrive/i/r/x/v236w-hp-enriched-transparent-original-imafxvf93gh7axat.png?q=90",
-          "price": 829,
-          "mrp": 3499,
-          "discount": 76,
-          "url": "https://www.flipkart.com/hp-mm-usb064gb-36p-64-gb-pen-drive-compatible-audio-player-desktop-computer-gaming-console-laptop-mobile-netbook-tablet-television-usb-2-0-metal-case/p/itm5ebf1d4df62d8?pid=ACCEMA53DFSNZMHU&affid=thisisnarenda",
-          "inStock": true,
-          "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "ACCHJX7DRN3GAMXE",
-          "title": "ZEBRONICS Jaguar Ambidextrous Optical Mouse with Upto 1600 DPI, 4 Buttons with DPI Switch, Silent Click Switches, Auto Power Saving(2.4GHz Wireless, Purple)",
-          "brand": "ZEBRONICS",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/mouse/s/r/e/-enriched-transparent-original-imahkbpkgbguzfhy.png?q=90",
-          "price": 289,
-          "mrp": 1190,
-          "discount": 76,
-          "url": "https://www.flipkart.com/zebronics-jaguar-ambidextrous-optical-mouse-upto-1600-dpi-4-buttons-dpi-switch-silent-click-switches-auto-power-saving/p/itmcde0156fb6e24?pid=ACCHJX7DRN3GAMXE&affid=thisisnarenda",
-          "inStock": true,
-          "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "ACCE4U6JNPGWQVYZ",
-          "title": "SanDisk Cruze Blade SDCZ50 128 GB Pen Drive Compatible with Desktop Computer, Laptop, Television USB 2.0 Plastic Case(Red, Black)",
-          "brand": "SanDisk",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/shopsy-pendrive/j/r/7/1-cruze-blade-sdcz50-sandisk-64-enriched-transparent-original-imahcf8yrmqsz3qt.png?q=90",
-          "price": 1499,
-          "mrp": 6100,
-          "discount": 75,
-          "url": "https://www.flipkart.com/sandisk-cruze-blade-sdcz50-128-gb-pen-drive-compatible-desktop-computer-laptop-television-usb-2-0-plastic-case/p/itm0db732783b190?pid=ACCE4U6JNPGWQVYZ&affid=thisisnarenda",
-          "inStock": true,
-          "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "ACCH6PHCUMXAHRHT",
@@ -1252,20 +1239,33 @@
           "url": "https://www.flipkart.com/sandisk-sdddc3-064g-i46pd-64-gb-otg-drive-compatible-desktop-computer-laptop-mobile-tablet-usb-3-2-plastic-case/p/itm6e11f9794a895?pid=ACCH6PHCUMXAHRHT&affid=thisisnarenda",
           "inStock": true,
           "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "ACCH6PHCVHF7MQ3H",
           "title": "SanDisk SDDDC3-128G-I46PD 128 GB OTG Drive Compatible with Desktop Computer, Laptop, Mobile USB 3.2 Plastic Case(Black, Mobile Pendrive)",
           "brand": "SanDisk",
           "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/pendrive/pendrive/i/k/o/sdddc3-064g-i46pd-sandisk-enriched-transparent-original-imah6r2qkt4ga7cm.png?q=90",
-          "price": 1899,
+          "price": 1890,
           "mrp": 7300,
           "discount": 74,
           "url": "https://www.flipkart.com/sandisk-sdddc3-128g-i46pd-128-gb-otg-drive-compatible-desktop-computer-laptop-mobile-usb-3-2-plastic-case/p/itm15385d2cf26e7?pid=ACCH6PHCVHF7MQ3H&affid=thisisnarenda",
           "inStock": true,
           "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "ACCEMA53DFSNZMHU",
+          "title": "HP MM-USB064GB-36P 64 GB Pen Drive Compatible with Audio Player, Desktop Computer, Gaming Console, Laptop, Mobile, Netbook, Tablet, Television USB 2.0 Metal Case(Silver)",
+          "brand": "HP",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/pendrive/pendrive/i/r/x/v236w-hp-enriched-transparent-original-imafxvf93gh7axat.png?q=90",
+          "price": 899,
+          "mrp": 3499,
+          "discount": 74,
+          "url": "https://www.flipkart.com/hp-mm-usb064gb-36p-64-gb-pen-drive-compatible-audio-player-desktop-computer-gaming-console-laptop-mobile-netbook-tablet-television-usb-2-0-metal-case/p/itm5ebf1d4df62d8?pid=ACCEMA53DFSNZMHU&affid=thisisnarenda",
+          "inStock": true,
+          "category": "electronics-accessories",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "BAGGBYRPQJS8ZSNW",
@@ -1278,20 +1278,7 @@
           "url": "https://www.flipkart.com/straplt-case-bag-strap-waterproof-laptop-sleeve-cover/p/itm640e2f3a7f05a?pid=BAGGBYRPQJS8ZSNW&affid=thisisnarenda",
           "inStock": true,
           "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "ACCGZ7YEBZBFWHFH",
-          "title": "Portronics Vader Pro Ambidextrous Optical  Gaming Mouse with Upto 2400 DPI, 6 Buttons with DPI Switch, Dynamic RGB Lights, Thumb Support Base, Auto-Sleep Power Saving(2.4GHz Wirele",
-          "brand": "Portronics",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/mouse/l/2/e/vader-pro-wireless-gaming-mouse-with-6-buttons-thumb-comfort-enriched-transparent-original-imagz7yeuzknfhfw.png?q=90",
-          "price": 549,
-          "mrp": 1999,
-          "discount": 73,
-          "url": "https://www.flipkart.com/portronics-vader-pro-ambidextrous-optical-gaming-mouse-upto-2400-dpi-6-buttons-dpi-switch-dynamic-rgb-lights-thumb-support-base-auto-sleep-power-saving/p/itme140fab579efc?pid=ACCGZ7YEBZBFWHFH&affid=thisisnarenda",
-          "inStock": true,
-          "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "ACCHZZNH9FQKETFG",
@@ -1304,7 +1291,7 @@
           "url": "https://www.flipkart.com/frontech-dual-connectivity-wireless-mouse-rgb-1600-dpi-400mah-rechargeable-battery-ambidextrous-optical/p/itm386fbd2134f00?pid=ACCHZZNH9FQKETFG&affid=thisisnarenda",
           "inStock": true,
           "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "BAGHFXHAS62A92ND",
@@ -1317,20 +1304,33 @@
           "url": "https://www.flipkart.com/straplt-laptop-sleeve-case-15-6-16-inch-waterproof-bag-tablet-handle-sleeve-cover/p/itmb71be06be588d?pid=BAGHFXHAS62A92ND&affid=thisisnarenda",
           "inStock": true,
           "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
-          "id": "BAGG98DPTETHAPXC",
-          "title": "Straplt Laptop Sleeve Carrying Case 15.6-16 Inch Compatible with 16 Inch MacBook Pro,15 Inch Surface Book 3/Laptop 4,HP Pavilion,Asus Acer Samsung Chromebook,Computer Cover Bag wit",
+          "id": "BAGG9G3TQGKDF3NJ",
+          "title": "Straplt Laptop Sleeve Carrying Case 13.6-14 Inch Compatible with 14 Inch MacBook Pro,15 Inch Surface Book 3/Laptop 4,HP Pavilion,Asus Acer Samsung Chromebook,Computer Cover Bag wit",
           "brand": "Straplt",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/shopsy-bag/p/w/m/3-laptop-sleeve-carrying-case-15-6-16-inch-compatible-with-16-original-imah8pztchhzwygy.jpeg?q=90",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/bag/5/2/8/-original-imahfskbxceqjhng.jpeg?q=90",
           "price": 230,
           "mrp": 799,
           "discount": 71,
-          "url": "https://www.flipkart.com/straplt-laptop-sleeve-carrying-case-15-6-16-inch-compatible-16-macbook-pro-15-surface-book-3-laptop-4-hp-pavilion-asus-acer-samsung-chromebook-computer-cover-bag-handle-grey-waterproof-sleeve-cover/p/itm2300689a732d0?pid=BAGG98DPTETHAPXC&affid=thisisnarenda",
+          "url": "https://www.flipkart.com/straplt-laptop-sleeve-carrying-case-13-6-14-inch-compatible-14-macbook-pro-15-surface-book-3-laptop-4-hp-pavilion-asus-acer-samsung-chromebook-computer-cover-bag-handle-grey-waterproof-sleeve-cover/p/itm2300689a732d0?pid=BAGG9G3TQGKDF3NJ&affid=thisisnarenda",
           "inStock": true,
           "category": "electronics-accessories",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "BAGH2HZGGDFFYJY5",
+          "title": "Straplt Bag Sleeve For Case Cover Pro,With Charger Pouch Case Waterproof Laptop Sleeve/Cover(Black, 16 inch)",
+          "brand": "Straplt",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/bag/f/r/r/26-5-laptop-sleeve-case-cover-with-charger-pouch-laptop-sleeve-original-imahfutnrkznbrbp.jpeg?q=90",
+          "price": 230,
+          "mrp": 799,
+          "discount": 71,
+          "url": "https://www.flipkart.com/straplt-bag-sleeve-case-cover-pro-with-charger-pouch-waterproof-laptop-sleeve-cover/p/itm736d55b6734a0?pid=BAGH2HZGGDFFYJY5&affid=thisisnarenda",
+          "inStock": true,
+          "category": "electronics-accessories",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         }
       ]
     },
@@ -1338,6 +1338,19 @@
       "id": "beauty",
       "label": "Beauty",
       "items": [
+        {
+          "id": "SNRHT8U4FAVKZSH4",
+          "title": "Oflicka Sunscreen - SPF 50 PA++ face sun spf 50 Light Gel very high protection(50 ml)",
+          "brand": "Oflicka",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/sunscreen/b/g/u/50-face-sun-spf-50-light-gel-very-high-protection-white-50-original-imaht8uycvddx6rk.jpeg?q=90",
+          "price": 185,
+          "mrp": 1299,
+          "discount": 86,
+          "url": "https://www.flipkart.com/oflicka-sunscreen-spf-50-pa-face-sun-light-gel-very-high-protection/p/itm08d65a746ea0f?pid=SNRHT8U4FAVKZSH4&affid=thisisnarenda",
+          "inStock": true,
+          "category": "beauty",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
         {
           "id": "FCWFQCDQMJDAJZPJ",
           "title": "MUUCHSTAC Ocean for Men, Anti Acne & Pimple, Skin Brightening, All Skin Types Face Wash(300 ml)",
@@ -1349,7 +1362,7 @@
           "url": "https://www.flipkart.com/muuchstac-ocean-men-anti-acne-pimple-skin-brightening-all-types-face-wash/p/itm465bda6157fa0?pid=FCWFQCDQMJDAJZPJ&affid=thisisnarenda",
           "inStock": true,
           "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "MSCHPZYNVSVVP3W9",
@@ -1362,7 +1375,7 @@
           "url": "https://www.flipkart.com/vaseline-cocoa-glow-serum-lotion-100-pure-body-dry-skin-725ml/p/itm6b89410c77819?pid=MSCHPZYNVSVVP3W9&affid=thisisnarenda",
           "inStock": true,
           "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "FCWFMNZH4CCAZNHS",
@@ -1375,20 +1388,7 @@
           "url": "https://www.flipkart.com/muuchstac-ocean-men-fights-acne-pimple-brighten-skin-all-skin-types-face-wash/p/itm1b3dcca8a2456?pid=FCWFMNZH4CCAZNHS&affid=thisisnarenda",
           "inStock": true,
           "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "MSCH3KBJZ75M93XF",
-          "title": "Vaseline Deep Moisture Non Sticky Body Lotion with Ceramide Hyaluron10X More(725 ml)",
-          "brand": "Vaseline",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/moisturizer-cream/w/h/6/-original-imahpgda6h9hhqx9.jpeg?q=90",
-          "price": 373,
-          "mrp": 849,
-          "discount": 56,
-          "url": "https://www.flipkart.com/vaseline-deep-moisture-non-sticky-body-lotion-ceramide-hyaluron10x-more/p/itm36f9f93d28540?pid=MSCH3KBJZ75M93XF&affid=thisisnarenda",
-          "inStock": true,
-          "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "MSCHZ9XTB8GFRWVF",
@@ -1401,7 +1401,7 @@
           "url": "https://www.flipkart.com/nivea-soft-moisturizing-cream-vitamin-e-face-body-moisturizer-72h-375ml/p/itm510589d0b152e?pid=MSCHZ9XTB8GFRWVF&affid=thisisnarenda",
           "inStock": true,
           "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "FCWF9RWJGXBYCP6T",
@@ -1414,7 +1414,7 @@
           "url": "https://www.flipkart.com/muuchstac-ocean-men-fights-acne-pimple-skin-brightening-all-types-face-wash/p/itmccf2fabba75fe?pid=FCWF9RWJGXBYCP6T&affid=thisisnarenda",
           "inStock": true,
           "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "SNRHQWGAW9UAZUXF",
@@ -1427,7 +1427,7 @@
           "url": "https://www.flipkart.com/plum-sunscreen-spf-50-pa-rice-water-niacinamide-2-hybrid-pack-of-2/p/itm6ae03a34c3a1d?pid=SNRHQWGAW9UAZUXF&affid=thisisnarenda",
           "inStock": true,
           "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "MSCFH8CGQZEWMHZS",
@@ -1440,7 +1440,7 @@
           "url": "https://www.flipkart.com/simple-hydrating-light-moisturizer/p/itmcca99a9962bda?pid=MSCFH8CGQZEWMHZS&affid=thisisnarenda",
           "inStock": true,
           "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "KMTHRFGXHYFG4D8S",
@@ -1453,7 +1453,7 @@
           "url": "https://www.flipkart.com/kayroq-radiance-renewal-face-serum/p/itm815fae148f696?pid=KMTHRFGXHYFG4D8S&affid=thisisnarenda",
           "inStock": true,
           "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "MSCG7GZ6P2XGFF6M",
@@ -1466,46 +1466,20 @@
           "url": "https://www.flipkart.com/mamaearth-ubtan-nourishing-cold-cream-winter-turmeric-saffron-glowing-moisturization/p/itm9c620bb02d843?pid=MSCG7GZ6P2XGFF6M&affid=thisisnarenda",
           "inStock": true,
           "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "SNRGG9GJNZZHNBGH",
           "title": "AKANSHA Sunscreen - SPF 50 PA+++ Tanumitra-40(50 g)",
           "brand": "AKANSHA",
           "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/sunscreen/b/p/7/50-tanumitra-40-40-akansha-original-imagg9ggtxycyetb.jpeg?q=90",
-          "price": 182,
+          "price": 196,
           "mrp": 255,
-          "discount": 29,
+          "discount": 23,
           "url": "https://www.flipkart.com/akansha-sunscreen-spf-50-pa-tanumitra-40/p/itm3d9efb644225a?pid=SNRGG9GJNZZHNBGH&affid=thisisnarenda",
           "inStock": true,
           "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "SNRHMKUYX2ZDNQSC",
-          "title": "DermDoc Sunscreen - SPF 50 PA+++ Ultra Violet Purple Brightening Sunscreen with 4% Niacinamide(200 g)",
-          "brand": "DermDoc",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/sunscreen/u/e/a/200-ultra-violet-purple-brightening-sunscreen-with-4-niacinamide-resized-original-imahmkuu7zzuyzgv.jpeg?q=90",
-          "price": 869,
-          "mrp": 1198,
-          "discount": 27,
-          "url": "https://www.flipkart.com/dermdoc-sunscreen-spf-50-pa-ultra-violet-purple-brightening-4-niacinamide/p/itm56ba69ff5c656?pid=SNRHMKUYX2ZDNQSC&affid=thisisnarenda",
-          "inStock": true,
-          "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "SNRHR37RAZTGYTBE",
-          "title": "DermDoc Sunscreen - SPF 50 PA+++ Ultra Violet Purple Brightening Sunscreen with 4% Niacinamide(180 g)",
-          "brand": "DermDoc",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/sunscreen/t/0/b/180-ultra-violet-purple-brightening-sunscreen-with-4-niacinamide-original-imahr37rzzvtcpev.jpeg?q=90",
-          "price": 957,
-          "mrp": 1275,
-          "discount": 25,
-          "url": "https://www.flipkart.com/dermdoc-sunscreen-spf-50-pa-ultra-violet-purple-brightening-4-niacinamide/p/itm56ba69ff5c656?pid=SNRHR37RAZTGYTBE&affid=thisisnarenda",
-          "inStock": true,
-          "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "CNRFY9V85DW2YJXT",
@@ -1518,33 +1492,7 @@
           "url": "https://www.flipkart.com/simple-kind-skin-refreshing-facial-wash-face/p/itmfh8cen4vuwzyh?pid=CNRFY9V85DW2YJXT&affid=thisisnarenda",
           "inStock": true,
           "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "SNRHR37QVGQTQQXN",
-          "title": "DermDoc Sunscreen - SPF 50 PA+++ Ultra Violet Purple Brightening Sunscreen with 4% Niacinamide(120 g)",
-          "brand": "DermDoc",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/sunscreen/b/f/n/120-ultra-violet-purple-brightening-sunscreen-with-4-niacinamide-original-imahr8nk6hshhheh.jpeg?q=90",
-          "price": 671,
-          "mrp": 850,
-          "discount": 21,
-          "url": "https://www.flipkart.com/dermdoc-sunscreen-spf-50-pa-ultra-violet-purple-brightening-4-niacinamide/p/itm56ba69ff5c656?pid=SNRHR37QVGQTQQXN&affid=thisisnarenda",
-          "inStock": true,
-          "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "SNRHMTSEE3HEQGYA",
-          "title": "BLYNDS PRO Sunscreen - SPF 80+ PA+++ Sunscreen Gel SPF 80+ PA+++ 50g(50 g)",
-          "brand": "BLYNDS PRO",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/sunscreen/x/k/y/50-sunscreen-gel-spf-80-pa-50g-80-blynds-pro-original-imahmtsdp6gbanns.jpeg?q=90",
-          "price": 682,
-          "mrp": 850,
-          "discount": 20,
-          "url": "https://www.flipkart.com/blynds-pro-sunscreen-spf-80-pa-gel-50g/p/itm18d133c913ade?pid=SNRHMTSEE3HEQGYA&affid=thisisnarenda",
-          "inStock": true,
-          "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "MSCHRAPCU4E6Z3EU",
@@ -1557,33 +1505,7 @@
           "url": "https://www.flipkart.com/dermdoc-2-kojic-acid-night-cream-niacinamide-alpha-arbutin-skin-brightening/p/itmdfc85bb3ea625?pid=MSCHRAPCU4E6Z3EU&affid=thisisnarenda",
           "inStock": true,
           "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "FCWGHUZ9VWEPBZNH",
-          "title": "Pilgrim Vitamin C Brightening Gel  For Women And Men | Clear Glass Skin Glow Face Wash(100 ml)",
-          "brand": "Pilgrim",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/face-wash/q/k/i/-original-imahq95jg8ynjmwg.jpeg?q=90",
-          "price": 208,
-          "mrp": 250,
-          "discount": 17,
-          "url": "https://www.flipkart.com/pilgrim-vitamin-c-brightening-gel-women-men-clear-glass-skin-glow-face-wash/p/itm8f69546d87852?pid=FCWGHUZ9VWEPBZNH&affid=thisisnarenda",
-          "inStock": true,
-          "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
-        },
-        {
-          "id": "FRNHFCGKWWJVP25X",
-          "title": "Pilgrim 10% Niacinamide Serum For Pigmentation And Dark Spot | Clear Glass Skin Glow(10 ml)",
-          "brand": "Pilgrim",
-          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/skin-treatment/p/2/e/-original-imahqhjj9zgnpyyc.jpeg?q=90",
-          "price": 207,
-          "mrp": 249,
-          "discount": 17,
-          "url": "https://www.flipkart.com/pilgrim-10-niacinamide-serum-pigmentation-dark-spot-clear-glass-skin-glow/p/itm5ba163a09e796?pid=FRNHFCGKWWJVP25X&affid=thisisnarenda",
-          "inStock": true,
-          "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         },
         {
           "id": "FCWHG8W2VQJGHNY3",
@@ -1596,7 +1518,85 @@
           "url": "https://www.flipkart.com/cetaphil-gentle-skin-cleanser-face-wash/p/itmfggzf7nyzgpkz?pid=FCWHG8W2VQJGHNY3&affid=thisisnarenda",
           "inStock": true,
           "category": "beauty",
-          "fetchedAt": "2026-12-14T05:27:06.727+05:30"
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "SNRHMTSEE3HEQGYA",
+          "title": "BLYNDS PRO Sunscreen - SPF 80+ PA+++ Sunscreen Gel SPF 80+ PA+++ 50g(50 g)",
+          "brand": "BLYNDS PRO",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/sunscreen/x/k/y/50-sunscreen-gel-spf-80-pa-50g-80-blynds-pro-original-imahmtsdp6gbanns.jpeg?q=90",
+          "price": 711,
+          "mrp": 850,
+          "discount": 16,
+          "url": "https://www.flipkart.com/blynds-pro-sunscreen-spf-80-pa-gel-50g/p/itm18d133c913ade?pid=SNRHMTSEE3HEQGYA&affid=thisisnarenda",
+          "inStock": true,
+          "category": "beauty",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "SNRGWTY4ZWFEKCQ6",
+          "title": "Dot & Key Sunscreen - SPF 50 PA++++ Vitamin C + E Super Bright Sunscreen, In-Vivo Tested for All Skin(80 g)",
+          "brand": "Dot & Key",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/sunscreen/w/r/s/-original-imahp44qshzrvpgu.jpeg?q=90",
+          "price": 499,
+          "mrp": 595,
+          "discount": 16,
+          "url": "https://www.flipkart.com/dot-key-sunscreen-spf-50-pa-vitamin-c-e-super-bright-sunscreen-in-vivo-tested-all-skin/p/itm4b15fb958e8d9?pid=SNRGWTY4ZWFEKCQ6&affid=thisisnarenda",
+          "inStock": true,
+          "category": "beauty",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "SNRGHUK3QPMNAVMM",
+          "title": "Plum Sunscreen - SPF 50 PA++++ 2% Niacinamide & Rice Water Sunscreen | Brightens, No White Cast | Dermat-Tested(50 g)",
+          "brand": "Plum",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/sunscreen/u/f/i/50-2-niacinamide-rice-water-sunscreen-brightens-no-white-cast-original-imahskkdhccghj94.jpeg?q=90",
+          "price": 351,
+          "mrp": 420,
+          "discount": 16,
+          "url": "https://www.flipkart.com/plum-sunscreen-spf-50-pa-2-niacinamide-rice-water-brightens-no-white-cast-dermat-tested/p/itm703caaf8306bb?pid=SNRGHUK3QPMNAVMM&affid=thisisnarenda",
+          "inStock": true,
+          "category": "beauty",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "FCWHA8F4TH3MGKVA",
+          "title": "Nat Habit Ubtan  for Women & Men | Natural Face wash for Clear Glowing Skin Face Wash(150 g)",
+          "brand": "Nat Habit",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/face-wash/0/4/d/150-ubtan-face-wash-for-women-men-natural-face-wash-for-clear-original-imahkbygkb5htkvx.jpeg?q=90",
+          "price": 398,
+          "mrp": 470,
+          "discount": 15,
+          "url": "https://www.flipkart.com/nat-habit-ubtan-women-men-natural-face-wash-clear-glowing-skin/p/itme4c6ea272990d?pid=FCWHA8F4TH3MGKVA&affid=thisisnarenda",
+          "inStock": true,
+          "category": "beauty",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "MSCGHZURHXJGTZ4Y",
+          "title": "Dot & Key Ceramides & Hyaluronic Barrier Repair(100 g)",
+          "brand": "Dot & Key",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/moisturizer-cream/6/i/o/-original-imahqhhyadgesazu.jpeg?q=90",
+          "price": 336,
+          "mrp": 395,
+          "discount": 15,
+          "url": "https://www.flipkart.com/dot-key-ceramides-hyaluronic-barrier-repair/p/itm33d3fd7eee4ac?pid=MSCGHZURHXJGTZ4Y&affid=thisisnarenda",
+          "inStock": true,
+          "category": "beauty",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
+        },
+        {
+          "id": "MSCG9WQMGHTGGCRY",
+          "title": "OLAY Natural Aura, Instant Glowing Radiance(40 g)",
+          "brand": "OLAY",
+          "image": "https://rukminim1.flixcart.com/image/400/400/xif0q/moisturizer-cream/g/i/n/40-0-natural-aura-radiance-cream-with-vitamin-b3-pro-b5-e-and-uv-original-imahckva8u3zzjfj.jpeg?q=90",
+          "price": 169,
+          "mrp": 199,
+          "discount": 15,
+          "url": "https://www.flipkart.com/olay-natural-aura-instant-glowing-radiance/p/itm0d7f36915e8c8?pid=MSCG9WQMGHTGGCRY&affid=thisisnarenda",
+          "inStock": true,
+          "category": "beauty",
+          "fetchedAt": "2026-12-14T20:08:17.608+05:30"
         }
       ]
     }
