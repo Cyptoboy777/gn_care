@@ -16,6 +16,6 @@
     return;
   }
   if (typeof fetch === 'function') {
-    fetch('/catalog.json').then(function (r) { return r.ok ? r.json() : Promise.reject(); }).then(apply).catch(function () {});
+    fetch('/catalog.json').then(function (r) { return r.ok ? r.json() : Promise.reject(); }).then(apply).catch(function () { root.catalogFailed=true; document.dispatchEvent(new Event('gn-catalog')); });
   }
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -1,9 +1,13 @@
 /* GN Care service worker: offline app shell. Bump VERSION when you change shell files. */
-const VERSION = 'gn-care-v43';
+const VERSION = 'gn-care-v45';
 try { importScripts('/remind.js'); } catch (e) { /* reminders are optional */ }
 const SHELL = [
-  '/', '/index.html', '/offline.html', '/styles.css?v=41', '/deals.css?v=31', '/app.js?v=40', '/i18n.js?v=1', '/ritual.js?v=1', '/img/hero.svg', '/config.js', '/consent.js', '/ads.js', '/label.js', '/products.js', '/catalog.json', '/deals.json', '/picks.js?v=32', '/deals.js', '/skin-knowledge.js', '/ondevice.js', '/facescan.js', '/remind.js',
-  '/manifest.webmanifest', '/icons/icon.svg', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/apple-touch-icon.png'
+  '/', '/index.html', '/offline.html', '/styles.css?v=41', '/deals.css?v=31', '/app.js?v=45', '/i18n.js?v=1', '/ritual.js?v=3', '/img/botanical.webp', '/img/steps.webp', '/img/portrait.webp', '/studio.css?v=3', '/match.js', '/config.js', '/consent.js', '/ads.js', '/label.js', '/products.js', '/catalog.json', '/deals.json', '/picks.js?v=32', '/deals.js', '/skin-knowledge.js', '/ondevice.js', '/facescan.js', '/remind.js',
+  '/vendor/motion-12.23.24.js', '/interactions.js?v=2', '/img/evening.webp', '/img/kit.webp',
+  '/vendor/dm-sans.woff2', '/vendor/dm-serif-display.woff2',
+  '/manifest.webmanifest?v=2', '/icons/icon.svg?v=2', '/icons/apple-touch-icon.png?v=2',
+  '/icons/icon-maskable-192.png?v=2', '/icons/icon-maskable-512.png?v=2', '/icons/icon-192.png?v=2', '/icons/icon-512.png?v=2',
+  '/site.css', '/manifest.webmanifest', '/icons/icon.svg', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/apple-touch-icon.png'
 ];
 const NETWORK_FIRST = ['/config.js', '/ads.js', '/products.js', '/catalog.json', '/deals.json', '/consent.js'];
 

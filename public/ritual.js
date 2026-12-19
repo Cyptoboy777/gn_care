@@ -24,24 +24,45 @@
   }
   function lock() { try { if (navigator.wakeLock && navigator.wakeLock.request) navigator.wakeLock.request('screen').then(function (l) { wake = l; if (!R) unlock(); }, function () {}); } catch (e) {} }
   function unlock() { try { if (wake) wake.release(); } catch (e) {} wake = null; }
-  function onVis() { if (R && document.visibilityState === 'visible' && !wake) lock(); }
+  function onVis() { if (R && R.i < R.steps.length && document.visibilityState === 'visible' && !wake) lock(); }
 
   function el() { return document.getElementById('ritual'); }
   function draw() {
     var host = el(); if (!host || !R) return;
     var st = R.steps[R.i], C = 2 * Math.PI * 88, frac = st ? R.left / st.secs : 0;
-    if (R.i >= R.steps.length) {
-      host.innerHTML = '<div class="rt-in"><h2 id="rt-h" class="rt-h">Ritual complete</h2><p class="rt-sub">Lovely work. Your skin thanks you.</p><button class="btn" data-rt="close" type="button">Done</button></div>';
+    host.classList.remove('paused');
+    if (!st) {
+      clearInterval(tick); unlock();
+      var complete = !R.skipped;
+      host.innerHTML = '<div class="rt-in rt-summary' + (complete?' is-complete':'') + '">' +
+        '<div class="rt-badge"><svg class="ico" aria-hidden="true"><use href="#i-' + (complete?'tick':'leaf') + '"/></svg></div>' +
+        '<h2 id="rt-h" class="rt-h">' + (complete?'Ritual complete':'Session finished') + '</h2>' +
+        '<p class="rt-sub">' + (complete?'Every step is checked off.':R.skipped+' step'+(R.skipped===1?'':'s')+' left in your routine.') + '</p>' +
+        '<button class="btn" data-rt="close" type="button">Back to today</button></div>';
+      host.querySelector('button').focus();
+      g.GNMotion?.ritual(host, true);
       return;
     }
+    var progress = R.steps.map(function (s, i) {
+      return '<i class="' + (s.done?'done':i===R.i?'current':i<R.i?'skipped':'') + '"></i>';
+    }).join('');
+    var image = R.o.photo ? R.o.photo(st.n) : 5;
+    var night = R.o.period === 'pm';
     host.innerHTML =
-      '<div class="rt-in"><div class="rt-top"><span class="rt-count num">Step ' + (R.i + 1) + ' of ' + R.steps.length + '</span><button class="x-btn" data-rt="close" type="button" aria-label="Close ritual">✕</button></div>' +
-      '<h2 id="rt-h" class="rt-h">' + esc(st.n) + '</h2>' +
+      '<div class="rt-in"><div class="rt-top"><span class="rt-count num">' +
+      '<svg class="ico" aria-hidden="true"><use href="#i-'+ (night?'moon':'sun') +'"/></svg>' +
+      (night?'Night':'Morning') + ' · Step ' + (R.i + 1) + ' of ' + R.steps.length + '</span>' +
+      '<button class="icon-btn" data-rt="close" type="button" aria-label="Close ritual"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div>' +
+      '<div class="rt-progress" aria-hidden="true">' + progress + '</div>' +
+      '<h2 id="rt-h" class="rt-h" aria-live="polite">' + esc(st.n) + '</h2>' +
       '<div class="rt-ring"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="88" class="rt-bg"/><circle id="rt-arc" cx="100" cy="100" r="88" class="rt-arc" stroke-dasharray="' + C.toFixed(1) + '" stroke-dashoffset="' + (C * (1 - frac)).toFixed(1) + '" transform="rotate(-90 100 100)"/></svg>' +
-      '<div class="rt-time num" id="rt-time" role="timer" aria-live="off">' + fmt(R.left) + '</div></div>' +
-      '<p class="rt-sub">' + (R.steps[R.i + 1] ? 'Next: ' + esc(R.steps[R.i + 1].n) : 'Last step') + '</p>' +
-      '<div class="rt-btns"><button class="btn ghost" data-rt="pause" type="button">' + (R.paused ? 'Resume' : 'Pause') + '</button><button class="btn" data-rt="next" type="button">' + (R.steps[R.i + 1] ? 'Skip' : 'Finish') + '</button></div></div>';
-    var f = host.querySelector('[data-rt="next"]'); if (f && !host.contains(document.activeElement)) f.focus();
+      '<div class="rt-center"><span class="rt-product mini-photo photo-' + image + '" aria-hidden="true"></span>' +
+      '<div class="rt-time num" id="rt-time" role="timer" aria-live="off">' + fmt(R.left) + '</div>' +
+      '<span class="rt-state" role="status">Remaining</span></div></div>' +
+      '<p class="rt-sub">' + (R.steps[R.i + 1] ? 'Next up · <strong>' + esc(R.steps[R.i + 1].n) + '</strong>' : 'Last step') + '</p>' +
+      '<div class="rt-btns"><button class="btn ghost" data-rt="pause" type="button">Pause</button><button class="btn ghost" data-rt="skip" type="button">Skip</button><button class="btn" data-rt="next" type="button">' + (R.steps[R.i + 1] ? 'Done' : 'Finish') + '</button></div></div>';
+    host.querySelector('[data-rt="next"]').focus({preventScroll:true});
+    g.GNMotion?.ritual(host, false);
   }
   function upd() {
     var t = document.getElementById('rt-time'), a = document.getElementById('rt-arc'); if (!R || !t || !a) return;
@@ -50,6 +71,9 @@
   function advance(done) {
     var st = R.steps[R.i];
     if (done && st && R.o.onStepDone) R.o.onStepDone(st.id);
+    st.done = done;
+    if (!done) R.skipped++;
+    R.paused = false;
     R.i++; if (R.i < R.steps.length) R.left = R.steps[R.i].secs;
     chime(); if (R.o.buzz) R.o.buzz(R.i >= R.steps.length ? [15, 60, 15] : 15);
     draw();
@@ -60,6 +84,7 @@
   }
   function close() {
     clearInterval(tick); tick = null; unlock();
+    document.removeEventListener('keydown',onKey);document.querySelector('.app').inert=false;document.querySelector('.dock').inert=false;
     document.removeEventListener('visibilitychange', onVis);
     var host = el(); if (host) { host.hidden = true; host.innerHTML = ''; }
     document.documentElement.classList.remove('rt-open');
@@ -69,8 +94,14 @@
     var b = e.target.closest && e.target.closest('[data-rt]'); if (!b || !R) return;
     var a = b.getAttribute('data-rt');
     if (a === 'close') close();
-    else if (a === 'pause') { R.paused = !R.paused; if (R.o.buzz) R.o.buzz(10); draw(); }
-    else if (a === 'next') { advance(R.i === R.steps.length - 1); } /* Skip leaves the step undone; Finish marks the last one done */
+    else if (a === 'pause') {
+      R.paused = !R.paused;
+      el().classList.toggle('paused', R.paused);
+      b.textContent = R.paused ? 'Resume' : 'Pause';
+      el().querySelector('.rt-state').textContent = R.paused ? 'Paused' : 'Remaining';
+      if (R.o.buzz) R.o.buzz(10);
+    }
+    else if (a === 'skip' || a === 'next') advance(a==='next');
   }
   function onKey(e) { if (R && e.key === 'Escape') close(); }
 
@@ -80,9 +111,10 @@
     start: function (o) {
       var steps = g.GNRitual.plan(o.steps); if (!steps.length) return false;
       var host = el(); if (!host) return false;
-      R = { o: o, steps: steps, i: 0, left: steps[0].secs, paused: false };
+      R = { o: o, steps: steps, i: 0, left: steps[0].secs, paused: false, skipped: 0 };
+      host.classList.toggle('rt-pm', o.period === 'pm');
       host.hidden = false; document.documentElement.classList.add('rt-open');
-      host.onclick = onClick; document.onkeydown = onKey;
+      host.onclick = onClick; document.addEventListener('keydown',onKey);document.querySelector('.app').inert=true;document.querySelector('.dock').inert=true;
       document.addEventListener('visibilitychange', onVis);
       lock(); draw(); clearInterval(tick); tick = setInterval(loop, 1000); return true;
     },

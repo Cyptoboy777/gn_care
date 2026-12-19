@@ -1,8 +1,8 @@
 /* Shared styles for guides and legal pages */
 :root{
-  --bg:#F7F5EC;--fg:#1B2A21;--fg-2:#4A5A4F;--card:rgba(255,255,255,.85);--edge:rgba(27,60,40,.16);
+  --bg:#f7f8f4;--fg:#1B2A21;--fg-2:#4A5A4F;--card:rgba(255,255,255,.85);--edge:rgba(27,60,40,.16);
   --acc:#1F6B3F;--btn:linear-gradient(135deg,#14532D,#2A7A4B);--glass-2:rgba(255,255,255,.92);--shadow:0 14px 38px -14px rgba(20,70,40,.22);
-  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter',system-ui,-apple-system,sans-serif;color-scheme:light;
+  --serif:'DM Serif Display',Georgia,serif;--sans:'DM Sans',system-ui,-apple-system,sans-serif;color-scheme:light;
   padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)
 }
 @media (prefers-color-scheme:dark){:root{--bg:#0F1712;--fg:#EAF3EC;--fg-2:#A9BBAF;--card:rgba(24,38,29,.7);--edge:rgba(200,230,210,.14);--acc:#8FD0A5;--glass-2:rgba(24,38,29,.94);--shadow:0 16px 44px -14px rgba(0,0,0,.6);color-scheme:dark}}
@@ -49,3 +49,7 @@ tr:last-child td{border-bottom:0}
 .consent-in{width:100%;max-width:560px;border-radius:22px;padding:16px 18px;background:var(--glass-2);border:1px solid var(--edge);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px}
 .consent-in p{font-size:13px;color:var(--fg-2);margin:0}
 .consent-in b{font-size:14px}
+
+@font-face{font-family:"DM Sans";src:url(/vendor/dm-sans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+@font-face{font-family:"DM Serif Display";src:url(/vendor/dm-serif-display.woff2) format("woff2");font-weight:400;font-display:swap}
+.brandlink{font-family:var(--serif);font-weight:400;letter-spacing:-.045em;font-size:1.6rem}

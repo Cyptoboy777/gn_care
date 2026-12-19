@@ -1,13 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GN Care">
   <defs>
-    <linearGradient id="gTile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3E9A63"/><stop offset=".55" stop-color="#1F6B3F"/><stop offset="1" stop-color="#0F3A22"/></linearGradient>
-    <linearGradient id="gGlint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
-    <linearGradient id="gStroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4FBF6"/><stop offset="1" stop-color="#CFE8D8"/></linearGradient>
+    <linearGradient id="jade" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#277959"/>
+      <stop offset=".64" stop-color="#124d39"/>
+      <stop offset="1" stop-color="#083529"/>
+    </linearGradient>
+    <linearGradient id="bud" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#a5db8f"/>
+      <stop offset="1" stop-color="#edffb7"/>
+    </linearGradient>
   </defs>
-  <rect x="2" y="2" width="60" height="60" rx="19" fill="url(#gTile)"/>
-  <rect x="2" y="2" width="60" height="60" rx="19" fill="url(#gGlint)"/>
-  <rect x="2.5" y="2.5" width="59" height="59" rx="18.5" fill="none" stroke="#fff" stroke-opacity=".22"/>
-  <path d="M45.9 23.2A17 17 0 1 0 49 33H41" fill="none" stroke="url(#gStroke)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M26.5 41V26L37.5 41V26" fill="none" stroke="#DCEFE3" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M47.5 13.5l1.2 3 3 1.2-3 1.2-1.2 3-1.2-3-3-1.2 3-1.2z" fill="#EAF6EE"/>
+  <rect width="64" height="64" rx="18" fill="url(#jade)"/>
+  <g id="sprout">
+    <path d="M31 14.5a18.5 18.5 0 1 0 18.5 18.5H32" fill="none" stroke="#f9ffeb" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M36 26.5C35.7 15.8 42.7 10 53.5 10C53.5 21.1 47.6 26.5 36 26.5Z" fill="url(#bud)"/>
+    <path d="M36 26.5C37.5 22 43.5 16.6 48.3 14.7C43.3 18.9 41.3 22.8 40.4 26.1Z" fill="#236443" opacity=".48"/>
+  </g>
 </svg>
